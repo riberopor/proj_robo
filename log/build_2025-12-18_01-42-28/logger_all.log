@@ -1,0 +1,558 @@
+[0.695s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.696s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffff9c1394b0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff9c2b2440>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff9c2b2440>>, mixin_verb=('build',))
+[2.090s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[2.091s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[2.091s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[2.091s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[2.091s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[2.091s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[2.092s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/andre/robo_aspirador_ws'
+[2.092s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[2.093s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[2.093s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[2.093s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[2.093s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[2.093s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[2.094s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[2.094s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[2.094s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[2.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[2.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[2.161s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[2.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[2.162s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[2.162s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[2.163s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[2.163s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[2.168s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['ignore', 'ignore_ament_install']
+[2.168s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ignore'
+[2.168s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ignore_ament_install'
+[2.168s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['colcon_pkg']
+[2.169s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'colcon_pkg'
+[2.169s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['colcon_meta']
+[2.169s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'colcon_meta'
+[2.169s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['ros']
+[2.169s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ros'
+[2.170s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['cmake', 'python']
+[2.170s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'cmake'
+[2.170s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'python'
+[2.170s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['python_setup_py']
+[2.170s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'python_setup_py'
+[2.171s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[2.171s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[2.171s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[2.172s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[2.172s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[2.172s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[2.172s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[2.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[2.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[2.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[2.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[2.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[2.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[2.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[2.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[2.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[2.175s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[2.175s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[2.175s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[2.175s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[2.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/coverage_planner) by extensions ['ignore', 'ignore_ament_install']
+[2.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/coverage_planner) by extension 'ignore'
+[2.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/coverage_planner) ignored
+[2.179s] Level 1:colcon.colcon_core.package_identification:_identify(src/fields2cover) by extensions ['ignore', 'ignore_ament_install']
+[2.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/fields2cover) by extension 'ignore'
+[2.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/fields2cover) ignored
+[2.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/fields2cover_ros) by extensions ['ignore', 'ignore_ament_install']
+[2.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/fields2cover_ros) by extension 'ignore'
+[2.182s] Level 1:colcon.colcon_core.package_identification:_identify(src/fields2cover_ros) ignored
+[2.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extensions ['ignore', 'ignore_ament_install']
+[2.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'ignore'
+[2.184s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'ignore_ament_install'
+[2.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extensions ['colcon_pkg']
+[2.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'colcon_pkg'
+[2.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extensions ['colcon_meta']
+[2.185s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'colcon_meta'
+[2.186s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extensions ['ros']
+[2.186s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'ros'
+[2.186s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extensions ['cmake', 'python']
+[2.186s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'cmake'
+[2.186s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'python'
+[2.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extensions ['python_setup_py']
+[2.187s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2) by extension 'python_setup_py'
+[2.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extensions ['ignore', 'ignore_ament_install']
+[2.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extension 'ignore'
+[2.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extension 'ignore_ament_install'
+[2.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extensions ['colcon_pkg']
+[2.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extension 'colcon_pkg'
+[2.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extensions ['colcon_meta']
+[2.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extension 'colcon_meta'
+[2.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extensions ['ros']
+[2.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/explore) by extension 'ros'
+[2.211s] DEBUG:colcon.colcon_core.package_identification:Package 'src/m-explore-ros2/explore' with type 'ros.ament_cmake' and name 'explore_lite'
+[2.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extensions ['ignore', 'ignore_ament_install']
+[2.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extension 'ignore'
+[2.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extension 'ignore_ament_install'
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extensions ['colcon_pkg']
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extension 'colcon_pkg'
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extensions ['colcon_meta']
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extension 'colcon_meta'
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extensions ['ros']
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/m-explore-ros2/map_merge) by extension 'ros'
+[2.220s] DEBUG:colcon.colcon_core.package_identification:Package 'src/m-explore-ros2/map_merge' with type 'ros.ament_cmake' and name 'multirobot_map_merge'
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[2.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_bringup) by extension 'ignore'
+[2.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_bringup) by extension 'ignore_ament_install'
+[2.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_bringup) by extensions ['colcon_pkg']
+[2.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_bringup) by extension 'colcon_pkg'
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_bringup) by extensions ['colcon_meta']
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_bringup) by extension 'colcon_meta'
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_bringup) by extensions ['ros']
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_bringup) by extension 'ros'
+[2.229s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_bot_bringup' with type 'ros.ament_python' and name 'my_bot_bringup'
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_controller) by extensions ['ignore', 'ignore_ament_install']
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_controller) by extension 'ignore'
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_controller) by extension 'ignore_ament_install'
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_controller) by extensions ['colcon_pkg']
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_controller) by extension 'colcon_pkg'
+[2.232s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_controller) by extensions ['colcon_meta']
+[2.232s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_controller) by extension 'colcon_meta'
+[2.232s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_controller) by extensions ['ros']
+[2.232s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_controller) by extension 'ros'
+[2.242s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_bot_controller' with type 'ros.ament_python' and name 'my_bot_controller'
+[2.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_description) by extensions ['ignore', 'ignore_ament_install']
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_description) by extension 'ignore'
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_description) by extension 'ignore_ament_install'
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_description) by extensions ['colcon_pkg']
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_description) by extension 'colcon_pkg'
+[2.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_description) by extensions ['colcon_meta']
+[2.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_description) by extension 'colcon_meta'
+[2.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_description) by extensions ['ros']
+[2.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_bot_description) by extension 'ros'
+[2.249s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_bot_description' with type 'ros.ament_cmake' and name 'my_bot_description'
+[2.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_coverage) by extensions ['ignore', 'ignore_ament_install']
+[2.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_coverage) by extension 'ignore'
+[2.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/opennav_coverage) ignored
+[2.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['ignore', 'ignore_ament_install']
+[2.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'ignore'
+[2.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'ignore_ament_install'
+[2.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['colcon_pkg']
+[2.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'colcon_pkg'
+[2.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['colcon_meta']
+[2.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'colcon_meta'
+[2.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extensions ['ros']
+[2.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rf2o_laser_odometry) by extension 'ros'
+[2.257s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rf2o_laser_odometry' with type 'ros.ament_cmake' and name 'rf2o_laser_odometry'
+[2.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['ignore', 'ignore_ament_install']
+[2.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'ignore'
+[2.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'ignore_ament_install'
+[2.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['colcon_pkg']
+[2.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'colcon_pkg'
+[2.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['colcon_meta']
+[2.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'colcon_meta'
+[2.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extensions ['ros']
+[2.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/ydlidar_ros2_driver) by extension 'ros'
+[2.263s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ydlidar_ros2_driver' with type 'ros.ament_cmake' and name 'ydlidar_ros2_driver'
+[2.264s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[2.264s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[2.264s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[2.264s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[2.264s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.440s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.441s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.449s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/andre/robo_aspirador_ws/install/multirobot_map_merge' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[2.450s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[2.450s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[2.450s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/andre/robo_aspirador_ws/install/my_bot_controller' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[2.450s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/andre/robo_aspirador_ws/install/my_bot_description' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[2.451s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/andre/robo_aspirador_ws/install/my_bot_bringup' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[2.451s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/andre/robo_aspirador_ws/install/explore_lite' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[2.451s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/andre/robo_aspirador_ws/install/multirobot_map_merge' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[2.452s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[2.452s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[2.452s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/andre/robo_aspirador_ws/install/my_bot_description' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[2.452s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/andre/robo_aspirador_ws/install/explore_lite' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[2.458s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/andre/robo_aspirador_ws/install
+[2.461s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/andre/robo_aspirador_ws/src/my_bot_controller/my_bot_controller/install
+[2.470s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 250 installed packages in /opt/ros/humble
+[2.476s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.623s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'cmake_args' from command line to 'None'
+[2.623s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'cmake_target' from command line to 'None'
+[2.623s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.623s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'cmake_clean_cache' from command line to 'False'
+[2.624s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'cmake_clean_first' from command line to 'False'
+[2.624s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'cmake_force_configure' from command line to 'False'
+[2.624s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'ament_cmake_args' from command line to 'None'
+[2.624s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'catkin_cmake_args' from command line to 'None'
+[2.624s] Level 5:colcon.colcon_core.verb:set package 'explore_lite' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.624s] DEBUG:colcon.colcon_core.verb:Building package 'explore_lite' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/andre/robo_aspirador_ws/build/explore_lite', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/andre/robo_aspirador_ws/install/explore_lite', 'merge_install': False, 'path': '/home/andre/robo_aspirador_ws/src/m-explore-ros2/explore', 'symlink_install': False, 'test_result_base': None}
+[2.626s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'cmake_args' from command line to 'None'
+[2.626s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'cmake_target' from command line to 'None'
+[2.626s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.626s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'cmake_clean_cache' from command line to 'False'
+[2.626s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'cmake_clean_first' from command line to 'False'
+[2.626s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'cmake_force_configure' from command line to 'False'
+[2.626s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'ament_cmake_args' from command line to 'None'
+[2.626s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'catkin_cmake_args' from command line to 'None'
+[2.626s] Level 5:colcon.colcon_core.verb:set package 'multirobot_map_merge' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.627s] DEBUG:colcon.colcon_core.verb:Building package 'multirobot_map_merge' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/andre/robo_aspirador_ws/build/multirobot_map_merge', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/andre/robo_aspirador_ws/install/multirobot_map_merge', 'merge_install': False, 'path': '/home/andre/robo_aspirador_ws/src/m-explore-ros2/map_merge', 'symlink_install': False, 'test_result_base': None}
+[2.628s] Level 5:colcon.colcon_core.verb:set package 'my_bot_bringup' build argument 'cmake_args' from command line to 'None'
+[2.628s] Level 5:colcon.colcon_core.verb:set package 'my_bot_bringup' build argument 'cmake_target' from command line to 'None'
+[2.628s] Level 5:colcon.colcon_core.verb:set package 'my_bot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.628s] Level 5:colcon.colcon_core.verb:set package 'my_bot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[2.628s] Level 5:colcon.colcon_core.verb:set package 'my_bot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[2.628s] Level 5:colcon.colcon_core.verb:set package 'my_bot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[2.629s] Level 5:colcon.colcon_core.verb:set package 'my_bot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[2.629s] Level 5:colcon.colcon_core.verb:set package 'my_bot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[2.629s] Level 5:colcon.colcon_core.verb:set package 'my_bot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.629s] DEBUG:colcon.colcon_core.verb:Building package 'my_bot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/andre/robo_aspirador_ws/build/my_bot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/andre/robo_aspirador_ws/install/my_bot_bringup', 'merge_install': False, 'path': '/home/andre/robo_aspirador_ws/src/my_bot_bringup', 'symlink_install': False, 'test_result_base': None}
+[2.630s] Level 5:colcon.colcon_core.verb:set package 'my_bot_description' build argument 'cmake_args' from command line to 'None'
+[2.630s] Level 5:colcon.colcon_core.verb:set package 'my_bot_description' build argument 'cmake_target' from command line to 'None'
+[2.630s] Level 5:colcon.colcon_core.verb:set package 'my_bot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.631s] Level 5:colcon.colcon_core.verb:set package 'my_bot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[2.631s] Level 5:colcon.colcon_core.verb:set package 'my_bot_description' build argument 'cmake_clean_first' from command line to 'False'
+[2.631s] Level 5:colcon.colcon_core.verb:set package 'my_bot_description' build argument 'cmake_force_configure' from command line to 'False'
+[2.631s] Level 5:colcon.colcon_core.verb:set package 'my_bot_description' build argument 'ament_cmake_args' from command line to 'None'
+[2.631s] Level 5:colcon.colcon_core.verb:set package 'my_bot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[2.631s] Level 5:colcon.colcon_core.verb:set package 'my_bot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.631s] DEBUG:colcon.colcon_core.verb:Building package 'my_bot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/andre/robo_aspirador_ws/build/my_bot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/andre/robo_aspirador_ws/install/my_bot_description', 'merge_install': False, 'path': '/home/andre/robo_aspirador_ws/src/my_bot_description', 'symlink_install': False, 'test_result_base': None}
+[2.633s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_args' from command line to 'None'
+[2.633s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_target' from command line to 'None'
+[2.633s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.633s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_clean_cache' from command line to 'False'
+[2.633s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_clean_first' from command line to 'False'
+[2.633s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'cmake_force_configure' from command line to 'False'
+[2.633s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'ament_cmake_args' from command line to 'None'
+[2.633s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'catkin_cmake_args' from command line to 'None'
+[2.634s] Level 5:colcon.colcon_core.verb:set package 'rf2o_laser_odometry' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.634s] DEBUG:colcon.colcon_core.verb:Building package 'rf2o_laser_odometry' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry', 'merge_install': False, 'path': '/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry', 'symlink_install': False, 'test_result_base': None}
+[2.635s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_args' from command line to 'None'
+[2.635s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_target' from command line to 'None'
+[2.635s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.635s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[2.635s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_clean_first' from command line to 'False'
+[2.636s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'cmake_force_configure' from command line to 'False'
+[2.636s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'ament_cmake_args' from command line to 'None'
+[2.636s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[2.636s] Level 5:colcon.colcon_core.verb:set package 'ydlidar_ros2_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.636s] DEBUG:colcon.colcon_core.verb:Building package 'ydlidar_ros2_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver', 'merge_install': False, 'path': '/home/andre/robo_aspirador_ws/src/ydlidar_ros2_driver', 'symlink_install': False, 'test_result_base': None}
+[2.637s] Level 5:colcon.colcon_core.verb:set package 'my_bot_controller' build argument 'cmake_args' from command line to 'None'
+[2.638s] Level 5:colcon.colcon_core.verb:set package 'my_bot_controller' build argument 'cmake_target' from command line to 'None'
+[2.638s] Level 5:colcon.colcon_core.verb:set package 'my_bot_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.638s] Level 5:colcon.colcon_core.verb:set package 'my_bot_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[2.638s] Level 5:colcon.colcon_core.verb:set package 'my_bot_controller' build argument 'cmake_clean_first' from command line to 'False'
+[2.638s] Level 5:colcon.colcon_core.verb:set package 'my_bot_controller' build argument 'cmake_force_configure' from command line to 'False'
+[2.638s] Level 5:colcon.colcon_core.verb:set package 'my_bot_controller' build argument 'ament_cmake_args' from command line to 'None'
+[2.638s] Level 5:colcon.colcon_core.verb:set package 'my_bot_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[2.638s] Level 5:colcon.colcon_core.verb:set package 'my_bot_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.638s] DEBUG:colcon.colcon_core.verb:Building package 'my_bot_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/andre/robo_aspirador_ws/build/my_bot_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/andre/robo_aspirador_ws/install/my_bot_controller', 'merge_install': False, 'path': '/home/andre/robo_aspirador_ws/src/my_bot_controller', 'symlink_install': False, 'test_result_base': None}
+[2.639s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.642s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.643s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/andre/robo_aspirador_ws/src/my_bot_description' with build type 'ament_cmake'
+[2.643s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/andre/robo_aspirador_ws/src/my_bot_description'
+[2.661s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.662s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.662s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.684s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/andre/robo_aspirador_ws/src/m-explore-ros2/explore' with build type 'ament_cmake'
+[2.684s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/andre/robo_aspirador_ws/src/m-explore-ros2/explore'
+[2.685s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.686s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.706s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/andre/robo_aspirador_ws/src/m-explore-ros2/map_merge' with build type 'ament_cmake'
+[2.707s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/andre/robo_aspirador_ws/src/m-explore-ros2/map_merge'
+[2.708s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.708s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.728s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/andre/robo_aspirador_ws/src/my_bot_bringup' with build type 'ament_python'
+[2.729s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_bot_bringup', 'ament_prefix_path')
+[2.730s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/my_bot_bringup/share/my_bot_bringup/hook/ament_prefix_path.ps1'
+[2.733s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/andre/robo_aspirador_ws/install/my_bot_bringup/share/my_bot_bringup/hook/ament_prefix_path.dsv'
+[2.735s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/my_bot_bringup/share/my_bot_bringup/hook/ament_prefix_path.sh'
+[2.739s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.739s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.770s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/build/my_bot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake /home/andre/robo_aspirador_ws/src/my_bot_description -DCMAKE_INSTALL_PREFIX=/home/andre/robo_aspirador_ws/install/my_bot_description
+[2.792s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/build/explore_lite': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake /home/andre/robo_aspirador_ws/src/m-explore-ros2/explore -DCMAKE_INSTALL_PREFIX=/home/andre/robo_aspirador_ws/install/explore_lite
+[2.804s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/build/multirobot_map_merge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake /home/andre/robo_aspirador_ws/src/m-explore-ros2/map_merge -DCMAKE_INSTALL_PREFIX=/home/andre/robo_aspirador_ws/install/multirobot_map_merge
+[4.551s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/andre/robo_aspirador_ws/src/my_bot_bringup'
+[4.553s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.553s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.635s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/src/my_bot_bringup': PYTHONPATH=/home/andre/robo_aspirador_ws/build/my_bot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_bot_bringup build --build-base /home/andre/robo_aspirador_ws/build/my_bot_bringup/build install --record /home/andre/robo_aspirador_ws/build/my_bot_bringup/install.log --single-version-externally-managed install_data
+[9.307s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/src/my_bot_bringup' returned '0': PYTHONPATH=/home/andre/robo_aspirador_ws/build/my_bot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_bot_bringup build --build-base /home/andre/robo_aspirador_ws/build/my_bot_bringup/build install --record /home/andre/robo_aspirador_ws/build/my_bot_bringup/install.log --single-version-externally-managed install_data
+[9.319s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_bringup' for CMake module files
+[9.321s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_bringup' for CMake config files
+[9.325s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib'
+[9.326s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_bringup/bin'
+[9.326s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/pkgconfig/my_bot_bringup.pc'
+[9.327s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages'
+[9.327s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_bot_bringup', 'pythonpath')
+[9.328s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/my_bot_bringup/share/my_bot_bringup/hook/pythonpath.ps1'
+[9.331s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/andre/robo_aspirador_ws/install/my_bot_bringup/share/my_bot_bringup/hook/pythonpath.dsv'
+[9.333s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/my_bot_bringup/share/my_bot_bringup/hook/pythonpath.sh'
+[9.337s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_bringup/bin'
+[9.337s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_bot_bringup)
+[9.338s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_bringup/share/my_bot_bringup/package.ps1'
+[9.342s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/andre/robo_aspirador_ws/install/my_bot_bringup/share/my_bot_bringup/package.dsv'
+[9.345s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_bringup/share/my_bot_bringup/package.sh'
+[9.349s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_bringup/share/my_bot_bringup/package.bash'
+[9.352s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_bringup/share/my_bot_bringup/package.zsh'
+[9.355s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/andre/robo_aspirador_ws/install/my_bot_bringup/share/colcon-core/packages/my_bot_bringup)
+[9.357s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry' with build type 'ament_cmake'
+[9.358s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry'
+[9.359s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[9.360s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[9.415s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry -- -j4 -l4
+[9.973s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry -- -j4 -l4
+[10.024s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry
+[10.102s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rf2o_laser_odometry)
+[10.103s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry' for CMake module files
+[10.107s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry' for CMake config files
+[10.108s] Level 1:colcon.colcon_core.shell:create_environment_hook('rf2o_laser_odometry', 'cmake_prefix_path')
+[10.110s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.ps1'
+[10.114s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry
+[10.114s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.dsv'
+[10.117s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.sh'
+[10.120s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/lib'
+[10.121s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/bin'
+[10.121s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/lib/pkgconfig/rf2o_laser_odometry.pc'
+[10.122s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/lib/python3.10/site-packages'
+[10.124s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/bin'
+[10.125s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.ps1'
+[10.129s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv'
+[10.132s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.sh'
+[10.134s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.bash'
+[10.136s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.zsh'
+[10.139s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/colcon-core/packages/rf2o_laser_odometry)
+[10.143s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rf2o_laser_odometry)
+[10.144s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry' for CMake module files
+[10.147s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry' for CMake config files
+[10.149s] Level 1:colcon.colcon_core.shell:create_environment_hook('rf2o_laser_odometry', 'cmake_prefix_path')
+[10.151s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.ps1'
+[10.153s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.dsv'
+[10.156s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/hook/cmake_prefix_path.sh'
+[10.161s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/lib'
+[10.162s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/bin'
+[10.162s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/lib/pkgconfig/rf2o_laser_odometry.pc'
+[10.164s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/lib/python3.10/site-packages'
+[10.166s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/bin'
+[10.168s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.ps1'
+[10.174s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv'
+[10.178s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.sh'
+[10.184s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.bash'
+[10.191s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.zsh'
+[10.197s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/colcon-core/packages/rf2o_laser_odometry)
+[10.203s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/andre/robo_aspirador_ws/src/ydlidar_ros2_driver' with build type 'ament_cmake'
+[10.205s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/andre/robo_aspirador_ws/src/ydlidar_ros2_driver'
+[10.207s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.207s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.267s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake /home/andre/robo_aspirador_ws/src/ydlidar_ros2_driver -DCMAKE_INSTALL_PREFIX=/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver
+[13.358s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/build/my_bot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake /home/andre/robo_aspirador_ws/src/my_bot_description -DCMAKE_INSTALL_PREFIX=/home/andre/robo_aspirador_ws/install/my_bot_description
+[13.360s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/build/my_bot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/my_bot_description -- -j4 -l4
+[13.567s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/build/my_bot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/my_bot_description -- -j4 -l4
+[13.568s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/build/my_bot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/my_bot_description
+[13.650s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_bot_description)
+[13.651s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_description' for CMake module files
+[13.655s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_description' for CMake config files
+[13.656s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/build/my_bot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/my_bot_description
+[13.657s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_bot_description', 'cmake_prefix_path')
+[13.658s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/hook/cmake_prefix_path.ps1'
+[13.661s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/hook/cmake_prefix_path.dsv'
+[13.663s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/hook/cmake_prefix_path.sh'
+[13.666s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_description/bin'
+[13.667s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_description/lib/pkgconfig/my_bot_description.pc'
+[13.668s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_description/lib/python3.10/site-packages'
+[13.670s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_description/bin'
+[13.671s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.ps1'
+[13.674s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.dsv'
+[13.676s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.sh'
+[13.679s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.bash'
+[13.681s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.zsh'
+[13.682s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/andre/robo_aspirador_ws/install/my_bot_description/share/colcon-core/packages/my_bot_description)
+[13.688s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_bot_description)
+[13.690s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_description' for CMake module files
+[13.693s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_description' for CMake config files
+[13.694s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_bot_description', 'cmake_prefix_path')
+[13.695s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/hook/cmake_prefix_path.ps1'
+[13.698s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/hook/cmake_prefix_path.dsv'
+[13.700s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/hook/cmake_prefix_path.sh'
+[13.703s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_description/bin'
+[13.703s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_description/lib/pkgconfig/my_bot_description.pc'
+[13.704s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_description/lib/python3.10/site-packages'
+[13.706s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_description/bin'
+[13.707s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.ps1'
+[13.711s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.dsv'
+[13.713s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.sh'
+[13.716s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.bash'
+[13.719s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.zsh'
+[13.721s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/andre/robo_aspirador_ws/install/my_bot_description/share/colcon-core/packages/my_bot_description)
+[13.723s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/andre/robo_aspirador_ws/src/my_bot_controller' with build type 'ament_python'
+[13.724s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_bot_controller', 'ament_prefix_path')
+[13.725s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/hook/ament_prefix_path.ps1'
+[13.728s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/hook/ament_prefix_path.dsv'
+[13.730s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/hook/ament_prefix_path.sh'
+[13.733s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[13.734s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.297s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/andre/robo_aspirador_ws/src/my_bot_controller'
+[15.298s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[15.298s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.521s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/build/explore_lite' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake /home/andre/robo_aspirador_ws/src/m-explore-ros2/explore -DCMAKE_INSTALL_PREFIX=/home/andre/robo_aspirador_ws/install/explore_lite
+[15.523s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/build/explore_lite': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/explore_lite -- -j4 -l4
+[18.567s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/src/my_bot_controller': CMAKE_PREFIX_PATH=/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/explore_lite PYTHONPATH=/home/andre/robo_aspirador_ws/build/my_bot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_bot_controller build --build-base /home/andre/robo_aspirador_ws/build/my_bot_controller/build install --record /home/andre/robo_aspirador_ws/build/my_bot_controller/install.log --single-version-externally-managed install_data
+[21.596s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_controller' for CMake module files
+[21.598s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/src/my_bot_controller' returned '0': CMAKE_PREFIX_PATH=/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/explore_lite PYTHONPATH=/home/andre/robo_aspirador_ws/build/my_bot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_bot_controller build --build-base /home/andre/robo_aspirador_ws/build/my_bot_controller/build install --record /home/andre/robo_aspirador_ws/build/my_bot_controller/install.log --single-version-externally-managed install_data
+[21.601s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_controller' for CMake config files
+[21.607s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_controller/lib'
+[21.608s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_controller/bin'
+[21.608s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/pkgconfig/my_bot_controller.pc'
+[21.610s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages'
+[21.611s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_bot_controller', 'pythonpath')
+[21.613s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/hook/pythonpath.ps1'
+[21.618s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/hook/pythonpath.dsv'
+[21.622s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/hook/pythonpath.sh'
+[21.627s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/my_bot_controller/bin'
+[21.627s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_bot_controller)
+[21.629s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/package.ps1'
+[21.633s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/package.dsv'
+[21.638s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/package.sh'
+[21.641s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/package.bash'
+[21.644s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/package.zsh'
+[21.646s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/andre/robo_aspirador_ws/install/my_bot_controller/share/colcon-core/packages/my_bot_controller)
+[21.655s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake /home/andre/robo_aspirador_ws/src/ydlidar_ros2_driver -DCMAKE_INSTALL_PREFIX=/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver
+[21.660s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver -- -j4 -l4
+[50.549s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/build/multirobot_map_merge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake /home/andre/robo_aspirador_ws/src/m-explore-ros2/map_merge -DCMAKE_INSTALL_PREFIX=/home/andre/robo_aspirador_ws/install/multirobot_map_merge
+[50.555s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/build/multirobot_map_merge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/multirobot_map_merge -- -j4 -l4
+[159.843s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver -- -j4 -l4
+[160.019s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver
+[160.357s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver
+[160.362s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ydlidar_ros2_driver)
+[160.453s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver' for CMake module files
+[160.466s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver' for CMake config files
+[160.477s] Level 1:colcon.colcon_core.shell:create_environment_hook('ydlidar_ros2_driver', 'cmake_prefix_path')
+[160.497s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.ps1'
+[161.577s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.dsv'
+[161.595s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.sh'
+[161.633s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/lib'
+[161.636s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/bin'
+[161.640s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/lib/pkgconfig/ydlidar_ros2_driver.pc'
+[161.685s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/lib/python3.10/site-packages'
+[161.689s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/bin'
+[161.695s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.ps1'
+[161.714s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv'
+[161.733s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.sh'
+[161.739s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.bash'
+[161.750s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.zsh'
+[161.764s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/colcon-core/packages/ydlidar_ros2_driver)
+[161.780s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ydlidar_ros2_driver)
+[161.783s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver' for CMake module files
+[161.788s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver' for CMake config files
+[161.791s] Level 1:colcon.colcon_core.shell:create_environment_hook('ydlidar_ros2_driver', 'cmake_prefix_path')
+[161.792s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.ps1'
+[161.795s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.dsv'
+[161.812s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/hook/cmake_prefix_path.sh'
+[161.828s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/lib'
+[161.829s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/bin'
+[161.830s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/lib/pkgconfig/ydlidar_ros2_driver.pc'
+[161.831s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/lib/python3.10/site-packages'
+[161.833s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/bin'
+[161.842s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.ps1'
+[161.848s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv'
+[161.852s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.sh'
+[161.855s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.bash'
+[161.862s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.zsh'
+[161.890s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/colcon-core/packages/ydlidar_ros2_driver)
+[223.609s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/build/explore_lite' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/explore_lite -- -j4 -l4
+[223.628s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/build/explore_lite': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/explore_lite
+[223.792s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(explore_lite)
+[223.795s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/explore_lite' for CMake module files
+[223.796s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/build/explore_lite' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/explore_lite
+[223.799s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/explore_lite' for CMake config files
+[223.801s] Level 1:colcon.colcon_core.shell:create_environment_hook('explore_lite', 'cmake_prefix_path')
+[223.802s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/hook/cmake_prefix_path.ps1'
+[223.805s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/hook/cmake_prefix_path.dsv'
+[223.807s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/hook/cmake_prefix_path.sh'
+[223.811s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/explore_lite/lib'
+[223.812s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/explore_lite/bin'
+[223.813s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/explore_lite/lib/pkgconfig/explore_lite.pc'
+[223.814s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/explore_lite/lib/python3.10/site-packages'
+[223.816s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/explore_lite/bin'
+[223.818s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.ps1'
+[223.820s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.dsv'
+[223.823s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.sh'
+[223.845s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.bash'
+[223.848s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.zsh'
+[223.851s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/andre/robo_aspirador_ws/install/explore_lite/share/colcon-core/packages/explore_lite)
+[223.858s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(explore_lite)
+[223.859s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/explore_lite' for CMake module files
+[223.862s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/explore_lite' for CMake config files
+[223.864s] Level 1:colcon.colcon_core.shell:create_environment_hook('explore_lite', 'cmake_prefix_path')
+[223.865s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/hook/cmake_prefix_path.ps1'
+[223.868s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/hook/cmake_prefix_path.dsv'
+[223.890s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/hook/cmake_prefix_path.sh'
+[223.913s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/explore_lite/lib'
+[223.914s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/explore_lite/bin'
+[223.933s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/explore_lite/lib/pkgconfig/explore_lite.pc'
+[223.934s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/explore_lite/lib/python3.10/site-packages'
+[223.936s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/explore_lite/bin'
+[223.938s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.ps1'
+[223.941s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.dsv'
+[223.964s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.sh'
+[223.966s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.bash'
+[224.004s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.zsh'
+[224.007s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/andre/robo_aspirador_ws/install/explore_lite/share/colcon-core/packages/explore_lite)
+[296.557s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/build/multirobot_map_merge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/multirobot_map_merge -- -j4 -l4
+[296.579s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/andre/robo_aspirador_ws/build/multirobot_map_merge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/multirobot_map_merge
+[296.745s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(multirobot_map_merge)
+[296.746s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/multirobot_map_merge' for CMake module files
+[296.748s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/andre/robo_aspirador_ws/build/multirobot_map_merge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/multirobot_map_merge
+[296.751s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/multirobot_map_merge' for CMake config files
+[296.752s] Level 1:colcon.colcon_core.shell:create_environment_hook('multirobot_map_merge', 'cmake_prefix_path')
+[296.754s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/hook/cmake_prefix_path.ps1'
+[296.756s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/hook/cmake_prefix_path.dsv'
+[296.758s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/hook/cmake_prefix_path.sh'
+[296.761s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib'
+[296.762s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/bin'
+[296.762s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib/pkgconfig/multirobot_map_merge.pc'
+[296.763s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib/python3.10/site-packages'
+[296.764s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/bin'
+[296.767s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.ps1'
+[296.769s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.dsv'
+[296.771s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.sh'
+[296.773s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.bash'
+[296.774s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.zsh'
+[296.784s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/colcon-core/packages/multirobot_map_merge)
+[296.791s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(multirobot_map_merge)
+[296.792s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/multirobot_map_merge' for CMake module files
+[296.797s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/multirobot_map_merge' for CMake config files
+[296.799s] Level 1:colcon.colcon_core.shell:create_environment_hook('multirobot_map_merge', 'cmake_prefix_path')
+[296.800s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/hook/cmake_prefix_path.ps1'
+[296.802s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/hook/cmake_prefix_path.dsv'
+[296.805s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/hook/cmake_prefix_path.sh'
+[296.834s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib'
+[296.835s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/bin'
+[296.836s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib/pkgconfig/multirobot_map_merge.pc'
+[296.838s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib/python3.10/site-packages'
+[296.839s] Level 1:colcon.colcon_core.environment:checking '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/bin'
+[296.841s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.ps1'
+[296.843s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.dsv'
+[296.860s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.sh'
+[296.876s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.bash'
+[296.880s] INFO:colcon.colcon_core.shell:Creating package script '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.zsh'
+[296.903s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/colcon-core/packages/multirobot_map_merge)
+[296.936s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[296.970s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[296.974s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[296.987s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[297.245s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[297.246s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[297.247s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[297.247s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[297.270s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[297.275s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[297.286s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/andre/robo_aspirador_ws/install/local_setup.ps1'
+[297.297s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/andre/robo_aspirador_ws/install/_local_setup_util_ps1.py'
+[297.332s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/andre/robo_aspirador_ws/install/setup.ps1'
+[297.370s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/andre/robo_aspirador_ws/install/local_setup.sh'
+[297.385s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/andre/robo_aspirador_ws/install/_local_setup_util_sh.py'
+[297.403s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/andre/robo_aspirador_ws/install/setup.sh'
+[297.432s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/andre/robo_aspirador_ws/install/local_setup.bash'
+[297.438s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/andre/robo_aspirador_ws/install/setup.bash'
+[297.471s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/andre/robo_aspirador_ws/install/local_setup.zsh'
+[297.475s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/andre/robo_aspirador_ws/install/setup.zsh'

@@ -1,0 +1,105 @@
+[0.108s] Invoking command in '/home/andre/robo_aspirador_ws/build/explore_lite': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake /home/andre/robo_aspirador_ws/src/m-explore-ros2/explore -DCMAKE_INSTALL_PREFIX=/home/andre/robo_aspirador_ws/install/explore_lite
+[0.468s] -- The C compiler identification is GNU 11.4.0
+[0.817s] -- The CXX compiler identification is GNU 11.4.0
+[0.855s] -- Detecting C compiler ABI info
+[1.279s] -- Detecting C compiler ABI info - done
+[1.309s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.313s] -- Detecting C compile features
+[1.317s] -- Detecting C compile features - done
+[1.333s] -- Detecting CXX compiler ABI info
+[1.800s] -- Detecting CXX compiler ABI info - done
+[1.830s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.831s] -- Detecting CXX compile features
+[1.834s] -- Detecting CXX compile features - done
+[1.839s] -- BuilD for ROS2: humble
+[1.869s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.041s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.855s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[4.268s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.320s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.387s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.490s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.626s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.069s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[5.102s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.756s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[6.007s] -- Found FastRTPS: /opt/ros/humble/include  
+[6.397s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.505s] -- Looking for pthread.h
+[6.944s] -- Looking for pthread.h - found
+[6.946s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[7.402s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[7.407s] -- Found Threads: TRUE  
+[7.771s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[7.979s] -- Found tf2_ros: 0.25.17 (/opt/ros/humble/share/tf2_ros/cmake)
+[8.780s] -- Found tf2_geometry_msgs: 0.25.17 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[8.898s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[8.905s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[8.906s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[8.937s] -- Found nav2_msgs: 1.1.20 (/opt/ros/humble/share/nav2_msgs/cmake)
+[9.183s] -- Found map_msgs: 2.1.0 (/opt/ros/humble/share/map_msgs/cmake)
+[9.296s] -- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+[9.439s] -- Found nav2_costmap_2d: 1.1.20 (/opt/ros/humble/share/nav2_costmap_2d/cmake)
+[10.573s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[11.128s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[11.160s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[11.241s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[11.243s] -- Configured cppcheck include dirs: /home/andre/robo_aspirador_ws/src/m-explore-ros2/explore/include;$<BUILD_INTERFACE:/home/andre/robo_aspirador_ws/src/m-explore-ros2/explore/include>
+[11.243s] -- Configured cppcheck exclude dirs and/or files: 
+[11.249s] -- Added test 'flake8' to check Python code syntax and style conventions
+[11.256s] -- Added test 'lint_cmake' to check CMake code style
+[11.261s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[11.279s] -- Added test 'uncrustify' to check C / C++ code style
+[11.279s] -- Configured uncrustify additional arguments: 
+[11.284s] -- Added test 'xmllint' to check XML markup files
+[11.300s] -- Configuring done
+[11.997s] -- Generating done
+[12.056s] -- Build files have been written to: /home/andre/robo_aspirador_ws/build/explore_lite
+[12.115s] Invoked command in '/home/andre/robo_aspirador_ws/build/explore_lite' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake /home/andre/robo_aspirador_ws/src/m-explore-ros2/explore -DCMAKE_INSTALL_PREFIX=/home/andre/robo_aspirador_ws/install/explore_lite
+[12.117s] Invoking command in '/home/andre/robo_aspirador_ws/build/explore_lite': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/explore_lite -- -j4 -l4
+[12.417s] [ 10%] [32mBuilding CXX object CMakeFiles/explore.dir/src/explore.cpp.o[0m
+[12.422s] [ 20%] [32mBuilding CXX object CMakeFiles/explore.dir/src/costmap_client.cpp.o[0m
+[12.424s] [ 30%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[12.479s] [ 40%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[17.547s] [ 50%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[17.892s] [ 50%] Built target gtest_main
+[18.005s] [ 60%] [32mBuilding CXX object CMakeFiles/explore.dir/src/frontier_search.cpp.o[0m
+[36.835s] [ 70%] [32m[1mLinking CXX static library libgtest.a[0m
+[37.578s] [ 70%] Built target gtest
+[37.854s] [ 80%] [32mBuilding CXX object CMakeFiles/test_explore.dir/test/test_explore.cpp.o[0m
+[53.035s] [ 90%] [32m[1mLinking CXX executable test_explore[0m
+[57.933s] [ 90%] Built target test_explore
+[101.024s] [100%] [32m[1mLinking CXX executable explore[0m
+[112.986s] [100%] Built target explore
+[113.154s] Invoked command in '/home/andre/robo_aspirador_ws/build/explore_lite' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/explore_lite -- -j4 -l4
+[113.165s] Invoking command in '/home/andre/robo_aspirador_ws/build/explore_lite': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/explore_lite
+[113.194s] -- Install configuration: ""
+[113.194s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/include/explore/
+[113.195s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/include/explore//frontier_search.h
+[113.196s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/include/explore//costmap_client.h
+[113.197s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/include/explore//costmap_tools.h
+[113.198s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/include/explore//explore.h
+[113.199s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/config
+[113.200s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/config/params_costmap.yaml
+[113.202s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/config/params.yaml
+[113.203s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/launch
+[113.204s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/launch/explore.launch.py
+[113.206s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/lib/explore_lite/explore
+[113.269s] -- Set runtime path of "/home/andre/robo_aspirador_ws/install/explore_lite/lib/explore_lite/explore" to ""
+[113.270s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/ament_index/resource_index/package_run_dependencies/explore_lite
+[113.271s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/ament_index/resource_index/parent_prefix_path/explore_lite
+[113.273s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/environment/ament_prefix_path.sh
+[113.274s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/environment/ament_prefix_path.dsv
+[113.275s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/environment/path.sh
+[113.276s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/environment/path.dsv
+[113.277s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/local_setup.bash
+[113.279s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/local_setup.sh
+[113.280s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/local_setup.zsh
+[113.281s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/local_setup.dsv
+[113.282s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.dsv
+[113.284s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/ament_index/resource_index/packages/explore_lite
+[113.285s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/cmake/ament_cmake_export_include_directories-extras.cmake
+[113.286s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/cmake/explore_liteConfig.cmake
+[113.287s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/cmake/explore_liteConfig-version.cmake
+[113.289s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.xml
+[113.296s] Invoked command in '/home/andre/robo_aspirador_ws/build/explore_lite' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/explore_lite

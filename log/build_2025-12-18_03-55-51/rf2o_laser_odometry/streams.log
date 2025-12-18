@@ -1,0 +1,32 @@
+[0.175s] Invoking command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry -- -j4 -l4
+[0.605s] [ 20%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry.dir/src/CLaserOdometry2D.cpp.o[0m
+[0.622s] [ 40%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2D.cpp.o[0m
+[40.842s] [ 80%] [32m[1mLinking CXX executable rf2o_laser_odometry_node[0m
+[40.843s] [ 80%] [32m[1mLinking CXX static library librf2o_laser_odometry.a[0m
+[41.363s] [ 80%] Built target rf2o_laser_odometry
+[44.714s] [100%] Built target rf2o_laser_odometry_node
+[44.756s] Invoked command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry -- -j4 -l4
+[44.766s] Invoking command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry
+[44.795s] -- Install configuration: ""
+[44.797s] -- Execute custom install script
+[44.798s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/lib/rf2o_laser_odometry/rf2o_laser_odometry_node
+[44.800s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o.launch.py
+[44.800s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o_laser_odometry.launch.py
+[44.802s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o.launch.py
+[44.803s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o_laser_odometry.launch.py
+[44.804s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/package_run_dependencies/rf2o_laser_odometry
+[44.805s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/parent_prefix_path/rf2o_laser_odometry
+[44.806s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.sh
+[44.807s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.dsv
+[44.808s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.sh
+[44.809s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.dsv
+[44.810s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.bash
+[44.811s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.sh
+[44.812s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.zsh
+[44.812s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.dsv
+[44.813s] -- Symlinking: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv
+[44.849s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/packages/rf2o_laser_odometry
+[44.850s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig.cmake
+[44.851s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig-version.cmake
+[44.852s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.xml
+[44.861s] Invoked command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry

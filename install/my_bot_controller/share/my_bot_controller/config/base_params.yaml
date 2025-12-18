@@ -1,0 +1,52 @@
+motor_driver:
+  ros__parameters:
+    wheel_diameter: 0.065
+    wheel_separation: 0.10
+    ticks_per_rev: 20
+
+    max_wheel_speed_mps: 0.40
+    odom_rate_hz: 10.0
+    cmd_vel_timeout: 0.30
+
+    gpio:
+      encoder_left: 26
+      encoder_right: 6
+      filter_strength: 35
+
+      in1: 17
+      in2: 27
+      in3: 22
+      in4: 23
+      ena: 13
+      enb: 12
+
+    pwm_hz: 1000
+    encoder_poll_sleep: 0.0001
+
+vacuum:
+  ros__parameters:
+    gpio:
+      vacuum_pin: 24
+      active_high: true
+    autostart: false
+
+battery:
+  ros__parameters:
+    publish_rate_hz: 1.0
+    r1_ohms: 40000.0
+    r2_ohms: 10000.0
+    v_bat_full: 16.8
+    v_bat_empty: 8.0
+    i2c_bus: 1
+    ads_gain: 1.0
+    ads_address: 0x48
+    ads_channel: 0
+
+ir:
+  ros__parameters:
+    pin_left: 16
+    pin_right: 25
+    active_low: true
+    pull: up
+    stop_on_block: true
+    rate_hz: 20.0

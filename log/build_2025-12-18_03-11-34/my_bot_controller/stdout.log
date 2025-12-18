@@ -1,0 +1,68 @@
+running egg_info
+creating ../../build/my_bot_controller/my_bot_controller.egg-info
+writing ../../build/my_bot_controller/my_bot_controller.egg-info/PKG-INFO
+writing dependency_links to ../../build/my_bot_controller/my_bot_controller.egg-info/dependency_links.txt
+writing entry points to ../../build/my_bot_controller/my_bot_controller.egg-info/entry_points.txt
+writing requirements to ../../build/my_bot_controller/my_bot_controller.egg-info/requires.txt
+writing top-level names to ../../build/my_bot_controller/my_bot_controller.egg-info/top_level.txt
+writing manifest file '../../build/my_bot_controller/my_bot_controller.egg-info/SOURCES.txt'
+reading manifest file '../../build/my_bot_controller/my_bot_controller.egg-info/SOURCES.txt'
+writing manifest file '../../build/my_bot_controller/my_bot_controller.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/andre/robo_aspirador_ws/build/my_bot_controller/build
+creating /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib
+creating /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+copying my_bot_controller/barata_tonta.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+copying my_bot_controller/barata.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+copying my_bot_controller/__init__.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+copying my_bot_controller/vacuum_node.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+copying my_bot_controller/motor_driver.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+copying my_bot_controller/teste_lidar_andre.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+copying my_bot_controller/battery_node.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+copying my_bot_controller/ir_node.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+copying my_bot_controller/teste_hardware_bruto.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+running install
+running install_lib
+creating /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/barata_tonta.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/barata.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/__init__.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/vacuum_node.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/motor_driver.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/teste_lidar_andre.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/battery_node.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/ir_node.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/teste_hardware_bruto.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/barata_tonta.py to barata_tonta.cpython-310.pyc
+byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/barata.py to barata.cpython-310.pyc
+byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/vacuum_node.py to vacuum_node.cpython-310.pyc
+byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/motor_driver.py to motor_driver.cpython-310.pyc
+byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/teste_lidar_andre.py to teste_lidar_andre.cpython-310.pyc
+byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/battery_node.py to battery_node.cpython-310.pyc
+byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/ir_node.py to ir_node.cpython-310.pyc
+byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/teste_hardware_bruto.py to teste_hardware_bruto.cpython-310.pyc
+running install_data
+creating /home/andre/robo_aspirador_ws/install/my_bot_controller/share/ament_index
+creating /home/andre/robo_aspirador_ws/install/my_bot_controller/share/ament_index/resource_index
+creating /home/andre/robo_aspirador_ws/install/my_bot_controller/share/ament_index/resource_index/packages
+copying resource/my_bot_controller -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/ament_index/resource_index/packages
+copying package.xml -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller
+creating /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/launch
+copying launch/exploracao_autonoma.launch.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/launch
+copying launch/start_barata.launch.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/launch
+copying launch/base_hardware.launch.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/launch
+creating /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/config
+copying config/nav2_params.yaml -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/config
+copying config/base_params.yaml -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/config
+copying config/explore_params.yaml -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/config
+running install_egg_info
+Copying ../../build/my_bot_controller/my_bot_controller.egg-info to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller-0.0.0-py3.10.egg-info
+running install_scripts
+Installing barata script to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/my_bot_controller
+Installing battery script to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/my_bot_controller
+Installing ir script to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/my_bot_controller
+Installing motor_driver script to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/my_bot_controller
+Installing vacuum script to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/my_bot_controller
+writing list of installed files to '/home/andre/robo_aspirador_ws/build/my_bot_controller/install.log'

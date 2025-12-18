@@ -1,0 +1,54 @@
+[0.052s] Invoking command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry -- -j4 -l4
+[0.325s] [ 20%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry.dir/src/CLaserOdometry2D.cpp.o[0m
+[0.329s] [ 40%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2D.cpp.o[0m
+[16.553s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:[m[K In member function ‘[01m[Kvoid rf2o::CLaserOdometry2D::createImagePyramid()[m[K’:
+[16.553s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:223:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kunsigned int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[16.554s]   223 |           if ([01;35m[Kj2 < s_prev[m[K && range[i-1](0, j2) > 0) { r_mean += range[i-1](0, j2); count++; }
+[16.555s]       |               [01;35m[K~~~^~~~~~~~[m[K
+[16.555s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:224:20:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kunsigned int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[16.556s]   224 |           if ([01;35m[Kj2+1 < s_prev[m[K && range[i-1](0, j2+1) > 0) { r_mean += range[i-1](0, j2+1); count++; }
+[16.557s]       |               [01;35m[K~~~~~^~~~~~~~[m[K
+[16.591s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:[m[K In member function ‘[01m[Kvoid rf2o::CLaserOdometry2D::createImagePyramid()[m[K’:
+[16.591s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:223:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kunsigned int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[16.592s]   223 |           if ([01;35m[Kj2 < s_prev[m[K && range[i-1](0, j2) > 0) { r_mean += range[i-1](0, j2); count++; }
+[16.593s]       |               [01;35m[K~~~^~~~~~~~[m[K
+[16.594s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:224:20:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kunsigned int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[16.594s]   224 |           if ([01;35m[Kj2+1 < s_prev[m[K && range[i-1](0, j2+1) > 0) { r_mean += range[i-1](0, j2+1); count++; }
+[16.595s]       |               [01;35m[K~~~~~^~~~~~~~[m[K
+[16.877s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:[m[K In member function ‘[01m[Kvoid rf2o::CLaserOdometry2D::performWarping()[m[K’:
+[16.878s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:380:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kr_w[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[16.879s]   380 |         float [01;35m[Kr_w[m[K = std::sqrt(x_rot*x_rot + y_rot*y_rot);
+[16.879s]       |               [01;35m[K^~~[m[K
+[16.916s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:[m[K In member function ‘[01m[Kvoid rf2o::CLaserOdometry2D::performWarping()[m[K’:
+[16.917s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:380:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kr_w[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[16.918s]   380 |         float [01;35m[Kr_w[m[K = std::sqrt(x_rot*x_rot + y_rot*y_rot);
+[16.919s]       |               [01;35m[K^~~[m[K
+[39.302s] [ 60%] [32m[1mLinking CXX static library librf2o_laser_odometry.a[0m
+[39.435s] [ 80%] [32m[1mLinking CXX executable rf2o_laser_odometry_node[0m
+[39.847s] [ 80%] Built target rf2o_laser_odometry
+[43.278s] [100%] Built target rf2o_laser_odometry_node
+[43.319s] Invoked command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry -- -j4 -l4
+[43.365s] Invoking command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry
+[43.393s] -- Install configuration: ""
+[43.395s] -- Execute custom install script
+[43.396s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/lib/rf2o_laser_odometry/rf2o_laser_odometry_node
+[43.398s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o.launch.py
+[43.399s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o_laser_odometry.launch.py
+[43.400s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o.launch.py
+[43.401s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o_laser_odometry.launch.py
+[43.402s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/package_run_dependencies/rf2o_laser_odometry
+[43.403s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/parent_prefix_path/rf2o_laser_odometry
+[43.404s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.sh
+[43.405s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.dsv
+[43.406s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.sh
+[43.407s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.dsv
+[43.408s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.bash
+[43.409s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.sh
+[43.410s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.zsh
+[43.411s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.dsv
+[43.411s] -- Symlinking: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv
+[43.447s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/packages/rf2o_laser_odometry
+[43.448s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig.cmake
+[43.449s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig-version.cmake
+[43.450s] -- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.xml
+[43.457s] Invoked command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry

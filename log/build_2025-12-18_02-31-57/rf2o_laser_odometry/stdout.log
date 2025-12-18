@@ -1,0 +1,3 @@
+[35m[1mConsolidate compiler generated dependencies of target rf2o_laser_odometry_node[0m
+[ 40%] Built target rf2o_laser_odometry
+[ 60%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o[0m

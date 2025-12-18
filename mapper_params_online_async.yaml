@@ -1,0 +1,31 @@
+slam_toolbox:
+  ros__parameters:
+
+    # --- Configurações Principais ---
+    use_sim_time: False
+    
+    # É AQUI QUE ESTÁ O SEGREDO:
+    odom_frame: odom
+    map_frame: map
+    base_frame: base_link  # Mudamos de base_footprint para base_link
+    scan_topic: /scan
+
+    # --- Configurações de Mapeamento (Otimizadas para Pi) ---
+    mode: mapping
+    map_file_name: serial_map
+    map_start_pose: [0.0, 0.0, 0.0]
+    
+    # Frequência de atualização (baixamos um pouco para aliviar o Pi)
+    transform_publish_period: 0.05 # 20Hz
+    map_update_interval: 1.0
+    
+    # Configurações do Laser
+    max_laser_range: 12.0 # Ajuste conforme seu sensor (ex: RPLidar A1 é 12m)
+    minimum_time_interval: 0.1
+    transform_timeout: 0.5 # Dá mais tempo para o TF chegar (ajuda no erro de Odom)
+    
+    # Solver (Matemática do SLAM)
+    solver_plugin: solver_plugins::CeresSolver
+    ceres_linear_solver: SPARSE_NORMAL_CHOLESKY
+    ceres_preconditioner: SCHUR_JACOBI
+    ceres_trust_strategy: LEVENBERG_MARQUARDT

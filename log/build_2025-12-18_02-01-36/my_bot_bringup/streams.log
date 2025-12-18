@@ -1,0 +1,33 @@
+[4.901s] Invoking command in '/home/andre/robo_aspirador_ws/src/my_bot_bringup': PYTHONPATH=/home/andre/robo_aspirador_ws/build/my_bot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_bot_bringup build --build-base /home/andre/robo_aspirador_ws/build/my_bot_bringup/build install --record /home/andre/robo_aspirador_ws/build/my_bot_bringup/install.log --single-version-externally-managed install_data
+[6.256s] running egg_info
+[6.258s] creating ../../build/my_bot_bringup/my_bot_bringup.egg-info
+[6.259s] writing ../../build/my_bot_bringup/my_bot_bringup.egg-info/PKG-INFO
+[6.261s] writing dependency_links to ../../build/my_bot_bringup/my_bot_bringup.egg-info/dependency_links.txt
+[6.261s] writing entry points to ../../build/my_bot_bringup/my_bot_bringup.egg-info/entry_points.txt
+[6.262s] writing requirements to ../../build/my_bot_bringup/my_bot_bringup.egg-info/requires.txt
+[6.263s] writing top-level names to ../../build/my_bot_bringup/my_bot_bringup.egg-info/top_level.txt
+[6.264s] writing manifest file '../../build/my_bot_bringup/my_bot_bringup.egg-info/SOURCES.txt'
+[6.272s] reading manifest file '../../build/my_bot_bringup/my_bot_bringup.egg-info/SOURCES.txt'
+[6.276s] writing manifest file '../../build/my_bot_bringup/my_bot_bringup.egg-info/SOURCES.txt'
+[6.278s] running build
+[6.279s] running build_py
+[6.280s] creating /home/andre/robo_aspirador_ws/build/my_bot_bringup/build
+[6.282s] creating /home/andre/robo_aspirador_ws/build/my_bot_bringup/build/lib
+[6.283s] creating /home/andre/robo_aspirador_ws/build/my_bot_bringup/build/lib/my_bot_bringup
+[6.285s] copying my_bot_bringup/__init__.py -> /home/andre/robo_aspirador_ws/build/my_bot_bringup/build/lib/my_bot_bringup
+[6.287s] running install
+[6.289s] running install_lib
+[6.294s] creating /home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages/my_bot_bringup
+[6.296s] copying /home/andre/robo_aspirador_ws/build/my_bot_bringup/build/lib/my_bot_bringup/__init__.py -> /home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages/my_bot_bringup
+[6.299s] byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages/my_bot_bringup/__init__.py to __init__.cpython-310.pyc
+[6.301s] running install_data
+[6.303s] creating /home/andre/robo_aspirador_ws/install/my_bot_bringup/share/ament_index
+[6.304s] creating /home/andre/robo_aspirador_ws/install/my_bot_bringup/share/ament_index/resource_index
+[6.305s] creating /home/andre/robo_aspirador_ws/install/my_bot_bringup/share/ament_index/resource_index/packages
+[6.307s] copying resource/my_bot_bringup -> /home/andre/robo_aspirador_ws/install/my_bot_bringup/share/ament_index/resource_index/packages
+[6.309s] copying package.xml -> /home/andre/robo_aspirador_ws/install/my_bot_bringup/share/my_bot_bringup
+[6.310s] running install_egg_info
+[6.320s] Copying ../../build/my_bot_bringup/my_bot_bringup.egg-info to /home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages/my_bot_bringup-0.0.0-py3.10.egg-info
+[6.331s] running install_scripts
+[6.425s] writing list of installed files to '/home/andre/robo_aspirador_ws/build/my_bot_bringup/install.log'
+[6.572s] Invoked command in '/home/andre/robo_aspirador_ws/src/my_bot_bringup' returned '0': PYTHONPATH=/home/andre/robo_aspirador_ws/build/my_bot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_bot_bringup build --build-base /home/andre/robo_aspirador_ws/build/my_bot_bringup/build install --record /home/andre/robo_aspirador_ws/build/my_bot_bringup/install.log --single-version-externally-managed install_data

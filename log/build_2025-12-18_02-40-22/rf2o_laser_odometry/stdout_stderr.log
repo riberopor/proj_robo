@@ -1,0 +1,20 @@
+[35m[1mConsolidate compiler generated dependencies of target rf2o_laser_odometry_node[0m
+[ 40%] Built target rf2o_laser_odometry
+[ 60%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o[0m
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:[m[K In member function ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::LaserCallBack(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:64:32:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Krf2o::CLaserOdometry2D::is_initialized[m[K’ from type ‘[01m[Kbool (rf2o::CLaserOdometry2D::)()[m[K’ to type ‘[01m[Kbool[m[K’
+   64 |   if (rf2o_ref_->is_initialized[01;31m[K)[m[K
+      |                                [01;31m[K^[m[K
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:73:30:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[KEigen::Isometry3d[m[K’ {aka ‘[01m[KEigen::Transform<double, 3, 1>[m[K’} to ‘[01m[Kconst Pose&[m[K’ {aka ‘[01m[Kconst geometry_msgs::msg::Pose_<std::allocator<void> >&[m[K’}
+   73 |       rf2o_ref_->init(*scan, [01;31m[Kinitial_pose[m[K);
+      |                              [01;31m[K^~~~~~~~~~~~[m[K
+      |                              [01;31m[K|[m[K
+      |                              [01;31m[KEigen::Isometry3d {aka Eigen::Transform<double, 3, 1>}[m[K
+In file included from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:10[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:1[m[K:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:80:45:[m[K [01;36m[Knote: [m[K  initializing argument 2 of ‘[01m[Kvoid rf2o::CLaserOdometry2D::init(const LaserScan&, const Pose&)[m[K’
+   80 |             [01;36m[Kconst geometry_msgs::msg::Pose& initial_robot_pose[m[K);
+      |             [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/rf2o_laser_odometry_node.dir/build.make:76: CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/rf2o_laser_odometry_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

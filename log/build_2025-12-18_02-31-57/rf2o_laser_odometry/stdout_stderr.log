@@ -1,0 +1,172 @@
+[35m[1mConsolidate compiler generated dependencies of target rf2o_laser_odometry_node[0m
+[ 40%] Built target rf2o_laser_odometry
+[ 60%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o[0m
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:[m[K In constructor ‘[01m[Krf2o::CLaserOdometry2DNode::CLaserOdometry2DNode()[m[K’:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:8:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kinit[m[K’ was not declared in this scope; did you mean ‘[01m[Krclcpp::init[m[K’?
+    8 |   [01;31m[Kinit[m[K();
+      |   [01;31m[K^~~~[m[K
+      |   [32m[Krclcpp::init[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:26[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:1[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/utilities.hpp:75:1:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::init[m[K’ declared here
+   75 | [01;36m[Kinit[m[K(
+      | [01;36m[K^~~~[m[K
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:[m[K At global scope:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:11:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::init()[m[K’
+   11 | void [01;31m[Krf2o[m[K::CLaserOdometry2DNode::init()
+      |      [01;31m[K^~~~[m[K
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:11:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::init()[m[K’
+In file included from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:1[m[K:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:14:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass rf2o::CLaserOdometry2DNode[m[K’ defined here
+   14 | class [01;36m[KCLaserOdometry2DNode[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:[m[K In member function ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::initPoseCallBack(nav_msgs::msg::Odometry_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:56:118:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KEigen::Transform<double, 2, 1>::Transform(geometry_msgs::msg::Point_<std::allocator<void> >::_x_type&, geometry_msgs::msg::Point_<std::allocator<void> >::_y_type&, double)[m[K’
+   56 |   rf2o::Pose2d pose_aux(msg->pose.pose.position.x, msg->pose.pose.position.y, tf2::getYaw(msg->pose.pose.orientation)[01;31m[K)[m[K;
+      |                                                                                                                      [01;31m[K^[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Geometry:44[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:6[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:32[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:1[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:1[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:633:37:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class OtherScalarType> Eigen::Transform<Scalar, Dim, Mode, _Options>::Transform(const Eigen::Transform<NewScalarType, Dim, Mode, Options>&) [with OtherScalarType = OtherScalarType; _Scalar = double; int _Dim = 2; int _Mode = 1; int _Options = 0][m[K’
+  633 |   EIGEN_DEVICE_FUNC inline explicit [01;36m[KTransform[m[K(const Transform<OtherScalarType,Dim,Mode,Options>& other)
+      |                                     [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:633:37:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:56:118:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::Transform<NewScalarType, 2, 1, 0>[m[K’ and ‘[01m[Kgeometry_msgs::msg::Point_<std::allocator<void> >::_x_type[m[K’ {aka ‘[01m[Kdouble[m[K’}
+   56 |   rf2o::Pose2d pose_aux(msg->pose.pose.position.x, msg->pose.pose.position.y, tf2::getYaw(msg->pose.pose.orientation)[01;36m[K)[m[K;
+      |                                                                                                                      [01;36m[K^[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Geometry:44[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:6[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:32[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:1[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:1[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:356:21:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class OtherDerived> Eigen::Transform<Scalar, Dim, Mode, _Options>::Transform(const Eigen::ReturnByValue<OtherDerived>&) [with OtherDerived = OtherDerived; _Scalar = double; int _Dim = 2; int _Mode = 1; int _Options = 0][m[K’
+  356 |   EIGEN_DEVICE_FUNC [01;36m[KTransform[m[K(const ReturnByValue<OtherDerived>& other)
+      |                     [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:356:21:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:56:118:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::ReturnByValue<Derived>[m[K’ and ‘[01m[Kgeometry_msgs::msg::Point_<std::allocator<void> >::_x_type[m[K’ {aka ‘[01m[Kdouble[m[K’}
+   56 |   rf2o::Pose2d pose_aux(msg->pose.pose.position.x, msg->pose.pose.position.y, tf2::getYaw(msg->pose.pose.orientation)[01;36m[K)[m[K;
+      |                                                                                                                      [01;36m[K^[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Geometry:44[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:6[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:32[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:1[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:1[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:315:28:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<int OtherMode, int OtherOptions> Eigen::Transform<Scalar, Dim, Mode, _Options>::Transform(const Eigen::Transform<_Scalar, Dim, OtherMode, OtherOptions>&) [with int OtherMode = OtherMode; int OtherOptions = OtherOptions; _Scalar = double; int _Dim = 2; int _Mode = 1; int _Options = 0][m[K’
+  315 |   EIGEN_DEVICE_FUNC inline [01;36m[KTransform[m[K(const Transform<Scalar,Dim,OtherMode,OtherOptions>& other)
+      |                            [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:315:28:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:56:118:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::Transform<double, 2, OtherMode, OtherOptions>[m[K’ and ‘[01m[Kgeometry_msgs::msg::Point_<std::allocator<void> >::_x_type[m[K’ {aka ‘[01m[Kdouble[m[K’}
+   56 |   rf2o::Pose2d pose_aux(msg->pose.pose.position.x, msg->pose.pose.position.y, tf2::getYaw(msg->pose.pose.orientation)[01;36m[K)[m[K;
+      |                                                                                                                      [01;36m[K^[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Geometry:44[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:6[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:32[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:1[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:1[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:307:28:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<int OtherOptions> Eigen::Transform<Scalar, Dim, Mode, _Options>::Transform(const Eigen::Transform<_Scalar, Dim, Mode, OtherOptions>&) [with int OtherOptions = OtherOptions; _Scalar = double; int _Dim = 2; int _Mode = 1; int _Options = 0][m[K’
+  307 |   EIGEN_DEVICE_FUNC inline [01;36m[KTransform[m[K(const Transform<Scalar,Dim,Mode,OtherOptions>& other)
+      |                            [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:307:28:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:56:118:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::Transform<double, 2, 1, OtherOptions>[m[K’ and ‘[01m[Kgeometry_msgs::msg::Point_<std::allocator<void> >::_x_type[m[K’ {aka ‘[01m[Kdouble[m[K’}
+   56 |   rf2o::Pose2d pose_aux(msg->pose.pose.position.x, msg->pose.pose.position.y, tf2::getYaw(msg->pose.pose.orientation)[01;36m[K)[m[K;
+      |                                                                                                                      [01;36m[K^[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Geometry:44[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:6[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:32[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:1[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:1[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:286:37:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class OtherDerived> Eigen::Transform<Scalar, Dim, Mode, _Options>::Transform(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = OtherDerived; _Scalar = double; int _Dim = 2; int _Mode = 1; int _Options = 0][m[K’
+  286 |   EIGEN_DEVICE_FUNC inline explicit [01;36m[KTransform[m[K(const EigenBase<OtherDerived>& other)
+      |                                     [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:286:37:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:56:118:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::EigenBase<Derived>[m[K’ and ‘[01m[Kgeometry_msgs::msg::Point_<std::allocator<void> >::_x_type[m[K’ {aka ‘[01m[Kdouble[m[K’}
+   56 |   rf2o::Pose2d pose_aux(msg->pose.pose.position.x, msg->pose.pose.position.y, tf2::getYaw(msg->pose.pose.orientation)[01;36m[K)[m[K;
+      |                                                                                                                      [01;36m[K^[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Geometry:44[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:6[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:32[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:1[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:1[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:276:37:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class Derived> Eigen::Transform<Scalar, Dim, Mode, _Options>::Transform(const Eigen::RotationBase<Derived, Dim>&) [with Derived = Derived; _Scalar = double; int _Dim = 2; int _Mode = 1; int _Options = 0][m[K’
+  276 |   EIGEN_DEVICE_FUNC inline explicit [01;36m[KTransform[m[K(const RotationBase<Derived, Dim>& r)
+      |                                     [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:276:37:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:56:118:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::RotationBase<Derived, 2>[m[K’ and ‘[01m[Kgeometry_msgs::msg::Point_<std::allocator<void> >::_x_type[m[K’ {aka ‘[01m[Kdouble[m[K’}
+   56 |   rf2o::Pose2d pose_aux(msg->pose.pose.position.x, msg->pose.pose.position.y, tf2::getYaw(msg->pose.pose.orientation)[01;36m[K)[m[K;
+      |                                                                                                                      [01;36m[K^[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Geometry:44[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:6[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:32[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:1[m[K,
+                 from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:1[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:270:37:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KEigen::Transform<Scalar, Dim, Mode, _Options>::Transform(const Eigen::UniformScaling<_Scalar>&) [with _Scalar = double; int _Dim = 2; int _Mode = 1; int _Options = 0][m[K’
+  270 |   EIGEN_DEVICE_FUNC inline explicit [01;36m[KTransform[m[K(const UniformScaling<Scalar>& s)
+      |                                     [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:270:37:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:265:37:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KEigen::Transform<Scalar, Dim, Mode, _Options>::Transform(const TranslationType&) [with _Scalar = double; int _Dim = 2; int _Mode = 1; int _Options = 0; Eigen::Transform<Scalar, Dim, Mode, _Options>::TranslationType = Eigen::Translation<double, 2>][m[K’
+  265 |   EIGEN_DEVICE_FUNC inline explicit [01;36m[KTransform[m[K(const TranslationType& t)
+      |                                     [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:265:37:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:259:28:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KEigen::Transform<Scalar, Dim, Mode, _Options>::Transform() [with _Scalar = double; int _Dim = 2; int _Mode = 1; int _Options = 0][m[K’
+  259 |   EIGEN_DEVICE_FUNC inline [01;36m[KTransform[m[K()
+      |                            [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:259:28:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 3 provided
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:204:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KEigen::Transform<double, 2, 1>::Transform(const Eigen::Transform<double, 2, 1>&)[m[K’
+  204 | class [01;36m[KTransform[m[K
+      |       [01;36m[K^~~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:204:7:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:204:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KEigen::Transform<double, 2, 1>::Transform(Eigen::Transform<double, 2, 1>&&)[m[K’
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Transform.h:204:7:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:57:3:[m[K [01;31m[Kerror: [m[K‘[01m[Krf2o_ref_[m[K’ was not declared in this scope; did you mean ‘[01m[Krf2o_ref[m[K’?
+   57 |   [01;31m[Krf2o_ref_[m[K->setPose(pose_aux);
+      |   [01;31m[K^~~~~~~~~[m[K
+      |   [32m[Krf2o_ref[m[K
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:[m[K In member function ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::LaserCallBack(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:65:7:[m[K [01;31m[Kerror: [m[K‘[01m[Krf2o_ref_[m[K’ was not declared in this scope; did you mean ‘[01m[Krf2o_ref[m[K’?
+   65 |   if ([01;31m[Krf2o_ref_[m[K->isInitialized())
+      |       [01;31m[K^~~~~~~~~[m[K
+      |       [32m[Krf2o_ref[m[K
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:68:7:[m[K [01;31m[Kerror: [m[K‘[01m[KpublishOdometry[m[K’ was not declared in this scope
+   68 |       [01;31m[KpublishOdometry[m[K(scan->header.stamp);
+      |       [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:72:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kbase_frame_id_[m[K’ was not declared in this scope; did you mean ‘[01m[Kbase_frame_id[m[K’?
+   72 |       rf2o_ref_->init(*scan, [01;31m[Kbase_frame_id_[m[K, odom_frame_id_);
+      |                              [01;31m[K^~~~~~~~~~~~~~[m[K
+      |                              [32m[Kbase_frame_id[m[K
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:72:46:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_frame_id_[m[K’ was not declared in this scope; did you mean ‘[01m[Kodom_frame_id[m[K’?
+   72 |       rf2o_ref_->init(*scan, base_frame_id_, [01;31m[Kodom_frame_id_[m[K);
+      |                                              [01;31m[K^~~~~~~~~~~~~~[m[K
+      |                                              [32m[Kodom_frame_id[m[K
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:[m[K At global scope:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:77:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::publishOdometry(rclcpp::Time)[m[K’
+   77 | void [01;31m[Krf2o[m[K::CLaserOdometry2DNode::publishOdometry(rclcpp::Time stamp)
+      |      [01;31m[K^~~~[m[K
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:77:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::publishOdometry(rclcpp::Time)[m[K’
+In file included from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:1[m[K:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:14:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass rf2o::CLaserOdometry2DNode[m[K’ defined here
+   14 | class [01;36m[KCLaserOdometry2DNode[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:122:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+  122 | }
+      |  [01;31m[K^[m[K
+In file included from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:1[m[K:
+[01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:12:16:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+   12 | namespace rf2o [01;36m[K{[m[K
+      |                [01;36m[K^[m[K
+gmake[2]: *** [CMakeFiles/rf2o_laser_odometry_node.dir/build.make:76: CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/rf2o_laser_odometry_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,101 @@
+[0.054s] Invoking command in '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake /home/andre/robo_aspirador_ws/src/ydlidar_ros2_driver -DCMAKE_INSTALL_PREFIX=/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver
+[0.375s] -- The C compiler identification is GNU 11.4.0
+[0.664s] -- The CXX compiler identification is GNU 11.4.0
+[0.698s] -- Detecting C compiler ABI info
+[1.066s] -- Detecting C compiler ABI info - done
+[1.092s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.093s] -- Detecting C compile features
+[1.094s] -- Detecting C compile features - done
+[1.107s] -- Detecting CXX compiler ABI info
+[1.498s] -- Detecting CXX compiler ABI info - done
+[1.526s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.527s] -- Detecting CXX compile features
+[1.529s] -- Detecting CXX compile features - done
+[1.560s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.526s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.278s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[3.769s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.829s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.904s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.005s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.143s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.575s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.615s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.645s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[5.981s] -- Found FastRTPS: /opt/ros/humble/include  
+[6.425s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.549s] -- Looking for pthread.h
+[7.207s] -- Looking for pthread.h - found
+[7.210s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[8.099s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[8.100s] -- Found Threads: TRUE  
+[8.890s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[9.191s] -- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+[9.442s] -- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+[9.693s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[10.902s] -- Added test 'copyright' to check source files copyright and LICENSE
+[11.305s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[11.308s] -- Configured cppcheck include dirs: /home/andre/robo_aspirador_ws/src/ydlidar_ros2_driver/src
+[11.309s] -- Configured cppcheck exclude dirs and/or files: 
+[11.704s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[11.704s] -- Configured cpplint exclude dirs and/or files: 
+[11.759s] -- Added test 'flake8' to check Python code syntax and style conventions
+[11.840s] -- Added test 'lint_cmake' to check CMake code style
+[11.873s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[12.220s] -- Added test 'uncrustify' to check C / C++ code style
+[12.222s] -- Configured uncrustify additional arguments: 
+[12.275s] -- Added test 'xmllint' to check XML markup files
+[12.288s] -- Configuring done
+[12.416s] -- Generating done
+[12.493s] -- Build files have been written to: /home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver
+[12.624s] Invoked command in '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake /home/andre/robo_aspirador_ws/src/ydlidar_ros2_driver -DCMAKE_INSTALL_PREFIX=/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver
+[12.626s] Invoking command in '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver -- -j4 -l4
+[13.103s] [ 25%] [32mBuilding CXX object CMakeFiles/ydlidar_ros2_driver_node.dir/src/ydlidar_ros2_driver_node.cpp.o[0m
+[13.155s] [ 50%] [32mBuilding CXX object CMakeFiles/ydlidar_ros2_driver_client.dir/src/ydlidar_ros2_driver_client.cpp.o[0m
+[52.188s] [ 75%] [32m[1mLinking CXX executable ydlidar_ros2_driver_node[0m
+[54.865s] [ 75%] Built target ydlidar_ros2_driver_node
+[73.243s] [100%] [32m[1mLinking CXX executable ydlidar_ros2_driver_client[0m
+[75.531s] [100%] Built target ydlidar_ros2_driver_client
+[75.596s] Invoked command in '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver -- -j4 -l4
+[75.607s] Invoking command in '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver
+[75.644s] -- Install configuration: ""
+[75.646s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node
+[75.662s] -- Set runtime path of "/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node" to ""
+[75.663s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client
+[75.692s] -- Set runtime path of "/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client" to ""
+[75.693s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch
+[75.694s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar.py
+[75.695s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch_view.py
+[75.698s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch.py
+[75.700s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params
+[75.701s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TminiPro.yaml
+[75.703s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X2.yaml
+[75.705s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/GS2.yaml
+[75.707s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G2.yaml
+[75.709s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4.yaml
+[75.711s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G1.yaml
+[75.713s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TG.yaml
+[75.715s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/ydlidar.yaml
+[75.717s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TEA.yaml
+[75.719s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4-Pro.yaml
+[75.721s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G6.yaml
+[75.723s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup
+[75.724s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup/initenv.sh
+[75.726s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config
+[75.727s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config/ydlidar.rviz
+[75.730s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/package_run_dependencies/ydlidar_ros2_driver
+[75.732s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/parent_prefix_path/ydlidar_ros2_driver
+[75.735s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.sh
+[75.736s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.dsv
+[75.738s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.sh
+[75.740s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.dsv
+[75.741s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.bash
+[75.743s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.sh
+[75.745s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.zsh
+[75.747s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.dsv
+[75.748s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv
+[75.750s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/packages/ydlidar_ros2_driver
+[75.753s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig.cmake
+[75.754s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig-version.cmake
+[75.756s] -- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.xml
+[75.773s] Invoked command in '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver

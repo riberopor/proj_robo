@@ -1,0 +1,16 @@
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/urdf/my_bot.urdf
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/ament_index/resource_index/package_run_dependencies/my_bot_description
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/ament_index/resource_index/parent_prefix_path/my_bot_description
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/environment/ament_prefix_path.sh
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/environment/ament_prefix_path.dsv
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/environment/path.sh
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/environment/path.dsv
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/local_setup.bash
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/local_setup.sh
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/local_setup.zsh
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/local_setup.dsv
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.dsv
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/ament_index/resource_index/packages/my_bot_description
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/cmake/my_bot_descriptionConfig.cmake
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/cmake/my_bot_descriptionConfig-version.cmake
+/home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.xml

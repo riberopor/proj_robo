@@ -1,0 +1,70 @@
+[4.839s] Invoking command in '/home/andre/robo_aspirador_ws/src/my_bot_controller': CMAKE_PREFIX_PATH=/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/explore_lite PYTHONPATH=/home/andre/robo_aspirador_ws/build/my_bot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_bot_controller build --build-base /home/andre/robo_aspirador_ws/build/my_bot_controller/build install --record /home/andre/robo_aspirador_ws/build/my_bot_controller/install.log --single-version-externally-managed install_data
+[7.362s] running egg_info
+[7.375s] creating ../../build/my_bot_controller/my_bot_controller.egg-info
+[7.376s] writing ../../build/my_bot_controller/my_bot_controller.egg-info/PKG-INFO
+[7.382s] writing dependency_links to ../../build/my_bot_controller/my_bot_controller.egg-info/dependency_links.txt
+[7.383s] writing entry points to ../../build/my_bot_controller/my_bot_controller.egg-info/entry_points.txt
+[7.389s] writing requirements to ../../build/my_bot_controller/my_bot_controller.egg-info/requires.txt
+[7.390s] writing top-level names to ../../build/my_bot_controller/my_bot_controller.egg-info/top_level.txt
+[7.391s] writing manifest file '../../build/my_bot_controller/my_bot_controller.egg-info/SOURCES.txt'
+[7.412s] reading manifest file '../../build/my_bot_controller/my_bot_controller.egg-info/SOURCES.txt'
+[7.422s] writing manifest file '../../build/my_bot_controller/my_bot_controller.egg-info/SOURCES.txt'
+[7.423s] running build
+[7.423s] running build_py
+[7.424s] creating /home/andre/robo_aspirador_ws/build/my_bot_controller/build
+[7.425s] creating /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib
+[7.425s] creating /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+[7.426s] copying my_bot_controller/barata_tonta.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+[7.428s] copying my_bot_controller/barata.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+[7.430s] copying my_bot_controller/__init__.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+[7.431s] copying my_bot_controller/vacuum_node.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+[7.432s] copying my_bot_controller/motor_driver.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+[7.436s] copying my_bot_controller/teste_lidar_andre.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+[7.438s] copying my_bot_controller/battery_node.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+[7.447s] copying my_bot_controller/ir_node.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+[7.449s] copying my_bot_controller/teste_hardware_bruto.py -> /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller
+[7.451s] running install
+[7.453s] running install_lib
+[7.457s] creating /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+[7.459s] copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/barata_tonta.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+[7.461s] copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/barata.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+[7.463s] copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/__init__.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+[7.465s] copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/vacuum_node.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+[7.467s] copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/motor_driver.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+[7.470s] copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/teste_lidar_andre.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+[7.472s] copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/battery_node.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+[7.475s] copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/ir_node.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+[7.477s] copying /home/andre/robo_aspirador_ws/build/my_bot_controller/build/lib/my_bot_controller/teste_hardware_bruto.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller
+[7.481s] byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/barata_tonta.py to barata_tonta.cpython-310.pyc
+[7.487s] byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/barata.py to barata.cpython-310.pyc
+[7.491s] byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/__init__.py to __init__.cpython-310.pyc
+[7.493s] byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/vacuum_node.py to vacuum_node.cpython-310.pyc
+[7.496s] byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/motor_driver.py to motor_driver.cpython-310.pyc
+[7.503s] byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/teste_lidar_andre.py to teste_lidar_andre.cpython-310.pyc
+[7.506s] byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/battery_node.py to battery_node.cpython-310.pyc
+[7.511s] byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/ir_node.py to ir_node.cpython-310.pyc
+[7.515s] byte-compiling /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller/teste_hardware_bruto.py to teste_hardware_bruto.cpython-310.pyc
+[7.517s] running install_data
+[7.518s] creating /home/andre/robo_aspirador_ws/install/my_bot_controller/share/ament_index
+[7.518s] creating /home/andre/robo_aspirador_ws/install/my_bot_controller/share/ament_index/resource_index
+[7.519s] creating /home/andre/robo_aspirador_ws/install/my_bot_controller/share/ament_index/resource_index/packages
+[7.520s] copying resource/my_bot_controller -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/ament_index/resource_index/packages
+[7.521s] copying package.xml -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller
+[7.522s] creating /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/launch
+[7.527s] copying launch/exploracao_autonoma.launch.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/launch
+[7.527s] copying launch/start_barata.launch.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/launch
+[7.535s] copying launch/base_hardware.launch.py -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/launch
+[7.538s] creating /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/config
+[7.539s] copying config/nav2_params.yaml -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/config
+[7.542s] copying config/base_params.yaml -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/config
+[7.545s] copying config/explore_params.yaml -> /home/andre/robo_aspirador_ws/install/my_bot_controller/share/my_bot_controller/config
+[7.548s] running install_egg_info
+[7.558s] Copying ../../build/my_bot_controller/my_bot_controller.egg-info to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller-0.0.0-py3.10.egg-info
+[7.580s] running install_scripts
+[7.701s] Installing barata script to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/my_bot_controller
+[7.702s] Installing battery script to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/my_bot_controller
+[7.703s] Installing ir script to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/my_bot_controller
+[7.704s] Installing motor_driver script to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/my_bot_controller
+[7.705s] Installing vacuum script to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/my_bot_controller
+[7.707s] writing list of installed files to '/home/andre/robo_aspirador_ws/build/my_bot_controller/install.log'
+[7.870s] Invoked command in '/home/andre/robo_aspirador_ws/src/my_bot_controller' returned '0': CMAKE_PREFIX_PATH=/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/explore_lite PYTHONPATH=/home/andre/robo_aspirador_ws/build/my_bot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_bot_controller build --build-base /home/andre/robo_aspirador_ws/build/my_bot_controller/build install --record /home/andre/robo_aspirador_ws/build/my_bot_controller/install.log --single-version-externally-managed install_data

@@ -1,0 +1,22 @@
+[0.130s] Invoking command in '/home/andre/robo_aspirador_ws/build/my_bot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/my_bot_description -- -j4 -l4
+[1.598s] Invoked command in '/home/andre/robo_aspirador_ws/build/my_bot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/my_bot_description -- -j4 -l4
+[1.642s] Invoking command in '/home/andre/robo_aspirador_ws/build/my_bot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/my_bot_description
+[1.674s] -- Install configuration: ""
+[1.676s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/urdf
+[1.677s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/urdf/my_bot.urdf
+[1.678s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/ament_index/resource_index/package_run_dependencies/my_bot_description
+[1.679s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/ament_index/resource_index/parent_prefix_path/my_bot_description
+[1.681s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/environment/ament_prefix_path.sh
+[1.687s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/environment/ament_prefix_path.dsv
+[1.693s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/environment/path.sh
+[1.695s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/environment/path.dsv
+[1.696s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/local_setup.bash
+[1.697s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/local_setup.sh
+[1.700s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/local_setup.zsh
+[1.713s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/local_setup.dsv
+[1.719s] -- Installing: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.dsv
+[1.729s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/ament_index/resource_index/packages/my_bot_description
+[1.732s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/cmake/my_bot_descriptionConfig.cmake
+[1.738s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/cmake/my_bot_descriptionConfig-version.cmake
+[1.738s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.xml
+[1.779s] Invoked command in '/home/andre/robo_aspirador_ws/build/my_bot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/my_bot_description

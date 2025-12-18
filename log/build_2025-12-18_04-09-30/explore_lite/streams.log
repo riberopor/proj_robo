@@ -1,0 +1,36 @@
+[0.121s] Invoking command in '/home/andre/robo_aspirador_ws/build/explore_lite': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/explore_lite -- -j4 -l4
+[0.480s] [ 20%] Built target gtest_main
+[0.501s] [ 40%] Built target gtest
+[0.572s] [ 80%] Built target explore
+[0.645s] [100%] Built target test_explore
+[1.611s] Invoked command in '/home/andre/robo_aspirador_ws/build/explore_lite' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/explore_lite -- -j4 -l4
+[1.621s] Invoking command in '/home/andre/robo_aspirador_ws/build/explore_lite': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/explore_lite
+[1.692s] -- Install configuration: ""
+[1.693s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/include/explore/
+[1.694s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/include/explore//frontier_search.h
+[1.695s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/include/explore//costmap_client.h
+[1.696s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/include/explore//costmap_tools.h
+[1.696s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/include/explore//explore.h
+[1.697s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/config
+[1.698s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/config/params_costmap.yaml
+[1.699s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/config/params.yaml
+[1.699s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/launch
+[1.700s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/launch/explore.launch.py
+[1.701s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/lib/explore_lite/explore
+[1.703s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/ament_index/resource_index/package_run_dependencies/explore_lite
+[1.704s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/ament_index/resource_index/parent_prefix_path/explore_lite
+[1.704s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/environment/ament_prefix_path.sh
+[1.705s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/environment/ament_prefix_path.dsv
+[1.708s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/environment/path.sh
+[1.708s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/environment/path.dsv
+[1.709s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/local_setup.bash
+[1.710s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/local_setup.sh
+[1.711s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/local_setup.zsh
+[1.715s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/local_setup.dsv
+[1.716s] -- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.dsv
+[1.718s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/ament_index/resource_index/packages/explore_lite
+[1.739s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.740s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/cmake/explore_liteConfig.cmake
+[1.741s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/cmake/explore_liteConfig-version.cmake
+[1.742s] -- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.xml
+[1.838s] Invoked command in '/home/andre/robo_aspirador_ws/build/explore_lite' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/andre/robo_aspirador_ws/build/explore_lite

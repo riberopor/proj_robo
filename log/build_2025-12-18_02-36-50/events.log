@@ -1,0 +1,329 @@
+[0.000000] (-) TimerEvent: {}
+[0.001494] (-) JobUnselected: {'identifier': 'explore_lite'}
+[0.002019] (-) JobUnselected: {'identifier': 'multirobot_map_merge'}
+[0.002106] (-) JobUnselected: {'identifier': 'my_bot_bringup'}
+[0.002183] (-) JobUnselected: {'identifier': 'my_bot_controller'}
+[0.002257] (-) JobUnselected: {'identifier': 'my_bot_description'}
+[0.002333] (-) JobUnselected: {'identifier': 'ydlidar_ros2_driver'}
+[0.002413] (rf2o_laser_odometry) JobQueued: {'identifier': 'rf2o_laser_odometry', 'dependencies': OrderedDict()}
+[0.002497] (rf2o_laser_odometry) JobStarted: {'identifier': 'rf2o_laser_odometry'}
+[0.041559] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'cmake'}
+[0.044845] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'build'}
+[0.048075] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry', '--', '-j4', '-l4'], 'cwd': '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LIBRARY_PATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('USER', 'andre'), ('SSH_CLIENT', '10.19.11.237 40992 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/opt/ortools_vendor/lib:/opt/ros/humble/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/andre'), ('OLDPWD', '/home/andre/robo_aspirador_ws'), ('SSH_TTY', '/dev/pts/4'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install:/home/andre/robo_aspirador_ws/src/my_bot_controller/my_bot_controller/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'andre'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/andre/.local/bin:/opt/ros/humble/opt/ortools_vendor/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/explore_lite:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.19.11.237 40992 10.19.11.211 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CPATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/include:/home/andre/robo_aspirador_ws/install/fields2cover/include'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/explore_lite:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble')]), 'shell': False}
+[0.099050] (-) TimerEvent: {}
+[0.200002] (-) TimerEvent: {}
+[0.257711] (rf2o_laser_odometry) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rf2o_laser_odometry_node\x1b[0m\n'}
+[0.300172] (-) TimerEvent: {}
+[0.322799] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 40%] Built target rf2o_laser_odometry\n'}
+[0.391476] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o\x1b[0m\n'}
+[0.400380] (-) TimerEvent: {}
+[0.501157] (-) TimerEvent: {}
+[0.601788] (-) TimerEvent: {}
+[0.702506] (-) TimerEvent: {}
+[0.803183] (-) TimerEvent: {}
+[0.903857] (-) TimerEvent: {}
+[1.004448] (-) TimerEvent: {}
+[1.105076] (-) TimerEvent: {}
+[1.205689] (-) TimerEvent: {}
+[1.306312] (-) TimerEvent: {}
+[1.406959] (-) TimerEvent: {}
+[1.507597] (-) TimerEvent: {}
+[1.608294] (-) TimerEvent: {}
+[1.708963] (-) TimerEvent: {}
+[1.809622] (-) TimerEvent: {}
+[1.910252] (-) TimerEvent: {}
+[2.010931] (-) TimerEvent: {}
+[2.111590] (-) TimerEvent: {}
+[2.212221] (-) TimerEvent: {}
+[2.312847] (-) TimerEvent: {}
+[2.413457] (-) TimerEvent: {}
+[2.514101] (-) TimerEvent: {}
+[2.614805] (-) TimerEvent: {}
+[2.715547] (-) TimerEvent: {}
+[2.816430] (-) TimerEvent: {}
+[2.917297] (-) TimerEvent: {}
+[3.018076] (-) TimerEvent: {}
+[3.118794] (-) TimerEvent: {}
+[3.219533] (-) TimerEvent: {}
+[3.320222] (-) TimerEvent: {}
+[3.420924] (-) TimerEvent: {}
+[3.521628] (-) TimerEvent: {}
+[3.622348] (-) TimerEvent: {}
+[3.723153] (-) TimerEvent: {}
+[3.823939] (-) TimerEvent: {}
+[3.924752] (-) TimerEvent: {}
+[4.025477] (-) TimerEvent: {}
+[4.126189] (-) TimerEvent: {}
+[4.226940] (-) TimerEvent: {}
+[4.327679] (-) TimerEvent: {}
+[4.428446] (-) TimerEvent: {}
+[4.529120] (-) TimerEvent: {}
+[4.629841] (-) TimerEvent: {}
+[4.730680] (-) TimerEvent: {}
+[4.831358] (-) TimerEvent: {}
+[4.932065] (-) TimerEvent: {}
+[5.032774] (-) TimerEvent: {}
+[5.133592] (-) TimerEvent: {}
+[5.234336] (-) TimerEvent: {}
+[5.335203] (-) TimerEvent: {}
+[5.436001] (-) TimerEvent: {}
+[5.536713] (-) TimerEvent: {}
+[5.637427] (-) TimerEvent: {}
+[5.738241] (-) TimerEvent: {}
+[5.839018] (-) TimerEvent: {}
+[5.939771] (-) TimerEvent: {}
+[6.040571] (-) TimerEvent: {}
+[6.141263] (-) TimerEvent: {}
+[6.241935] (-) TimerEvent: {}
+[6.342628] (-) TimerEvent: {}
+[6.443391] (-) TimerEvent: {}
+[6.544167] (-) TimerEvent: {}
+[6.644872] (-) TimerEvent: {}
+[6.745574] (-) TimerEvent: {}
+[6.846295] (-) TimerEvent: {}
+[6.947119] (-) TimerEvent: {}
+[7.047819] (-) TimerEvent: {}
+[7.148511] (-) TimerEvent: {}
+[7.249289] (-) TimerEvent: {}
+[7.350039] (-) TimerEvent: {}
+[7.450767] (-) TimerEvent: {}
+[7.551456] (-) TimerEvent: {}
+[7.652152] (-) TimerEvent: {}
+[7.752834] (-) TimerEvent: {}
+[7.853514] (-) TimerEvent: {}
+[7.954286] (-) TimerEvent: {}
+[8.055042] (-) TimerEvent: {}
+[8.155770] (-) TimerEvent: {}
+[8.256623] (-) TimerEvent: {}
+[8.357340] (-) TimerEvent: {}
+[8.458054] (-) TimerEvent: {}
+[8.558779] (-) TimerEvent: {}
+[8.659477] (-) TimerEvent: {}
+[8.760183] (-) TimerEvent: {}
+[8.860878] (-) TimerEvent: {}
+[8.961687] (-) TimerEvent: {}
+[9.062421] (-) TimerEvent: {}
+[9.163168] (-) TimerEvent: {}
+[9.263880] (-) TimerEvent: {}
+[9.364618] (-) TimerEvent: {}
+[9.465353] (-) TimerEvent: {}
+[9.566092] (-) TimerEvent: {}
+[9.666833] (-) TimerEvent: {}
+[9.767583] (-) TimerEvent: {}
+[9.868286] (-) TimerEvent: {}
+[9.968977] (-) TimerEvent: {}
+[10.069736] (-) TimerEvent: {}
+[10.170440] (-) TimerEvent: {}
+[10.271221] (-) TimerEvent: {}
+[10.371988] (-) TimerEvent: {}
+[10.472727] (-) TimerEvent: {}
+[10.573512] (-) TimerEvent: {}
+[10.674272] (-) TimerEvent: {}
+[10.774994] (-) TimerEvent: {}
+[10.875682] (-) TimerEvent: {}
+[10.976395] (-) TimerEvent: {}
+[11.077091] (-) TimerEvent: {}
+[11.177772] (-) TimerEvent: {}
+[11.278541] (-) TimerEvent: {}
+[11.379326] (-) TimerEvent: {}
+[11.480034] (-) TimerEvent: {}
+[11.580750] (-) TimerEvent: {}
+[11.681472] (-) TimerEvent: {}
+[11.782164] (-) TimerEvent: {}
+[11.882901] (-) TimerEvent: {}
+[11.983593] (-) TimerEvent: {}
+[12.084292] (-) TimerEvent: {}
+[12.184984] (-) TimerEvent: {}
+[12.285660] (-) TimerEvent: {}
+[12.386316] (-) TimerEvent: {}
+[12.487079] (-) TimerEvent: {}
+[12.587845] (-) TimerEvent: {}
+[12.688557] (-) TimerEvent: {}
+[12.789306] (-) TimerEvent: {}
+[12.890194] (-) TimerEvent: {}
+[12.991508] (-) TimerEvent: {}
+[13.092227] (-) TimerEvent: {}
+[13.192943] (-) TimerEvent: {}
+[13.293696] (-) TimerEvent: {}
+[13.394447] (-) TimerEvent: {}
+[13.495183] (-) TimerEvent: {}
+[13.595899] (-) TimerEvent: {}
+[13.696621] (-) TimerEvent: {}
+[13.797333] (-) TimerEvent: {}
+[13.898083] (-) TimerEvent: {}
+[13.998915] (-) TimerEvent: {}
+[14.099607] (-) TimerEvent: {}
+[14.200299] (-) TimerEvent: {}
+[14.300962] (-) TimerEvent: {}
+[14.401660] (-) TimerEvent: {}
+[14.502384] (-) TimerEvent: {}
+[14.603195] (-) TimerEvent: {}
+[14.703906] (-) TimerEvent: {}
+[14.804651] (-) TimerEvent: {}
+[14.905351] (-) TimerEvent: {}
+[15.006041] (-) TimerEvent: {}
+[15.106774] (-) TimerEvent: {}
+[15.207468] (-) TimerEvent: {}
+[15.308206] (-) TimerEvent: {}
+[15.408910] (-) TimerEvent: {}
+[15.509623] (-) TimerEvent: {}
+[15.610332] (-) TimerEvent: {}
+[15.711112] (-) TimerEvent: {}
+[15.811815] (-) TimerEvent: {}
+[15.912515] (-) TimerEvent: {}
+[15.915829] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid rf2o::CLaserOdometry2DNode::initPoseCallBack(nav_msgs::msg::Odometry_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.916512] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:62:14:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing element_type = class rf2o::CLaserOdometry2D\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass rf2o::CLaserOdometry2D\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[KsetPose\x1b[m\x1b[K\xe2\x80\x99; did you mean \xe2\x80\x98\x1b[01m\x1b[KgetPose\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[15.916946] (rf2o_laser_odometry) StderrLine: {'line': b'   62 |   rf2o_ref_->\x1b[01;31m\x1b[KsetPose\x1b[m\x1b[K(pose_aux);\n'}
+[15.917317] (rf2o_laser_odometry) StderrLine: {'line': b'      |              \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[15.917678] (rf2o_laser_odometry) StderrLine: {'line': b'      |              \x1b[32m\x1b[KgetPose\x1b[m\x1b[K\n'}
+[15.925061] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid rf2o::CLaserOdometry2DNode::LaserCallBack(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.926075] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:67:18:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing element_type = class rf2o::CLaserOdometry2D\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass rf2o::CLaserOdometry2D\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[KisInitialized\x1b[m\x1b[K\xe2\x80\x99; did you mean \xe2\x80\x98\x1b[01m\x1b[Kis_initialized\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[15.926532] (rf2o_laser_odometry) StderrLine: {'line': b'   67 |   if (rf2o_ref_->\x1b[01;31m\x1b[KisInitialized\x1b[m\x1b[K())\n'}
+[15.926981] (rf2o_laser_odometry) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.927360] (rf2o_laser_odometry) StderrLine: {'line': b'      |                  \x1b[32m\x1b[Kis_initialized\x1b[m\x1b[K\n'}
+[15.927702] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:74:22:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Krf2o::CLaserOdometry2D::init(std::__shared_ptr_access<sensor_msgs::msg::LaserScan_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type&, std::string&, std::string&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[15.928090] (rf2o_laser_odometry) StderrLine: {'line': b'   74 |       \x1b[01;31m\x1b[Krf2o_ref_->init(*scan, base_frame_id_, odom_frame_id_)\x1b[m\x1b[K;\n'}
+[15.928746] (rf2o_laser_odometry) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.929161] (rf2o_laser_odometry) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:10\x1b[m\x1b[K,\n'}
+[15.929564] (rf2o_laser_odometry) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:1\x1b[m\x1b[K:\n'}
+[15.929951] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:79:8:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kvoid rf2o::CLaserOdometry2D::init(const LaserScan&, const Pose&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[15.930335] (rf2o_laser_odometry) StderrLine: {'line': b'   79 |   void \x1b[01;36m\x1b[Kinit\x1b[m\x1b[K(const sensor_msgs::msg::LaserScan& scan,\n'}
+[15.930736] (rf2o_laser_odometry) StderrLine: {'line': b'      |        \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[15.931145] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:79:8:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 2 arguments, 3 provided\n'}
+[15.931544] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid rf2o::CLaserOdometry2DNode::publishOdometry(rclcpp::Time)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.931922] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:81:49:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kconversion from \xe2\x80\x98\x1b[01m\x1b[KTransform<[...],\x1b[01;32m\x1b[K3\x1b[m\x1b[K,[...]>\x1b[m\x1b[K\xe2\x80\x99 to non-scalar type \xe2\x80\x98\x1b[01m\x1b[KTransform<[...],\x1b[01;32m\x1b[K2\x1b[m\x1b[K,[...]>\x1b[m\x1b[K\xe2\x80\x99 requested\n'}
+[15.932348] (rf2o_laser_odometry) StderrLine: {'line': b'   81 |   rf2o::Pose2d current_pose = \x1b[01;31m\x1b[Krf2o_ref_->getPose()\x1b[m\x1b[K;\n'}
+[15.932756] (rf2o_laser_odometry) StderrLine: {'line': b'      |                               \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[16.012706] (-) TimerEvent: {}
+[16.113426] (-) TimerEvent: {}
+[16.214127] (-) TimerEvent: {}
+[16.314826] (-) TimerEvent: {}
+[16.415546] (-) TimerEvent: {}
+[16.516290] (-) TimerEvent: {}
+[16.616997] (-) TimerEvent: {}
+[16.717693] (-) TimerEvent: {}
+[16.818413] (-) TimerEvent: {}
+[16.919130] (-) TimerEvent: {}
+[17.019805] (-) TimerEvent: {}
+[17.120513] (-) TimerEvent: {}
+[17.221214] (-) TimerEvent: {}
+[17.321904] (-) TimerEvent: {}
+[17.422602] (-) TimerEvent: {}
+[17.523333] (-) TimerEvent: {}
+[17.624037] (-) TimerEvent: {}
+[17.724729] (-) TimerEvent: {}
+[17.825414] (-) TimerEvent: {}
+[17.926103] (-) TimerEvent: {}
+[18.026821] (-) TimerEvent: {}
+[18.127504] (-) TimerEvent: {}
+[18.228219] (-) TimerEvent: {}
+[18.328962] (-) TimerEvent: {}
+[18.429651] (-) TimerEvent: {}
+[18.530340] (-) TimerEvent: {}
+[18.631089] (-) TimerEvent: {}
+[18.731795] (-) TimerEvent: {}
+[18.832502] (-) TimerEvent: {}
+[18.933194] (-) TimerEvent: {}
+[19.033974] (-) TimerEvent: {}
+[19.134692] (-) TimerEvent: {}
+[19.235369] (-) TimerEvent: {}
+[19.336105] (-) TimerEvent: {}
+[19.436789] (-) TimerEvent: {}
+[19.537488] (-) TimerEvent: {}
+[19.638171] (-) TimerEvent: {}
+[19.738881] (-) TimerEvent: {}
+[19.839702] (-) TimerEvent: {}
+[19.940419] (-) TimerEvent: {}
+[20.041115] (-) TimerEvent: {}
+[20.141778] (-) TimerEvent: {}
+[20.242449] (-) TimerEvent: {}
+[20.343224] (-) TimerEvent: {}
+[20.443927] (-) TimerEvent: {}
+[20.544631] (-) TimerEvent: {}
+[20.645325] (-) TimerEvent: {}
+[20.746017] (-) TimerEvent: {}
+[20.846742] (-) TimerEvent: {}
+[20.947436] (-) TimerEvent: {}
+[21.048115] (-) TimerEvent: {}
+[21.148817] (-) TimerEvent: {}
+[21.249549] (-) TimerEvent: {}
+[21.350268] (-) TimerEvent: {}
+[21.451053] (-) TimerEvent: {}
+[21.551773] (-) TimerEvent: {}
+[21.652507] (-) TimerEvent: {}
+[21.753193] (-) TimerEvent: {}
+[21.853883] (-) TimerEvent: {}
+[21.954596] (-) TimerEvent: {}
+[22.055295] (-) TimerEvent: {}
+[22.155981] (-) TimerEvent: {}
+[22.256668] (-) TimerEvent: {}
+[22.357356] (-) TimerEvent: {}
+[22.458069] (-) TimerEvent: {}
+[22.558782] (-) TimerEvent: {}
+[22.659509] (-) TimerEvent: {}
+[22.760211] (-) TimerEvent: {}
+[22.860913] (-) TimerEvent: {}
+[22.961610] (-) TimerEvent: {}
+[23.062331] (-) TimerEvent: {}
+[23.163057] (-) TimerEvent: {}
+[23.263780] (-) TimerEvent: {}
+[23.364483] (-) TimerEvent: {}
+[23.465201] (-) TimerEvent: {}
+[23.566001] (-) TimerEvent: {}
+[23.666734] (-) TimerEvent: {}
+[23.767431] (-) TimerEvent: {}
+[23.868152] (-) TimerEvent: {}
+[23.968849] (-) TimerEvent: {}
+[24.069705] (-) TimerEvent: {}
+[24.170467] (-) TimerEvent: {}
+[24.271244] (-) TimerEvent: {}
+[24.372118] (-) TimerEvent: {}
+[24.472964] (-) TimerEvent: {}
+[24.573847] (-) TimerEvent: {}
+[24.674736] (-) TimerEvent: {}
+[24.775430] (-) TimerEvent: {}
+[24.876124] (-) TimerEvent: {}
+[24.976864] (-) TimerEvent: {}
+[25.077574] (-) TimerEvent: {}
+[25.178282] (-) TimerEvent: {}
+[25.279008] (-) TimerEvent: {}
+[25.379712] (-) TimerEvent: {}
+[25.480429] (-) TimerEvent: {}
+[25.581147] (-) TimerEvent: {}
+[25.681848] (-) TimerEvent: {}
+[25.782548] (-) TimerEvent: {}
+[25.883290] (-) TimerEvent: {}
+[25.983970] (-) TimerEvent: {}
+[26.084678] (-) TimerEvent: {}
+[26.185388] (-) TimerEvent: {}
+[26.286099] (-) TimerEvent: {}
+[26.386805] (-) TimerEvent: {}
+[26.487521] (-) TimerEvent: {}
+[26.588228] (-) TimerEvent: {}
+[26.688924] (-) TimerEvent: {}
+[26.789648] (-) TimerEvent: {}
+[26.890984] (-) TimerEvent: {}
+[26.992022] (-) TimerEvent: {}
+[27.092645] (-) TimerEvent: {}
+[27.193280] (-) TimerEvent: {}
+[27.293906] (-) TimerEvent: {}
+[27.394529] (-) TimerEvent: {}
+[27.495193] (-) TimerEvent: {}
+[27.595864] (-) TimerEvent: {}
+[27.696560] (-) TimerEvent: {}
+[27.797306] (-) TimerEvent: {}
+[27.898021] (-) TimerEvent: {}
+[27.998776] (-) TimerEvent: {}
+[28.099468] (-) TimerEvent: {}
+[28.200167] (-) TimerEvent: {}
+[28.300879] (-) TimerEvent: {}
+[28.401629] (-) TimerEvent: {}
+[28.502341] (-) TimerEvent: {}
+[28.603189] (-) TimerEvent: {}
+[28.699813] (rf2o_laser_odometry) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/rf2o_laser_odometry_node.dir/build.make:76: CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o] Error 1\n'}
+[28.700762] (rf2o_laser_odometry) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/rf2o_laser_odometry_node.dir/all] Error 2\n'}
+[28.701685] (rf2o_laser_odometry) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[28.703358] (-) TimerEvent: {}
+[28.709030] (rf2o_laser_odometry) CommandEnded: {'returncode': 2}
+[28.749736] (rf2o_laser_odometry) JobEnded: {'identifier': 'rf2o_laser_odometry', 'rc': 2}
+[28.761580] (-) EventReactorShutdown: {}

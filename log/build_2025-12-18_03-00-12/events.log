@@ -1,0 +1,417 @@
+[0.000000] (-) TimerEvent: {}
+[0.001243] (-) JobUnselected: {'identifier': 'explore_lite'}
+[0.001461] (-) JobUnselected: {'identifier': 'multirobot_map_merge'}
+[0.001734] (-) JobUnselected: {'identifier': 'my_bot_bringup'}
+[0.001886] (-) JobUnselected: {'identifier': 'my_bot_controller'}
+[0.001977] (-) JobUnselected: {'identifier': 'my_bot_description'}
+[0.002052] (-) JobUnselected: {'identifier': 'ydlidar_ros2_driver'}
+[0.002136] (rf2o_laser_odometry) JobQueued: {'identifier': 'rf2o_laser_odometry', 'dependencies': OrderedDict()}
+[0.002221] (rf2o_laser_odometry) JobStarted: {'identifier': 'rf2o_laser_odometry'}
+[0.041435] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'cmake'}
+[0.044676] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'build'}
+[0.047893] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry', '--', '-j4', '-l4'], 'cwd': '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LIBRARY_PATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('USER', 'andre'), ('SSH_CLIENT', '10.19.11.237 40992 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/opt/ortools_vendor/lib:/opt/ros/humble/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/andre'), ('OLDPWD', '/home/andre/robo_aspirador_ws'), ('SSH_TTY', '/dev/pts/4'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install:/home/andre/robo_aspirador_ws/src/my_bot_controller/my_bot_controller/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'andre'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '5'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/andre/.local/bin:/opt/ros/humble/opt/ortools_vendor/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/explore_lite:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.19.11.237 40992 10.19.11.211 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CPATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/include:/home/andre/robo_aspirador_ws/install/fields2cover/include'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/explore_lite:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble')]), 'shell': False}
+[0.098045] (-) TimerEvent: {}
+[0.198755] (-) TimerEvent: {}
+[0.254384] (rf2o_laser_odometry) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rf2o_laser_odometry_node\x1b[0m\n'}
+[0.298924] (-) TimerEvent: {}
+[0.321558] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/rf2o_laser_odometry.dir/src/CLaserOdometry2D.cpp.o\x1b[0m\n'}
+[0.381377] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2D.cpp.o\x1b[0m\n'}
+[0.399088] (-) TimerEvent: {}
+[0.499802] (-) TimerEvent: {}
+[0.600988] (-) TimerEvent: {}
+[0.701702] (-) TimerEvent: {}
+[0.802384] (-) TimerEvent: {}
+[0.903030] (-) TimerEvent: {}
+[1.003701] (-) TimerEvent: {}
+[1.104402] (-) TimerEvent: {}
+[1.205143] (-) TimerEvent: {}
+[1.305789] (-) TimerEvent: {}
+[1.406442] (-) TimerEvent: {}
+[1.507111] (-) TimerEvent: {}
+[1.607794] (-) TimerEvent: {}
+[1.708460] (-) TimerEvent: {}
+[1.809244] (-) TimerEvent: {}
+[1.909975] (-) TimerEvent: {}
+[2.010694] (-) TimerEvent: {}
+[2.111435] (-) TimerEvent: {}
+[2.212137] (-) TimerEvent: {}
+[2.313267] (-) TimerEvent: {}
+[2.414220] (-) TimerEvent: {}
+[2.515200] (-) TimerEvent: {}
+[2.616533] (-) TimerEvent: {}
+[2.718119] (-) TimerEvent: {}
+[2.819238] (-) TimerEvent: {}
+[2.920159] (-) TimerEvent: {}
+[3.021094] (-) TimerEvent: {}
+[3.124809] (-) TimerEvent: {}
+[3.225609] (-) TimerEvent: {}
+[3.326468] (-) TimerEvent: {}
+[3.427384] (-) TimerEvent: {}
+[3.528257] (-) TimerEvent: {}
+[3.629172] (-) TimerEvent: {}
+[3.730536] (-) TimerEvent: {}
+[3.832092] (-) TimerEvent: {}
+[3.933301] (-) TimerEvent: {}
+[4.034464] (-) TimerEvent: {}
+[4.135389] (-) TimerEvent: {}
+[4.236389] (-) TimerEvent: {}
+[4.337285] (-) TimerEvent: {}
+[4.438788] (-) TimerEvent: {}
+[4.540946] (-) TimerEvent: {}
+[4.642201] (-) TimerEvent: {}
+[4.743256] (-) TimerEvent: {}
+[4.844187] (-) TimerEvent: {}
+[4.945713] (-) TimerEvent: {}
+[5.047068] (-) TimerEvent: {}
+[5.148302] (-) TimerEvent: {}
+[5.249211] (-) TimerEvent: {}
+[5.350136] (-) TimerEvent: {}
+[5.451056] (-) TimerEvent: {}
+[5.552004] (-) TimerEvent: {}
+[5.652860] (-) TimerEvent: {}
+[5.753854] (-) TimerEvent: {}
+[5.854956] (-) TimerEvent: {}
+[5.955846] (-) TimerEvent: {}
+[6.056740] (-) TimerEvent: {}
+[6.157662] (-) TimerEvent: {}
+[6.259428] (-) TimerEvent: {}
+[6.360724] (-) TimerEvent: {}
+[6.461884] (-) TimerEvent: {}
+[6.563174] (-) TimerEvent: {}
+[6.664094] (-) TimerEvent: {}
+[6.764909] (-) TimerEvent: {}
+[6.865722] (-) TimerEvent: {}
+[6.966564] (-) TimerEvent: {}
+[7.067513] (-) TimerEvent: {}
+[7.168379] (-) TimerEvent: {}
+[7.270047] (-) TimerEvent: {}
+[7.370860] (-) TimerEvent: {}
+[7.471710] (-) TimerEvent: {}
+[7.572529] (-) TimerEvent: {}
+[7.673471] (-) TimerEvent: {}
+[7.774309] (-) TimerEvent: {}
+[7.875307] (-) TimerEvent: {}
+[7.976162] (-) TimerEvent: {}
+[8.077137] (-) TimerEvent: {}
+[8.178125] (-) TimerEvent: {}
+[8.278983] (-) TimerEvent: {}
+[8.380145] (-) TimerEvent: {}
+[8.481493] (-) TimerEvent: {}
+[8.582617] (-) TimerEvent: {}
+[8.683767] (-) TimerEvent: {}
+[8.784922] (-) TimerEvent: {}
+[8.886035] (-) TimerEvent: {}
+[8.986940] (-) TimerEvent: {}
+[9.087965] (-) TimerEvent: {}
+[9.190431] (-) TimerEvent: {}
+[9.291376] (-) TimerEvent: {}
+[9.392341] (-) TimerEvent: {}
+[9.493211] (-) TimerEvent: {}
+[9.594116] (-) TimerEvent: {}
+[9.695035] (-) TimerEvent: {}
+[9.795978] (-) TimerEvent: {}
+[9.896912] (-) TimerEvent: {}
+[9.998068] (-) TimerEvent: {}
+[10.099012] (-) TimerEvent: {}
+[10.199909] (-) TimerEvent: {}
+[10.300911] (-) TimerEvent: {}
+[10.401725] (-) TimerEvent: {}
+[10.502608] (-) TimerEvent: {}
+[10.603442] (-) TimerEvent: {}
+[10.704324] (-) TimerEvent: {}
+[10.805276] (-) TimerEvent: {}
+[10.906227] (-) TimerEvent: {}
+[11.007097] (-) TimerEvent: {}
+[11.107978] (-) TimerEvent: {}
+[11.208865] (-) TimerEvent: {}
+[11.309770] (-) TimerEvent: {}
+[11.410614] (-) TimerEvent: {}
+[11.511466] (-) TimerEvent: {}
+[11.612315] (-) TimerEvent: {}
+[11.713196] (-) TimerEvent: {}
+[11.814062] (-) TimerEvent: {}
+[11.914974] (-) TimerEvent: {}
+[12.015751] (-) TimerEvent: {}
+[12.116618] (-) TimerEvent: {}
+[12.217478] (-) TimerEvent: {}
+[12.318294] (-) TimerEvent: {}
+[12.419184] (-) TimerEvent: {}
+[12.520011] (-) TimerEvent: {}
+[12.621381] (-) TimerEvent: {}
+[12.723036] (-) TimerEvent: {}
+[12.824861] (-) TimerEvent: {}
+[12.925959] (-) TimerEvent: {}
+[13.026815] (-) TimerEvent: {}
+[13.127613] (-) TimerEvent: {}
+[13.228439] (-) TimerEvent: {}
+[13.329320] (-) TimerEvent: {}
+[13.430412] (-) TimerEvent: {}
+[13.531279] (-) TimerEvent: {}
+[13.632264] (-) TimerEvent: {}
+[13.733205] (-) TimerEvent: {}
+[13.834112] (-) TimerEvent: {}
+[13.936669] (-) TimerEvent: {}
+[14.038435] (-) TimerEvent: {}
+[14.141621] (-) TimerEvent: {}
+[14.242576] (-) TimerEvent: {}
+[14.343541] (-) TimerEvent: {}
+[14.445183] (-) TimerEvent: {}
+[14.546308] (-) TimerEvent: {}
+[14.647419] (-) TimerEvent: {}
+[14.748332] (-) TimerEvent: {}
+[14.849246] (-) TimerEvent: {}
+[14.950095] (-) TimerEvent: {}
+[15.051340] (-) TimerEvent: {}
+[15.152261] (-) TimerEvent: {}
+[15.253222] (-) TimerEvent: {}
+[15.354228] (-) TimerEvent: {}
+[15.456460] (-) TimerEvent: {}
+[15.558011] (-) TimerEvent: {}
+[15.659201] (-) TimerEvent: {}
+[15.760345] (-) TimerEvent: {}
+[15.861744] (-) TimerEvent: {}
+[15.962596] (-) TimerEvent: {}
+[16.063479] (-) TimerEvent: {}
+[16.164610] (-) TimerEvent: {}
+[16.265533] (-) TimerEvent: {}
+[16.366395] (-) TimerEvent: {}
+[16.467274] (-) TimerEvent: {}
+[16.568088] (-) TimerEvent: {}
+[16.668999] (-) TimerEvent: {}
+[16.770000] (-) TimerEvent: {}
+[16.870953] (-) TimerEvent: {}
+[16.971865] (-) TimerEvent: {}
+[17.072943] (-) TimerEvent: {}
+[17.151625] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[Krf2o::CLaserOdometry2D::CLaserOdometry2D()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[17.153028] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:8:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Krclcpp::Node::Node()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[17.153756] (rf2o_laser_odometry) StderrLine: {'line': b'    8 | CLaserOdometry2D::CLaserOdometry2D(\x1b[01;31m\x1b[K)\x1b[m\x1b[K\n'}
+[17.154403] (rf2o_laser_odometry) StderrLine: {'line': b'      |                                    \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[17.155007] (rf2o_laser_odometry) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[17.155643] (rf2o_laser_odometry) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[17.156240] (rf2o_laser_odometry) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[17.157927] (rf2o_laser_odometry) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:26\x1b[m\x1b[K,\n'}
+[17.158907] (rf2o_laser_odometry) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:1\x1b[m\x1b[K:\n'}
+[17.159558] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1294:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Krclcpp::Node::Node(const rclcpp::Node&, const string&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[17.160136] (rf2o_laser_odometry) StderrLine: {'line': b' 1294 |   \x1b[01;36m\x1b[KNode\x1b[m\x1b[K(\n'}
+[17.160678] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[17.161518] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1294:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 2 arguments, 0 provided\n'}
+[17.162150] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:101:12:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Krclcpp::Node::Node(const string&, const string&, const rclcpp::NodeOptions&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[17.162753] (rf2o_laser_odometry) StderrLine: {'line': b'  101 |   explicit \x1b[01;36m\x1b[KNode\x1b[m\x1b[K(\n'}
+[17.163313] (rf2o_laser_odometry) StderrLine: {'line': b'      |            \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[17.163829] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:101:12:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 3 arguments, 0 provided\n'}
+[17.164352] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:89:12:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Krclcpp::Node::Node(const string&, const rclcpp::NodeOptions&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[17.164921] (rf2o_laser_odometry) StderrLine: {'line': b'   89 |   explicit \x1b[01;36m\x1b[KNode\x1b[m\x1b[K(\n'}
+[17.165786] (rf2o_laser_odometry) StderrLine: {'line': b'      |            \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[17.166320] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:89:12:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 2 arguments, 0 provided\n'}
+[17.173127] (-) TimerEvent: {}
+[17.208677] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:10:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_is_initialized\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kis_initialized\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[17.209658] (rf2o_laser_odometry) StderrLine: {'line': b'   10 |   \x1b[01;31m\x1b[Km_is_initialized\x1b[m\x1b[K = false;\n'}
+[17.210274] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.210814] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[32m\x1b[Kis_initialized\x1b[m\x1b[K\n'}
+[17.263152] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:11:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_laser_pose\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Klaser_pose_\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[17.264261] (rf2o_laser_odometry) StderrLine: {'line': b'   11 |   \x1b[01;31m\x1b[Km_laser_pose\x1b[m\x1b[K = Eigen::Isometry3d::Identity();\n'}
+[17.265826] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.266357] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[32m\x1b[Klaser_pose_\x1b[m\x1b[K\n'}
+[17.273304] (-) TimerEvent: {}
+[17.286263] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[Krf2o::CLaserOdometry2D::CLaserOdometry2D()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[17.287539] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:8:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Krclcpp::Node::Node()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[17.287985] (rf2o_laser_odometry) StderrLine: {'line': b'    8 | CLaserOdometry2D::CLaserOdometry2D(\x1b[01;31m\x1b[K)\x1b[m\x1b[K\n'}
+[17.288373] (rf2o_laser_odometry) StderrLine: {'line': b'      |                                    \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[17.288730] (rf2o_laser_odometry) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[17.289202] (rf2o_laser_odometry) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[17.289741] (rf2o_laser_odometry) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[17.290301] (rf2o_laser_odometry) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:26\x1b[m\x1b[K,\n'}
+[17.290751] (rf2o_laser_odometry) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:1\x1b[m\x1b[K:\n'}
+[17.291212] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1294:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Krclcpp::Node::Node(const rclcpp::Node&, const string&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[17.292800] (rf2o_laser_odometry) StderrLine: {'line': b' 1294 |   \x1b[01;36m\x1b[KNode\x1b[m\x1b[K(\n'}
+[17.293264] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[17.293642] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1294:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 2 arguments, 0 provided\n'}
+[17.294014] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:101:12:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Krclcpp::Node::Node(const string&, const string&, const rclcpp::NodeOptions&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[17.294384] (rf2o_laser_odometry) StderrLine: {'line': b'  101 |   explicit \x1b[01;36m\x1b[KNode\x1b[m\x1b[K(\n'}
+[17.294752] (rf2o_laser_odometry) StderrLine: {'line': b'      |            \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[17.295125] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:101:12:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 3 arguments, 0 provided\n'}
+[17.295584] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:89:12:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Krclcpp::Node::Node(const string&, const rclcpp::NodeOptions&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[17.296168] (rf2o_laser_odometry) StderrLine: {'line': b'   89 |   explicit \x1b[01;36m\x1b[KNode\x1b[m\x1b[K(\n'}
+[17.296699] (rf2o_laser_odometry) StderrLine: {'line': b'      |            \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[17.297215] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:89:12:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 2 arguments, 0 provided\n'}
+[17.341754] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:10:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_is_initialized\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kis_initialized\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[17.342512] (rf2o_laser_odometry) StderrLine: {'line': b'   10 |   \x1b[01;31m\x1b[Km_is_initialized\x1b[m\x1b[K = false;\n'}
+[17.343088] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.344222] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[32m\x1b[Kis_initialized\x1b[m\x1b[K\n'}
+[17.344897] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:12:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_initial_robot_pose\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[17.345775] (rf2o_laser_odometry) StderrLine: {'line': b'   12 |   \x1b[01;31m\x1b[Km_initial_robot_pose\x1b[m\x1b[K = Eigen::Isometry3d::Identity();\n'}
+[17.346472] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.373490] (-) TimerEvent: {}
+[17.391342] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid rf2o::CLaserOdometry2D::init(const LaserScan&, const Pose&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[17.391982] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:19:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_width\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kwidth\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[17.392444] (rf2o_laser_odometry) StderrLine: {'line': b'   19 |   \x1b[01;31m\x1b[Km_width\x1b[m\x1b[K = scan.ranges.size();\n'}
+[17.393234] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[17.393902] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[32m\x1b[Kwidth\x1b[m\x1b[K\n'}
+[17.397782] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:11:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_laser_pose\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Klaser_pose_\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[17.398867] (rf2o_laser_odometry) StderrLine: {'line': b'   11 |   \x1b[01;31m\x1b[Km_laser_pose\x1b[m\x1b[K = Eigen::Isometry3d::Identity();\n'}
+[17.399605] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.400629] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[32m\x1b[Klaser_pose_\x1b[m\x1b[K\n'}
+[17.431873] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:20:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_res\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[17.432675] (rf2o_laser_odometry) StderrLine: {'line': b'   20 |   \x1b[01;31m\x1b[Km_res\x1b[m\x1b[K = (double)m_width / (scan.angle_max - scan.angle_min);\n'}
+[17.433314] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[17.469799] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:23:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_ct\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[17.470755] (rf2o_laser_odometry) StderrLine: {'line': b'   23 |   \x1b[01;31m\x1b[Km_ct\x1b[m\x1b[K.resize(m_width);\n'}
+[17.471359] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[17.473646] (-) TimerEvent: {}
+[17.479323] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:12:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_initial_robot_pose\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[17.480193] (rf2o_laser_odometry) StderrLine: {'line': b'   12 |   \x1b[01;31m\x1b[Km_initial_robot_pose\x1b[m\x1b[K = Eigen::Isometry3d::Identity();\n'}
+[17.480968] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.511875] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:24:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_st\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[17.514051] (rf2o_laser_odometry) StderrLine: {'line': b'   24 |   \x1b[01;31m\x1b[Km_st\x1b[m\x1b[K.resize(m_width);\n'}
+[17.514860] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[17.526521] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid rf2o::CLaserOdometry2D::init(const LaserScan&, const Pose&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[17.527708] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:19:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_width\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kwidth\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[17.528538] (rf2o_laser_odometry) StderrLine: {'line': b'   19 |   \x1b[01;31m\x1b[Km_width\x1b[m\x1b[K = scan.ranges.size();\n'}
+[17.529405] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[17.530143] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[32m\x1b[Kwidth\x1b[m\x1b[K\n'}
+[17.568212] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:20:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_res\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[17.569145] (rf2o_laser_odometry) StderrLine: {'line': b'   20 |   \x1b[01;31m\x1b[Km_res\x1b[m\x1b[K = (double)m_width / (scan.angle_max - scan.angle_min);\n'}
+[17.569714] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[17.573818] (-) TimerEvent: {}
+[17.575889] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:33:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_initial_robot_pose\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kinitial_robot_pose\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[17.576715] (rf2o_laser_odometry) StderrLine: {'line': b'   33 |   \x1b[01;31m\x1b[Km_initial_robot_pose\x1b[m\x1b[K = Eigen::Isometry3d::Identity();\n'}
+[17.577460] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.578133] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[32m\x1b[Kinitial_robot_pose\x1b[m\x1b[K\n'}
+[17.609069] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:23:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_ct\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[17.610066] (rf2o_laser_odometry) StderrLine: {'line': b'   23 |   \x1b[01;31m\x1b[Km_ct\x1b[m\x1b[K.resize(m_width);\n'}
+[17.611936] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[17.651296] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:24:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_st\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[17.652082] (rf2o_laser_odometry) StderrLine: {'line': b'   24 |   \x1b[01;31m\x1b[Km_st\x1b[m\x1b[K.resize(m_width);\n'}
+[17.652637] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[17.673977] (-) TimerEvent: {}
+[17.683162] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:44:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_laser_pose\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Klaser_pose_\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[17.683959] (rf2o_laser_odometry) StderrLine: {'line': b'   44 |   \x1b[01;31m\x1b[Km_laser_pose\x1b[m\x1b[K = m_initial_robot_pose;\n'}
+[17.684456] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.684966] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[32m\x1b[Klaser_pose_\x1b[m\x1b[K\n'}
+[17.713069] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:33:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_initial_robot_pose\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kinitial_robot_pose\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[17.713792] (rf2o_laser_odometry) StderrLine: {'line': b'   33 |   \x1b[01;31m\x1b[Km_initial_robot_pose\x1b[m\x1b[K = Eigen::Isometry3d::Identity();\n'}
+[17.714352] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.714921] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[32m\x1b[Kinitial_robot_pose\x1b[m\x1b[K\n'}
+[17.741833] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:49:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_last_time\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[17.742743] (rf2o_laser_odometry) StderrLine: {'line': b'   49 |   \x1b[01;31m\x1b[Km_last_time\x1b[m\x1b[K = scan.header.stamp;\n'}
+[17.743324] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.774231] (-) TimerEvent: {}
+[17.783260] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:54:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_range\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krange\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[17.783986] (rf2o_laser_odometry) StderrLine: {'line': b'   54 |   \x1b[01;31m\x1b[Km_range\x1b[m\x1b[K.resize(m_width);\n'}
+[17.784610] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[17.785152] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[32m\x1b[Krange\x1b[m\x1b[K\n'}
+[17.816429] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:44:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_laser_pose\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Klaser_pose_\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[17.817658] (rf2o_laser_odometry) StderrLine: {'line': b'   44 |   \x1b[01;31m\x1b[Km_laser_pose\x1b[m\x1b[K = m_initial_robot_pose;\n'}
+[17.818446] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.819137] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[32m\x1b[Klaser_pose_\x1b[m\x1b[K\n'}
+[17.832175] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:62:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_is_initialized\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kis_initialized\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[17.833076] (rf2o_laser_odometry) StderrLine: {'line': b'   62 |   \x1b[01;31m\x1b[Km_is_initialized\x1b[m\x1b[K = true;\n'}
+[17.833904] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.834641] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[32m\x1b[Kis_initialized\x1b[m\x1b[K\n'}
+[17.835956] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:\x1b[m\x1b[K At global scope:\n'}
+[17.836916] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:66:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid rf2o::CLaserOdometry2D::odometryCalculation(const LaserScan&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[17.837601] (rf2o_laser_odometry) StderrLine: {'line': b'   66 | void \x1b[01;31m\x1b[KCLaserOdometry2D\x1b[m\x1b[K::odometryCalculation(const sensor_msgs::msg::LaserScan& scan)\n'}
+[17.838088] (rf2o_laser_odometry) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.838554] (rf2o_laser_odometry) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:1\x1b[m\x1b[K:\n'}
+[17.838915] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:84:8:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate is: \xe2\x80\x98\x1b[01m\x1b[Kbool rf2o::CLaserOdometry2D::odometryCalculation(const LaserScan&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[17.839381] (rf2o_laser_odometry) StderrLine: {'line': b'   84 |   bool \x1b[01;36m\x1b[KodometryCalculation\x1b[m\x1b[K(const sensor_msgs::msg::LaserScan& scan);\n'}
+[17.839891] (rf2o_laser_odometry) StderrLine: {'line': b'      |        \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.840398] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:73:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass rf2o::CLaserOdometry2D\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[17.840946] (rf2o_laser_odometry) StderrLine: {'line': b'   73 | class \x1b[01;36m\x1b[KCLaserOdometry2D\x1b[m\x1b[K: public rclcpp::Node\n'}
+[17.841500] (rf2o_laser_odometry) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.873390] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:49:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_last_time\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[17.874215] (-) TimerEvent: {}
+[17.875800] (rf2o_laser_odometry) StderrLine: {'line': b'   49 |   \x1b[01;31m\x1b[Km_last_time\x1b[m\x1b[K = scan.header.stamp;\n'}
+[17.876407] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.882533] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kbool rf2o::CLaserOdometry2D::is_initialized()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[17.884893] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:162:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_is_initialized\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kis_initialized\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[17.885656] (rf2o_laser_odometry) StderrLine: {'line': b'  162 |   return \x1b[01;31m\x1b[Km_is_initialized\x1b[m\x1b[K;\n'}
+[17.886289] (rf2o_laser_odometry) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.886877] (rf2o_laser_odometry) StderrLine: {'line': b'      |          \x1b[32m\x1b[Kis_initialized\x1b[m\x1b[K\n'}
+[17.887532] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:\x1b[m\x1b[K At global scope:\n'}
+[17.888146] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:165:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[KEigen::Isometry3d rf2o::CLaserOdometry2D::getPose()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[17.888929] (rf2o_laser_odometry) StderrLine: {'line': b'  165 | Eigen::Isometry3d \x1b[01;31m\x1b[KCLaserOdometry2D\x1b[m\x1b[K::getPose()\n'}
+[17.889775] (rf2o_laser_odometry) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.890590] (rf2o_laser_odometry) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:1\x1b[m\x1b[K:\n'}
+[17.891392] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:93:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidates are: \xe2\x80\x98\x1b[01m\x1b[Kconst Pose3d& rf2o::CLaserOdometry2D::getPose() const\x1b[m\x1b[K\xe2\x80\x99\n'}
+[17.892212] (rf2o_laser_odometry) StderrLine: {'line': b'   93 |   const Pose3d& \x1b[01;36m\x1b[KgetPose\x1b[m\x1b[K() const;\n'}
+[17.893120] (rf2o_laser_odometry) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[17.894020] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:92:11:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K                \xe2\x80\x98\x1b[01m\x1b[Krf2o::Pose3d& rf2o::CLaserOdometry2D::getPose()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[17.894957] (rf2o_laser_odometry) StderrLine: {'line': b'   92 |   Pose3d& \x1b[01;36m\x1b[KgetPose\x1b[m\x1b[K();\n'}
+[17.895942] (rf2o_laser_odometry) StderrLine: {'line': b'      |           \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[17.897573] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:73:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass rf2o::CLaserOdometry2D\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[17.898856] (rf2o_laser_odometry) StderrLine: {'line': b'   73 | class \x1b[01;36m\x1b[KCLaserOdometry2D\x1b[m\x1b[K: public rclcpp::Node\n'}
+[17.900280] (rf2o_laser_odometry) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.918507] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:54:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_range\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krange\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[17.919424] (rf2o_laser_odometry) StderrLine: {'line': b'   54 |   \x1b[01;31m\x1b[Km_range\x1b[m\x1b[K.resize(m_width);\n'}
+[17.920219] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[17.920901] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[32m\x1b[Krange\x1b[m\x1b[K\n'}
+[17.965250] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:62:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_is_initialized\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kis_initialized\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[17.966162] (rf2o_laser_odometry) StderrLine: {'line': b'   62 |   \x1b[01;31m\x1b[Km_is_initialized\x1b[m\x1b[K = true;\n'}
+[17.966869] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.967426] (rf2o_laser_odometry) StderrLine: {'line': b'      |   \x1b[32m\x1b[Kis_initialized\x1b[m\x1b[K\n'}
+[17.968222] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:\x1b[m\x1b[K At global scope:\n'}
+[17.969701] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:66:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[Kvoid rf2o::CLaserOdometry2D::odometryCalculation(const LaserScan&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[17.970362] (rf2o_laser_odometry) StderrLine: {'line': b'   66 | void \x1b[01;31m\x1b[KCLaserOdometry2D\x1b[m\x1b[K::odometryCalculation(const sensor_msgs::msg::LaserScan& scan)\n'}
+[17.970976] (rf2o_laser_odometry) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.971531] (rf2o_laser_odometry) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:1\x1b[m\x1b[K:\n'}
+[17.972118] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:84:8:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate is: \xe2\x80\x98\x1b[01m\x1b[Kbool rf2o::CLaserOdometry2D::odometryCalculation(const LaserScan&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[17.972703] (rf2o_laser_odometry) StderrLine: {'line': b'   84 |   bool \x1b[01;36m\x1b[KodometryCalculation\x1b[m\x1b[K(const sensor_msgs::msg::LaserScan& scan);\n'}
+[17.973360] (rf2o_laser_odometry) StderrLine: {'line': b'      |        \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[17.973941] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:73:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass rf2o::CLaserOdometry2D\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[17.974480] (-) TimerEvent: {}
+[17.975030] (rf2o_laser_odometry) StderrLine: {'line': b'   73 | class \x1b[01;36m\x1b[KCLaserOdometry2D\x1b[m\x1b[K: public rclcpp::Node\n'}
+[17.975835] (rf2o_laser_odometry) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.015774] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kbool rf2o::CLaserOdometry2D::is_initialized()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[18.017458] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:162:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Km_is_initialized\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kis_initialized\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[18.018214] (rf2o_laser_odometry) StderrLine: {'line': b'  162 |   return \x1b[01;31m\x1b[Km_is_initialized\x1b[m\x1b[K;\n'}
+[18.018853] (rf2o_laser_odometry) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.019406] (rf2o_laser_odometry) StderrLine: {'line': b'      |          \x1b[32m\x1b[Kis_initialized\x1b[m\x1b[K\n'}
+[18.019936] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:\x1b[m\x1b[K At global scope:\n'}
+[18.020496] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:165:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno declaration matches \xe2\x80\x98\x1b[01m\x1b[KEigen::Isometry3d rf2o::CLaserOdometry2D::getPose()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[18.021111] (rf2o_laser_odometry) StderrLine: {'line': b'  165 | Eigen::Isometry3d \x1b[01;31m\x1b[KCLaserOdometry2D\x1b[m\x1b[K::getPose()\n'}
+[18.021724] (rf2o_laser_odometry) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.022664] (rf2o_laser_odometry) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2D.cpp:1\x1b[m\x1b[K:\n'}
+[18.023417] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:93:17:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidates are: \xe2\x80\x98\x1b[01m\x1b[Kconst Pose3d& rf2o::CLaserOdometry2D::getPose() const\x1b[m\x1b[K\xe2\x80\x99\n'}
+[18.024111] (rf2o_laser_odometry) StderrLine: {'line': b'   93 |   const Pose3d& \x1b[01;36m\x1b[KgetPose\x1b[m\x1b[K() const;\n'}
+[18.024752] (rf2o_laser_odometry) StderrLine: {'line': b'      |                 \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[18.025430] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:92:11:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K                \xe2\x80\x98\x1b[01m\x1b[Krf2o::Pose3d& rf2o::CLaserOdometry2D::getPose()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[18.026010] (rf2o_laser_odometry) StderrLine: {'line': b'   92 |   Pose3d& \x1b[01;36m\x1b[KgetPose\x1b[m\x1b[K();\n'}
+[18.026560] (rf2o_laser_odometry) StderrLine: {'line': b'      |           \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[18.027096] (rf2o_laser_odometry) StderrLine: {'line': b'\x1b[01m\x1b[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:73:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kclass rf2o::CLaserOdometry2D\x1b[m\x1b[K\xe2\x80\x99 defined here\n'}
+[18.027627] (rf2o_laser_odometry) StderrLine: {'line': b'   73 | class \x1b[01;36m\x1b[KCLaserOdometry2D\x1b[m\x1b[K: public rclcpp::Node\n'}
+[18.028168] (rf2o_laser_odometry) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[18.074697] (-) TimerEvent: {}
+[18.175798] (-) TimerEvent: {}
+[18.276594] (-) TimerEvent: {}
+[18.377454] (-) TimerEvent: {}
+[18.478376] (-) TimerEvent: {}
+[18.579248] (-) TimerEvent: {}
+[18.680089] (-) TimerEvent: {}
+[18.781256] (-) TimerEvent: {}
+[18.882410] (-) TimerEvent: {}
+[18.983350] (-) TimerEvent: {}
+[19.084479] (-) TimerEvent: {}
+[19.185629] (-) TimerEvent: {}
+[19.286843] (-) TimerEvent: {}
+[19.387642] (-) TimerEvent: {}
+[19.488934] (-) TimerEvent: {}
+[19.591060] (-) TimerEvent: {}
+[19.691886] (-) TimerEvent: {}
+[19.792684] (-) TimerEvent: {}
+[19.893532] (-) TimerEvent: {}
+[19.994330] (-) TimerEvent: {}
+[20.095514] (-) TimerEvent: {}
+[20.196685] (-) TimerEvent: {}
+[20.297912] (-) TimerEvent: {}
+[20.303477] (rf2o_laser_odometry) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/rf2o_laser_odometry.dir/build.make:76: CMakeFiles/rf2o_laser_odometry.dir/src/CLaserOdometry2D.cpp.o] Error 1\n'}
+[20.305425] (rf2o_laser_odometry) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/rf2o_laser_odometry.dir/all] Error 2\n'}
+[20.306329] (rf2o_laser_odometry) StderrLine: {'line': b'gmake[1]: *** Waiting for unfinished jobs....\n'}
+[20.398115] (-) TimerEvent: {}
+[20.430670] (rf2o_laser_odometry) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/rf2o_laser_odometry_node.dir/build.make:90: CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2D.cpp.o] Error 1\n'}
+[20.431344] (rf2o_laser_odometry) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/rf2o_laser_odometry_node.dir/all] Error 2\n'}
+[20.432054] (rf2o_laser_odometry) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[20.439151] (rf2o_laser_odometry) CommandEnded: {'returncode': 2}
+[20.493737] (rf2o_laser_odometry) JobEnded: {'identifier': 'rf2o_laser_odometry', 'rc': 2}
+[20.498247] (-) TimerEvent: {}
+[20.505248] (-) EventReactorShutdown: {}

@@ -1,0 +1,87 @@
+[0.050s] Invoking command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry -- -j4 -l4
+[0.240s] [35m[1mConsolidate compiler generated dependencies of target rf2o_laser_odometry_node[0m
+[0.243s] [35m[1mConsolidate compiler generated dependencies of target rf2o_laser_odometry[0m
+[0.327s] [ 20%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o[0m
+[0.349s] [ 60%] Built target rf2o_laser_odometry
+[16.473s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:[m[K In constructor ‘[01m[Krf2o::CLaserOdometry2DNode::CLaserOdometry2DNode()[m[K’:
+[16.473s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:6:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kinit[m[K’ was not declared in this scope; did you mean ‘[01m[Krclcpp::init[m[K’?
+[16.474s]     6 |   [01;31m[Kinit[m[K();
+[16.474s]       |   [01;31m[K^~~~[m[K
+[16.475s]       |   [32m[Krclcpp::init[m[K
+[16.475s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:25[m[K,
+[16.476s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[16.476s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[16.476s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[16.477s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[16.477s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[16.477s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[16.478s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[16.478s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[16.479s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[16.479s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[16.479s]                  from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:26[m[K,
+[16.480s]                  from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:1[m[K,
+[16.480s]                  from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:2[m[K:
+[16.480s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/utilities.hpp:75:1:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::init[m[K’ declared here
+[16.481s]    75 | [01;36m[Kinit[m[K(
+[16.481s]       | [01;36m[K^~~~[m[K
+[16.481s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:[m[K At global scope:
+[16.482s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:9:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::init()[m[K’
+[16.482s]     9 | void [01;31m[KCLaserOdometry2DNode[m[K::init()
+[16.482s]       |      [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[16.483s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:9:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::init()[m[K’
+[16.483s] In file included from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:2[m[K:
+[16.484s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:14:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass rf2o::CLaserOdometry2DNode[m[K’ defined here
+[16.484s]    14 | class [01;36m[KCLaserOdometry2DNode[m[K : public rclcpp::Node
+[16.485s]       |       [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[16.485s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:[m[K In member function ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::initPoseCallBack(nav_msgs::msg::Odometry_<std::allocator<void> >::SharedPtr)[m[K’:
+[16.486s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:53:9:[m[K [01;31m[Kerror: [m[K‘[01m[KPose2D[m[K’ is not a member of ‘[01m[Krf2o[m[K’; did you mean ‘[01m[KPose2d[m[K’?
+[16.487s]    53 |   rf2o::[01;31m[KPose2D[m[K pose_aux(msg->pose.pose.position.x, msg->pose.pose.position.y, tf2::getYaw(msg->pose.pose.orientation));
+[16.487s]       |         [01;31m[K^~~~~~[m[K
+[16.487s]       |         [32m[KPose2d[m[K
+[16.521s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:54:3:[m[K [01;31m[Kerror: [m[K‘[01m[Krf2o_ref_[m[K’ was not declared in this scope; did you mean ‘[01m[Krf2o_ref[m[K’?
+[16.522s]    54 |   [01;31m[Krf2o_ref_[m[K->setPose(pose_aux);
+[16.523s]       |   [01;31m[K^~~~~~~~~[m[K
+[16.523s]       |   [32m[Krf2o_ref[m[K
+[16.565s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:54:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kpose_aux[m[K’ was not declared in this scope
+[16.565s]    54 |   rf2o_ref_->setPose([01;31m[Kpose_aux[m[K);
+[16.565s]       |                      [01;31m[K^~~~~~~~[m[K
+[16.568s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:51:86:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[16.569s]    51 | void CLaserOdometry2DNode::initPoseCallBack([01;35m[Kconst nav_msgs::msg::Odometry::SharedPtr msg[m[K)
+[16.569s]       |                                             [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[16.616s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:[m[K In member function ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::LaserCallBack(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[16.616s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:62:7:[m[K [01;31m[Kerror: [m[K‘[01m[Krf2o_ref_[m[K’ was not declared in this scope; did you mean ‘[01m[Krf2o_ref[m[K’?
+[16.617s]    62 |   if ([01;31m[Krf2o_ref_[m[K->isInitialized())
+[16.617s]       |       [01;31m[K^~~~~~~~~[m[K
+[16.617s]       |       [32m[Krf2o_ref[m[K
+[16.677s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:65:7:[m[K [01;31m[Kerror: [m[K‘[01m[KpublishOdometry[m[K’ was not declared in this scope
+[16.677s]    65 |       [01;31m[KpublishOdometry[m[K(scan->header.stamp);
+[16.678s]       |       [01;31m[K^~~~~~~~~~~~~~~[m[K
+[16.713s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:69:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kbase_frame_id_[m[K’ was not declared in this scope; did you mean ‘[01m[Kbase_frame_id[m[K’?
+[16.713s]    69 |       rf2o_ref_->init(*scan, [01;31m[Kbase_frame_id_[m[K, odom_frame_id_);
+[16.714s]       |                              [01;31m[K^~~~~~~~~~~~~~[m[K
+[16.715s]       |                              [32m[Kbase_frame_id[m[K
+[16.749s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:69:46:[m[K [01;31m[Kerror: [m[K‘[01m[Kodom_frame_id_[m[K’ was not declared in this scope; did you mean ‘[01m[Kodom_frame_id[m[K’?
+[16.749s]    69 |       rf2o_ref_->init(*scan, base_frame_id_, [01;31m[Kodom_frame_id_[m[K);
+[16.750s]       |                                              [01;31m[K^~~~~~~~~~~~~~[m[K
+[16.750s]       |                                              [32m[Kodom_frame_id[m[K
+[16.751s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:[m[K At global scope:
+[16.751s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:74:6:[m[K [01;31m[Kerror: [m[Kno declaration matches ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::publishOdometry(rclcpp::Time)[m[K’
+[16.752s]    74 | void [01;31m[KCLaserOdometry2DNode[m[K::publishOdometry(rclcpp::Time stamp)
+[16.752s]       |      [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[16.753s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:74:6:[m[K [01;36m[Knote: [m[Kno functions named ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::publishOdometry(rclcpp::Time)[m[K’
+[16.753s] In file included from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:2[m[K:
+[16.754s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:14:7:[m[K [01;36m[Knote: [m[K‘[01m[Kclass rf2o::CLaserOdometry2DNode[m[K’ defined here
+[16.754s]    14 | class [01;36m[KCLaserOdometry2DNode[m[K : public rclcpp::Node
+[16.755s]       |       [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[16.766s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:119:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+[16.767s]   119 | }
+[16.767s]       |  [01;31m[K^[m[K
+[16.768s] In file included from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:2[m[K:
+[16.768s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:12:16:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+[16.768s]    12 | namespace rf2o [01;36m[K{[m[K
+[16.769s]       |                [01;36m[K^[m[K
+[18.705s] gmake[2]: *** [CMakeFiles/rf2o_laser_odometry_node.dir/build.make:76: CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o] Error 1
+[18.705s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/rf2o_laser_odometry_node.dir/all] Error 2
+[18.706s] gmake: *** [Makefile:146: all] Error 2
+[18.713s] Invoked command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry -- -j4 -l4

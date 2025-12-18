@@ -1,0 +1,7 @@
+[console_scripts]
+barata = my_bot_controller.barata:main
+battery = my_bot_controller.battery_node:main
+ir = my_bot_controller.ir_node:main
+motor_driver = my_bot_controller.motor_driver:main
+vacuum = my_bot_controller.vacuum_node:main
+

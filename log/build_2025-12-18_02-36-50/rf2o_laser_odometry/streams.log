@@ -1,0 +1,31 @@
+[0.056s] Invoking command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry -- -j4 -l4
+[0.256s] [35m[1mConsolidate compiler generated dependencies of target rf2o_laser_odometry_node[0m
+[0.321s] [ 40%] Built target rf2o_laser_odometry
+[0.389s] [ 60%] [32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o[0m
+[15.914s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:[m[K In member function ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::initPoseCallBack(nav_msgs::msg::Odometry_<std::allocator<void> >::SharedPtr)[m[K’:
+[15.914s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:62:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = class rf2o::CLaserOdometry2D[m[K’ {aka ‘[01m[Kclass rf2o::CLaserOdometry2D[m[K’} has no member named ‘[01m[KsetPose[m[K’; did you mean ‘[01m[KgetPose[m[K’?
+[15.915s]    62 |   rf2o_ref_->[01;31m[KsetPose[m[K(pose_aux);
+[15.915s]       |              [01;31m[K^~~~~~~[m[K
+[15.915s]       |              [32m[KgetPose[m[K
+[15.923s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:[m[K In member function ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::LaserCallBack(sensor_msgs::msg::LaserScan_<std::allocator<void> >::SharedPtr)[m[K’:
+[15.924s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:67:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = class rf2o::CLaserOdometry2D[m[K’ {aka ‘[01m[Kclass rf2o::CLaserOdometry2D[m[K’} has no member named ‘[01m[KisInitialized[m[K’; did you mean ‘[01m[Kis_initialized[m[K’?
+[15.924s]    67 |   if (rf2o_ref_->[01;31m[KisInitialized[m[K())
+[15.925s]       |                  [01;31m[K^~~~~~~~~~~~~[m[K
+[15.925s]       |                  [32m[Kis_initialized[m[K
+[15.925s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:74:22:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krf2o::CLaserOdometry2D::init(std::__shared_ptr_access<sensor_msgs::msg::LaserScan_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type&, std::string&, std::string&)[m[K’
+[15.926s]    74 |       [01;31m[Krf2o_ref_->init(*scan, base_frame_id_, odom_frame_id_)[m[K;
+[15.927s]       |       [01;31m[K~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[15.927s] In file included from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2DNode.hpp:10[m[K,
+[15.927s]                  from [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:1[m[K:
+[15.928s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:79:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid rf2o::CLaserOdometry2D::init(const LaserScan&, const Pose&)[m[K’
+[15.928s]    79 |   void [01;36m[Kinit[m[K(const sensor_msgs::msg::LaserScan& scan,
+[15.928s]       |        [01;36m[K^~~~[m[K
+[15.929s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/include/rf2o_laser_odometry/CLaserOdometry2D.hpp:79:8:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 3 provided
+[15.929s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:[m[K In member function ‘[01m[Kvoid rf2o::CLaserOdometry2DNode::publishOdometry(rclcpp::Time)[m[K’:
+[15.930s] [01m[K/home/andre/robo_aspirador_ws/src/rf2o_laser_odometry/src/CLaserOdometry2DNode.cpp:81:49:[m[K [01;31m[Kerror: [m[Kconversion from ‘[01m[KTransform<[...],[01;32m[K3[m[K,[...]>[m[K’ to non-scalar type ‘[01m[KTransform<[...],[01;32m[K2[m[K,[...]>[m[K’ requested
+[15.930s]    81 |   rf2o::Pose2d current_pose = [01;31m[Krf2o_ref_->getPose()[m[K;
+[15.930s]       |                               [01;31m[K~~~~~~~~~~~~~~~~~~^~[m[K
+[28.698s] gmake[2]: *** [CMakeFiles/rf2o_laser_odometry_node.dir/build.make:76: CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2DNode.cpp.o] Error 1
+[28.699s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/rf2o_laser_odometry_node.dir/all] Error 2
+[28.699s] gmake: *** [Makefile:146: all] Error 2
+[28.707s] Invoked command in '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/andre/robo_aspirador_ws/build/rf2o_laser_odometry -- -j4 -l4

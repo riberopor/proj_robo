@@ -1,0 +1,107 @@
+
+#!/usr/bin/env python3
+import rclpy
+from rclpy.node import Node
+from sensor_msgs.msg import BatteryState
+
+class BatteryNode(Node):
+    def __init__(self):
+        super().__init__('battery')
+
+        self.declare_parameters(
+            namespace='',
+            parameters=[
+                ('publish_rate_hz', 1.0),
+
+                # Divisor resistivo
+                ('r1_ohms', 40000.0),
+                ('r2_ohms', 10000.0),
+
+                # Curva simples (linear) tensão -> %
+                ('v_bat_full', 16.8),
+                ('v_bat_empty', 8.0),
+
+                # ADS1115
+                ('i2c_bus', 1),
+                ('ads_gain', 1),
+                ('ads_address', 0x48),
+                ('ads_channel', 0),  # A0=0, A1=1, A2=2, A3=3
+            ]
+        )
+
+        self.pub_rate = float(self.get_parameter('publish_rate_hz').value)
+
+        self.r1 = float(self.get_parameter('r1_ohms').value)
+        self.r2 = float(self.get_parameter('r2_ohms').value)
+        self.factor = (self.r1 + self.r2) / self.r2
+
+        self.v_full = float(self.get_parameter('v_bat_full').value)
+        self.v_empty = float(self.get_parameter('v_bat_empty').value)
+
+        self.i2c_bus = int(self.get_parameter('i2c_bus').value)
+        self.ads_gain = int(self.get_parameter('ads_gain').value)
+        self.ads_address = int(self.get_parameter('ads_address').value)
+        self.ads_channel = int(self.get_parameter('ads_channel').value)
+
+        self.pub = self.create_publisher(BatteryState, 'battery_state', 10)
+
+        # Importa e inicializa ADS1115 aqui (não no import do módulo) para logar erro direito
+        try:
+            import board
+            import busio
+            import adafruit_ads1x15.ads1115 as ADS
+            from adafruit_ads1x15.analog_in import AnalogIn
+
+
+        except Exception as e:
+            self.get_logger().error(f"Falha ao iniciar ADS1115: {e}")
+            raise
+
+        period = 1.0 / max(self.pub_rate, 1e-6)
+        self.timer = self.create_timer(period, self.publish_once)
+
+        self.get_logger().info(
+            f"battery pronto | addr=0x{self.ads_address:02x} | ch=A{self.ads_channel} | "
+            f"R1={self.r1} R2={self.r2} | full={self.v_full}V empty={self.v_empty}V"
+        )
+
+    def _percent_from_voltage(self, v_bat: float) -> float:
+        if v_bat >= self.v_full:
+            return 1.0
+        if v_bat <= self.v_empty:
+            return 0.0
+        return (v_bat - self.v_empty) / (self.v_full - self.v_empty)
+
+    def publish_once(self):
+        # Leitura do ADC (tensão no pino A0)
+        v_adc = float(self._chan.voltage)
+        v_bat = v_adc * self.factor
+        pct = self._percent_from_voltage(v_bat)
+
+        msg = BatteryState()
+        msg.header.stamp = self.get_clock().now().to_msg()
+
+        msg.voltage = v_bat
+        msg.percentage = pct
+        msg.present = True
+
+        # Campos opcionais úteis
+        msg.power_supply_status = BatteryState.POWER_SUPPLY_STATUS_DISCHARGING
+        msg.power_supply_health = BatteryState.POWER_SUPPLY_HEALTH_GOOD
+        msg.power_supply_technology = BatteryState.POWER_SUPPLY_TECHNOLOGY_LION
+
+        self.pub.publish(msg)
+
+def main(args=None):
+    rclpy.init(args=args)
+    node = BatteryNode()
+    try:
+        rclpy.spin(node)
+    except KeyboardInterrupt:
+        pass
+    finally:
+        node.destroy_node()
+        rclpy.shutdown()
+
+if __name__ == '__main__':
+    main()

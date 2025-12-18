@@ -1,0 +1,728 @@
+[0.000000] (-) TimerEvent: {}
+[0.001186] (explore_lite) JobQueued: {'identifier': 'explore_lite', 'dependencies': OrderedDict()}
+[0.001407] (multirobot_map_merge) JobQueued: {'identifier': 'multirobot_map_merge', 'dependencies': OrderedDict()}
+[0.001684] (my_bot_bringup) JobQueued: {'identifier': 'my_bot_bringup', 'dependencies': OrderedDict()}
+[0.001839] (my_bot_description) JobQueued: {'identifier': 'my_bot_description', 'dependencies': OrderedDict()}
+[0.001922] (rf2o_laser_odometry) JobQueued: {'identifier': 'rf2o_laser_odometry', 'dependencies': OrderedDict()}
+[0.002003] (ydlidar_ros2_driver) JobQueued: {'identifier': 'ydlidar_ros2_driver', 'dependencies': OrderedDict()}
+[0.002080] (my_bot_controller) JobQueued: {'identifier': 'my_bot_controller', 'dependencies': OrderedDict([('my_bot_description', '/home/andre/robo_aspirador_ws/install/my_bot_description')])}
+[0.002167] (my_bot_description) JobStarted: {'identifier': 'my_bot_description'}
+[0.033636] (explore_lite) JobStarted: {'identifier': 'explore_lite'}
+[0.058813] (multirobot_map_merge) JobStarted: {'identifier': 'multirobot_map_merge'}
+[0.084832] (my_bot_bringup) JobStarted: {'identifier': 'my_bot_bringup'}
+[0.097880] (-) TimerEvent: {}
+[0.124296] (my_bot_description) JobProgress: {'identifier': 'my_bot_description', 'progress': 'cmake'}
+[0.127585] (my_bot_description) JobProgress: {'identifier': 'my_bot_description', 'progress': 'build'}
+[0.130333] (my_bot_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/andre/robo_aspirador_ws/build/my_bot_description', '--', '-j4', '-l4'], 'cwd': '/home/andre/robo_aspirador_ws/build/my_bot_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LIBRARY_PATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('USER', 'andre'), ('SSH_CLIENT', '10.19.11.237 39880 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/opt/ortools_vendor/lib:/opt/ros/humble/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/andre'), ('OLDPWD', '/home/andre/robo_aspirador_ws'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install:/home/andre/robo_aspirador_ws/src/my_bot_controller/my_bot_controller/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'andre'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/andre/.local/bin:/opt/ros/humble/opt/ortools_vendor/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/home/andre/robo_aspirador_ws/install/explore_lite:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/andre/robo_aspirador_ws/build/my_bot_description'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.19.11.237 39880 10.19.11.211 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/local/lib/python3.10/dist-packages:/home/andre/robo_aspirador_ws/build/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/build/my_bot_bringup:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CPATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/include:/home/andre/robo_aspirador_ws/install/fields2cover/include'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/explore_lite:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble')]), 'shell': False}
+[0.143394] (explore_lite) JobProgress: {'identifier': 'explore_lite', 'progress': 'cmake'}
+[0.146772] (explore_lite) JobProgress: {'identifier': 'explore_lite', 'progress': 'build'}
+[0.148176] (explore_lite) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/andre/robo_aspirador_ws/build/explore_lite', '--', '-j4', '-l4'], 'cwd': '/home/andre/robo_aspirador_ws/build/explore_lite', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LIBRARY_PATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('USER', 'andre'), ('SSH_CLIENT', '10.19.11.237 39880 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/opt/ortools_vendor/lib:/opt/ros/humble/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/andre'), ('OLDPWD', '/home/andre/robo_aspirador_ws'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install:/home/andre/robo_aspirador_ws/src/my_bot_controller/my_bot_controller/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'andre'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/andre/.local/bin:/opt/ros/humble/opt/ortools_vendor/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/home/andre/robo_aspirador_ws/install/explore_lite:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/andre/robo_aspirador_ws/build/explore_lite'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.19.11.237 39880 10.19.11.211 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/local/lib/python3.10/dist-packages:/home/andre/robo_aspirador_ws/build/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/build/my_bot_bringup:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CPATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/include:/home/andre/robo_aspirador_ws/install/fields2cover/include'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/explore_lite:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble')]), 'shell': False}
+[0.158878] (multirobot_map_merge) JobProgress: {'identifier': 'multirobot_map_merge', 'progress': 'cmake'}
+[0.162722] (multirobot_map_merge) JobProgress: {'identifier': 'multirobot_map_merge', 'progress': 'build'}
+[0.164725] (multirobot_map_merge) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/andre/robo_aspirador_ws/build/multirobot_map_merge', '--', '-j4', '-l4'], 'cwd': '/home/andre/robo_aspirador_ws/build/multirobot_map_merge', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LIBRARY_PATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('USER', 'andre'), ('SSH_CLIENT', '10.19.11.237 39880 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/opt/ortools_vendor/lib:/opt/ros/humble/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/andre'), ('OLDPWD', '/home/andre/robo_aspirador_ws'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install:/home/andre/robo_aspirador_ws/src/my_bot_controller/my_bot_controller/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'andre'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/andre/.local/bin:/opt/ros/humble/opt/ortools_vendor/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/home/andre/robo_aspirador_ws/install/explore_lite:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/andre/robo_aspirador_ws/build/multirobot_map_merge'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.19.11.237 39880 10.19.11.211 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/local/lib/python3.10/dist-packages:/home/andre/robo_aspirador_ws/build/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/build/my_bot_bringup:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CPATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/include:/home/andre/robo_aspirador_ws/install/fields2cover/include'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/explore_lite:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble')]), 'shell': False}
+[0.203731] (-) TimerEvent: {}
+[0.304826] (-) TimerEvent: {}
+[0.405641] (-) TimerEvent: {}
+[0.507162] (-) TimerEvent: {}
+[0.535297] (explore_lite) StdoutLine: {'line': b'[ 40%] Built target gtest\n'}
+[0.536277] (explore_lite) StdoutLine: {'line': b'[ 40%] Built target gtest_main\n'}
+[0.552828] (multirobot_map_merge) StdoutLine: {'line': b'[ 16%] Built target gtest_main\n'}
+[0.596300] (explore_lite) StdoutLine: {'line': b'[ 80%] Built target explore\n'}
+[0.598800] (multirobot_map_merge) StdoutLine: {'line': b'[ 50%] Built target combine_grids\n'}
+[0.603695] (multirobot_map_merge) StdoutLine: {'line': b'[ 66%] Built target gtest\n'}
+[0.607345] (-) TimerEvent: {}
+[0.702380] (explore_lite) StdoutLine: {'line': b'[100%] Built target test_explore\n'}
+[0.707702] (-) TimerEvent: {}
+[0.752284] (multirobot_map_merge) StdoutLine: {'line': b'[ 83%] Built target test_merging_pipeline\n'}
+[0.785721] (multirobot_map_merge) StdoutLine: {'line': b'[100%] Built target map_merge\n'}
+[0.807811] (-) TimerEvent: {}
+[0.908529] (-) TimerEvent: {}
+[1.009418] (-) TimerEvent: {}
+[1.110225] (-) TimerEvent: {}
+[1.210861] (-) TimerEvent: {}
+[1.311539] (-) TimerEvent: {}
+[1.412189] (-) TimerEvent: {}
+[1.512900] (-) TimerEvent: {}
+[1.610977] (my_bot_description) CommandEnded: {'returncode': 0}
+[1.613149] (my_bot_description) JobProgress: {'identifier': 'my_bot_description', 'progress': 'install'}
+[1.613319] (-) TimerEvent: {}
+[1.651218] (my_bot_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/andre/robo_aspirador_ws/build/my_bot_description'], 'cwd': '/home/andre/robo_aspirador_ws/build/my_bot_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LIBRARY_PATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('USER', 'andre'), ('SSH_CLIENT', '10.19.11.237 39880 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/opt/ortools_vendor/lib:/opt/ros/humble/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/andre'), ('OLDPWD', '/home/andre/robo_aspirador_ws'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install:/home/andre/robo_aspirador_ws/src/my_bot_controller/my_bot_controller/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'andre'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/andre/.local/bin:/opt/ros/humble/opt/ortools_vendor/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/home/andre/robo_aspirador_ws/install/explore_lite:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/andre/robo_aspirador_ws/build/my_bot_description'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.19.11.237 39880 10.19.11.211 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/local/lib/python3.10/dist-packages:/home/andre/robo_aspirador_ws/build/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/build/my_bot_bringup:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CPATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/include:/home/andre/robo_aspirador_ws/install/fields2cover/include'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/explore_lite:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble')]), 'shell': False}
+[1.656057] (explore_lite) CommandEnded: {'returncode': 0}
+[1.658886] (explore_lite) JobProgress: {'identifier': 'explore_lite', 'progress': 'install'}
+[1.660218] (explore_lite) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/andre/robo_aspirador_ws/build/explore_lite'], 'cwd': '/home/andre/robo_aspirador_ws/build/explore_lite', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LIBRARY_PATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('USER', 'andre'), ('SSH_CLIENT', '10.19.11.237 39880 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/opt/ortools_vendor/lib:/opt/ros/humble/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/andre'), ('OLDPWD', '/home/andre/robo_aspirador_ws'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install:/home/andre/robo_aspirador_ws/src/my_bot_controller/my_bot_controller/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'andre'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/andre/.local/bin:/opt/ros/humble/opt/ortools_vendor/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/home/andre/robo_aspirador_ws/install/explore_lite:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/andre/robo_aspirador_ws/build/explore_lite'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.19.11.237 39880 10.19.11.211 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/local/lib/python3.10/dist-packages:/home/andre/robo_aspirador_ws/build/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/build/my_bot_bringup:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CPATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/include:/home/andre/robo_aspirador_ws/install/fields2cover/include'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/explore_lite:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble')]), 'shell': False}
+[1.670532] (multirobot_map_merge) CommandEnded: {'returncode': 0}
+[1.674151] (multirobot_map_merge) JobProgress: {'identifier': 'multirobot_map_merge', 'progress': 'install'}
+[1.675883] (multirobot_map_merge) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/andre/robo_aspirador_ws/build/multirobot_map_merge'], 'cwd': '/home/andre/robo_aspirador_ws/build/multirobot_map_merge', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LIBRARY_PATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('USER', 'andre'), ('SSH_CLIENT', '10.19.11.237 39880 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/opt/ortools_vendor/lib:/opt/ros/humble/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/andre'), ('OLDPWD', '/home/andre/robo_aspirador_ws'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install:/home/andre/robo_aspirador_ws/src/my_bot_controller/my_bot_controller/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'andre'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/andre/.local/bin:/opt/ros/humble/opt/ortools_vendor/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/home/andre/robo_aspirador_ws/install/explore_lite:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/andre/robo_aspirador_ws/build/multirobot_map_merge'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.19.11.237 39880 10.19.11.211 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/local/lib/python3.10/dist-packages:/home/andre/robo_aspirador_ws/build/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/build/my_bot_bringup:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CPATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/include:/home/andre/robo_aspirador_ws/install/fields2cover/include'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/explore_lite:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble')]), 'shell': False}
+[1.690849] (my_bot_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.693036] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/urdf\n'}
+[1.694859] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/urdf/my_bot.urdf\n'}
+[1.695851] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/ament_index/resource_index/package_run_dependencies/my_bot_description\n'}
+[1.698181] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/ament_index/resource_index/parent_prefix_path/my_bot_description\n'}
+[1.699150] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/environment/ament_prefix_path.sh\n'}
+[1.701379] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/environment/ament_prefix_path.dsv\n'}
+[1.706399] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/environment/path.sh\n'}
+[1.706905] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/environment/path.dsv\n'}
+[1.707330] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/local_setup.bash\n'}
+[1.707782] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/local_setup.sh\n'}
+[1.708186] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/local_setup.zsh\n'}
+[1.708599] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/local_setup.dsv\n'}
+[1.709337] (my_bot_description) StdoutLine: {'line': b'-- Installing: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.dsv\n'}
+[1.710230] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/ament_index/resource_index/packages/my_bot_description\n'}
+[1.711153] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/cmake/my_bot_descriptionConfig.cmake\n'}
+[1.711822] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/cmake/my_bot_descriptionConfig-version.cmake\n'}
+[1.712389] (my_bot_description) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/my_bot_description/share/my_bot_description/package.xml\n'}
+[1.714827] (-) TimerEvent: {}
+[1.717446] (explore_lite) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.718582] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/include/explore/\n'}
+[1.719216] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/include/explore//frontier_search.h\n'}
+[1.719963] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/include/explore//costmap_client.h\n'}
+[1.720771] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/include/explore//costmap_tools.h\n'}
+[1.721477] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/include/explore//explore.h\n'}
+[1.722286] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/config\n'}
+[1.723280] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/config/params_costmap.yaml\n'}
+[1.724034] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/config/params.yaml\n'}
+[1.726990] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/launch\n'}
+[1.728903] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/launch/explore.launch.py\n'}
+[1.732507] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/lib/explore_lite/explore\n'}
+[1.734077] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/ament_index/resource_index/package_run_dependencies/explore_lite\n'}
+[1.736508] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/ament_index/resource_index/parent_prefix_path/explore_lite\n'}
+[1.737379] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/environment/ament_prefix_path.sh\n'}
+[1.738630] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/environment/ament_prefix_path.dsv\n'}
+[1.739506] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/environment/path.sh\n'}
+[1.740217] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/environment/path.dsv\n'}
+[1.741545] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/local_setup.bash\n'}
+[1.744489] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/local_setup.sh\n'}
+[1.746274] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/local_setup.zsh\n'}
+[1.747132] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/local_setup.dsv\n'}
+[1.749365] (explore_lite) StdoutLine: {'line': b'-- Installing: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.dsv\n'}
+[1.754925] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/ament_index/resource_index/packages/explore_lite\n'}
+[1.755641] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[1.756160] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/cmake/explore_liteConfig.cmake\n'}
+[1.756979] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/cmake/explore_liteConfig-version.cmake\n'}
+[1.758975] (explore_lite) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/explore_lite/share/explore_lite/package.xml\n'}
+[1.760271] (my_bot_description) CommandEnded: {'returncode': 0}
+[1.761618] (multirobot_map_merge) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.762298] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/include/map_merge/\n'}
+[1.762736] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/include/map_merge//ros1_names.hpp\n'}
+[1.763287] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/include/map_merge//map_merge.h\n'}
+[1.764005] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch\n'}
+[1.764737] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/from_map_server.launch.py\n'}
+[1.765369] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/map_merge.launch.py\n'}
+[1.766021] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/map_merge.rviz\n'}
+[1.766654] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation\n'}
+[1.767121] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/worlds\n'}
+[1.768187] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/worlds/world_only.model\n'}
+[1.768836] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/bringup_launch.py\n'}
+[1.769368] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/slam_toolbox.py\n'}
+[1.769896] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/config\n'}
+[1.770450] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/config/nav2_multirobot_params_2.yaml\n'}
+[1.771403] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/config/nav2_multirobot_params_1.yaml\n'}
+[1.772597] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/multi_tb3_simulation_launch.py\n'}
+[1.773645] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/launch/tb3_simulation/tb3_simulation_launch.py\n'}
+[1.774337] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/config\n'}
+[1.776205] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/config/params.yaml\n'}
+[1.777515] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib/libcombine_grids.a\n'}
+[1.778184] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib/multirobot_map_merge/map_merge\n'}
+[1.778749] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/environment/library_path.sh\n'}
+[1.780042] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/environment/library_path.dsv\n'}
+[1.780711] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/ament_index/resource_index/package_run_dependencies/multirobot_map_merge\n'}
+[1.781890] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/ament_index/resource_index/parent_prefix_path/multirobot_map_merge\n'}
+[1.782418] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/environment/ament_prefix_path.sh\n'}
+[1.783035] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/environment/ament_prefix_path.dsv\n'}
+[1.784168] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/environment/path.sh\n'}
+[1.784773] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/environment/path.dsv\n'}
+[1.786171] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/local_setup.bash\n'}
+[1.786783] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/local_setup.sh\n'}
+[1.787337] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/local_setup.zsh\n'}
+[1.788922] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/local_setup.dsv\n'}
+[1.790152] (multirobot_map_merge) StdoutLine: {'line': b'-- Installing: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.dsv\n'}
+[1.793629] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/ament_index/resource_index/packages/multirobot_map_merge\n'}
+[1.795822] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[1.798442] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[1.798992] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/cmake/multirobot_map_mergeConfig.cmake\n'}
+[1.799326] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/cmake/multirobot_map_mergeConfig-version.cmake\n'}
+[1.799770] (multirobot_map_merge) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/multirobot_map_merge/share/multirobot_map_merge/package.xml\n'}
+[1.815050] (-) TimerEvent: {}
+[1.850072] (my_bot_description) JobEnded: {'identifier': 'my_bot_description', 'rc': 0}
+[1.854526] (explore_lite) CommandEnded: {'returncode': 0}
+[1.915336] (-) TimerEvent: {}
+[1.921760] (explore_lite) JobEnded: {'identifier': 'explore_lite', 'rc': 0}
+[1.927213] (rf2o_laser_odometry) JobStarted: {'identifier': 'rf2o_laser_odometry'}
+[1.949985] (ydlidar_ros2_driver) JobStarted: {'identifier': 'ydlidar_ros2_driver'}
+[1.978390] (multirobot_map_merge) CommandEnded: {'returncode': 0}
+[2.016325] (-) TimerEvent: {}
+[2.050550] (multirobot_map_merge) JobEnded: {'identifier': 'multirobot_map_merge', 'rc': 0}
+[2.057702] (my_bot_controller) JobStarted: {'identifier': 'my_bot_controller'}
+[2.089906] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'cmake'}
+[2.093124] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'build'}
+[2.094441] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry', '--', '-j4', '-l4'], 'cwd': '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LIBRARY_PATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('USER', 'andre'), ('SSH_CLIENT', '10.19.11.237 39880 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/opt/ortools_vendor/lib:/opt/ros/humble/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/andre'), ('OLDPWD', '/home/andre/robo_aspirador_ws'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install:/home/andre/robo_aspirador_ws/src/my_bot_controller/my_bot_controller/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'andre'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/andre/.local/bin:/opt/ros/humble/opt/ortools_vendor/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/home/andre/robo_aspirador_ws/install/explore_lite:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.19.11.237 39880 10.19.11.211 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/local/lib/python3.10/dist-packages:/home/andre/robo_aspirador_ws/build/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/build/my_bot_bringup:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CPATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/include:/home/andre/robo_aspirador_ws/install/fields2cover/include'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/explore_lite:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble')]), 'shell': False}
+[2.106480] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'cmake'}
+[2.110195] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'build'}
+[2.117690] (-) TimerEvent: {}
+[2.118321] (ydlidar_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver', '--', '-j4', '-l4'], 'cwd': '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LIBRARY_PATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('USER', 'andre'), ('SSH_CLIENT', '10.19.11.237 39880 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/opt/ortools_vendor/lib:/opt/ros/humble/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/andre'), ('OLDPWD', '/home/andre/robo_aspirador_ws'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install:/home/andre/robo_aspirador_ws/src/my_bot_controller/my_bot_controller/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'andre'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/andre/.local/bin:/opt/ros/humble/opt/ortools_vendor/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/home/andre/robo_aspirador_ws/install/explore_lite:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.19.11.237 39880 10.19.11.211 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/local/lib/python3.10/dist-packages:/home/andre/robo_aspirador_ws/build/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/build/my_bot_bringup:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CPATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/include:/home/andre/robo_aspirador_ws/install/fields2cover/include'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/explore_lite:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble')]), 'shell': False}
+[2.217887] (-) TimerEvent: {}
+[2.318686] (-) TimerEvent: {}
+[2.420165] (-) TimerEvent: {}
+[2.474788] (ydlidar_ros2_driver) StdoutLine: {'line': b'[ 50%] Built target ydlidar_ros2_driver_node\n'}
+[2.520390] (-) TimerEvent: {}
+[2.524733] (ydlidar_ros2_driver) StdoutLine: {'line': b'[100%] Built target ydlidar_ros2_driver_client\n'}
+[2.531755] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/rf2o_laser_odometry.dir/src/CLaserOdometry2D.cpp.o\x1b[0m\n'}
+[2.548431] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/rf2o_laser_odometry_node.dir/src/CLaserOdometry2D.cpp.o\x1b[0m\n'}
+[2.620648] (-) TimerEvent: {}
+[2.721474] (-) TimerEvent: {}
+[2.822232] (-) TimerEvent: {}
+[2.922976] (-) TimerEvent: {}
+[3.023749] (-) TimerEvent: {}
+[3.124485] (-) TimerEvent: {}
+[3.225296] (-) TimerEvent: {}
+[3.326075] (-) TimerEvent: {}
+[3.426837] (-) TimerEvent: {}
+[3.527589] (-) TimerEvent: {}
+[3.628384] (-) TimerEvent: {}
+[3.729522] (-) TimerEvent: {}
+[3.757647] (ydlidar_ros2_driver) CommandEnded: {'returncode': 0}
+[3.767949] (ydlidar_ros2_driver) JobProgress: {'identifier': 'ydlidar_ros2_driver', 'progress': 'install'}
+[3.768308] (ydlidar_ros2_driver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver'], 'cwd': '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LIBRARY_PATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('USER', 'andre'), ('SSH_CLIENT', '10.19.11.237 39880 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/opt/ortools_vendor/lib:/opt/ros/humble/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/andre'), ('OLDPWD', '/home/andre/robo_aspirador_ws'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install:/home/andre/robo_aspirador_ws/src/my_bot_controller/my_bot_controller/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'andre'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/andre/.local/bin:/opt/ros/humble/opt/ortools_vendor/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/home/andre/robo_aspirador_ws/install/explore_lite:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/andre/robo_aspirador_ws/build/ydlidar_ros2_driver'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.19.11.237 39880 10.19.11.211 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/local/lib/python3.10/dist-packages:/home/andre/robo_aspirador_ws/build/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/build/my_bot_bringup:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CPATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/include:/home/andre/robo_aspirador_ws/install/fields2cover/include'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/explore_lite:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble')]), 'shell': False}
+[3.829738] (-) TimerEvent: {}
+[3.846795] (my_bot_bringup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/my_bot_bringup', 'build', '--build-base', '/home/andre/robo_aspirador_ws/build/my_bot_bringup/build', 'install', '--record', '/home/andre/robo_aspirador_ws/build/my_bot_bringup/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/andre/robo_aspirador_ws/src/my_bot_bringup', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LIBRARY_PATH': ':/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib', 'USER': 'andre', 'SSH_CLIENT': '10.19.11.237 39880 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/opt/ortools_vendor/lib:/opt/ros/humble/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/andre', 'OLDPWD': '/home/andre/robo_aspirador_ws', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/andre/robo_aspirador_ws/install:/home/andre/robo_aspirador_ws/src/my_bot_controller/my_bot_controller/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'andre', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '1', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/andre/.local/bin:/opt/ros/humble/opt/ortools_vendor/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/home/andre/robo_aspirador_ws/install/explore_lite:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/andre/robo_aspirador_ws/build/my_bot_bringup', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '10.19.11.237 39880 10.19.11.211 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/andre/robo_aspirador_ws/build/my_bot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/local/lib/python3.10/dist-packages:/home/andre/robo_aspirador_ws/build/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/build/my_bot_bringup:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'CPATH': ':/home/andre/robo_aspirador_ws/install/fields2cover/include:/home/andre/robo_aspirador_ws/install/fields2cover/include', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/explore_lite'}, 'shell': False}
+[3.867958] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[3.870411] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node\n'}
+[3.872824] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_client\n'}
+[3.874850] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch\n'}
+[3.875617] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar.py\n'}
+[3.876258] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch_view.py\n'}
+[3.876926] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/launch/ydlidar_launch.py\n'}
+[3.877661] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params\n'}
+[3.878407] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TminiPro.yaml\n'}
+[3.878996] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X2.yaml\n'}
+[3.879640] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/GS2.yaml\n'}
+[3.880308] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G2.yaml\n'}
+[3.881267] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4.yaml\n'}
+[3.882231] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G1.yaml\n'}
+[3.885612] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TG.yaml\n'}
+[3.886286] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/ydlidar.yaml\n'}
+[3.886675] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/TEA.yaml\n'}
+[3.887039] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/X4-Pro.yaml\n'}
+[3.887419] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/params/G6.yaml\n'}
+[3.887715] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup\n'}
+[3.888017] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/startup/initenv.sh\n'}
+[3.888360] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config\n'}
+[3.888777] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/config/ydlidar.rviz\n'}
+[3.889185] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/package_run_dependencies/ydlidar_ros2_driver\n'}
+[3.889519] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/parent_prefix_path/ydlidar_ros2_driver\n'}
+[3.889947] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.sh\n'}
+[3.890435] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/ament_prefix_path.dsv\n'}
+[3.890897] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.sh\n'}
+[3.891303] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/environment/path.dsv\n'}
+[3.904879] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.bash\n'}
+[3.905482] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.sh\n'}
+[3.905872] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.zsh\n'}
+[3.906221] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/local_setup.dsv\n'}
+[3.906618] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Installing: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.dsv\n'}
+[3.907205] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ament_index/resource_index/packages/ydlidar_ros2_driver\n'}
+[3.907867] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig.cmake\n'}
+[3.908330] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/cmake/ydlidar_ros2_driverConfig-version.cmake\n'}
+[3.908803] (ydlidar_ros2_driver) StdoutLine: {'line': b'-- Up-to-date: /home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver/share/ydlidar_ros2_driver/package.xml\n'}
+[3.929843] (-) TimerEvent: {}
+[3.931987] (ydlidar_ros2_driver) CommandEnded: {'returncode': 0}
+[4.026911] (ydlidar_ros2_driver) JobEnded: {'identifier': 'ydlidar_ros2_driver', 'rc': 0}
+[4.030027] (-) TimerEvent: {}
+[4.130747] (-) TimerEvent: {}
+[4.232097] (-) TimerEvent: {}
+[4.333571] (-) TimerEvent: {}
+[4.434921] (-) TimerEvent: {}
+[4.536399] (-) TimerEvent: {}
+[4.638963] (-) TimerEvent: {}
+[4.739714] (-) TimerEvent: {}
+[4.840478] (-) TimerEvent: {}
+[4.941290] (-) TimerEvent: {}
+[5.042122] (-) TimerEvent: {}
+[5.143288] (-) TimerEvent: {}
+[5.244634] (-) TimerEvent: {}
+[5.345671] (-) TimerEvent: {}
+[5.446602] (-) TimerEvent: {}
+[5.514492] (my_bot_bringup) StdoutLine: {'line': b'running egg_info\n'}
+[5.520664] (my_bot_bringup) StdoutLine: {'line': b'writing ../../build/my_bot_bringup/my_bot_bringup.egg-info/PKG-INFO\n'}
+[5.523748] (my_bot_bringup) StdoutLine: {'line': b'writing dependency_links to ../../build/my_bot_bringup/my_bot_bringup.egg-info/dependency_links.txt\n'}
+[5.526317] (my_bot_bringup) StdoutLine: {'line': b'writing entry points to ../../build/my_bot_bringup/my_bot_bringup.egg-info/entry_points.txt\n'}
+[5.529561] (my_bot_bringup) StdoutLine: {'line': b'writing requirements to ../../build/my_bot_bringup/my_bot_bringup.egg-info/requires.txt\n'}
+[5.531905] (my_bot_bringup) StdoutLine: {'line': b'writing top-level names to ../../build/my_bot_bringup/my_bot_bringup.egg-info/top_level.txt\n'}
+[5.545093] (my_bot_bringup) StdoutLine: {'line': b"reading manifest file '../../build/my_bot_bringup/my_bot_bringup.egg-info/SOURCES.txt'\n"}
+[5.546839] (-) TimerEvent: {}
+[5.553243] (my_bot_bringup) StdoutLine: {'line': b"writing manifest file '../../build/my_bot_bringup/my_bot_bringup.egg-info/SOURCES.txt'\n"}
+[5.555675] (my_bot_bringup) StdoutLine: {'line': b'running build\n'}
+[5.557017] (my_bot_bringup) StdoutLine: {'line': b'running build_py\n'}
+[5.560375] (my_bot_bringup) StdoutLine: {'line': b'running install\n'}
+[5.563337] (my_bot_bringup) StdoutLine: {'line': b'running install_lib\n'}
+[5.574551] (my_bot_bringup) StdoutLine: {'line': b'running install_data\n'}
+[5.578014] (my_bot_bringup) StdoutLine: {'line': b'running install_egg_info\n'}
+[5.589332] (my_bot_bringup) StdoutLine: {'line': b"removing '/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages/my_bot_bringup-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[5.593089] (my_bot_bringup) StdoutLine: {'line': b'Copying ../../build/my_bot_bringup/my_bot_bringup.egg-info to /home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages/my_bot_bringup-0.0.0-py3.10.egg-info\n'}
+[5.603728] (my_bot_bringup) StdoutLine: {'line': b'running install_scripts\n'}
+[5.647137] (-) TimerEvent: {}
+[5.723780] (my_bot_bringup) StdoutLine: {'line': b"writing list of installed files to '/home/andre/robo_aspirador_ws/build/my_bot_bringup/install.log'\n"}
+[5.747465] (-) TimerEvent: {}
+[5.849701] (-) TimerEvent: {}
+[5.893332] (my_bot_bringup) CommandEnded: {'returncode': 0}
+[5.950502] (-) TimerEvent: {}
+[5.953665] (my_bot_bringup) JobEnded: {'identifier': 'my_bot_bringup', 'rc': 0}
+[6.050786] (-) TimerEvent: {}
+[6.152926] (-) TimerEvent: {}
+[6.255541] (-) TimerEvent: {}
+[6.342146] (my_bot_controller) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/my_bot_controller', 'build', '--build-base', '/home/andre/robo_aspirador_ws/build/my_bot_controller/build', 'install', '--record', '/home/andre/robo_aspirador_ws/build/my_bot_controller/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/andre/robo_aspirador_ws/src/my_bot_controller', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LIBRARY_PATH': ':/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib', 'USER': 'andre', 'SSH_CLIENT': '10.19.11.237 39880 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/opt/ortools_vendor/lib:/opt/ros/humble/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/andre', 'OLDPWD': '/home/andre/robo_aspirador_ws', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/andre/robo_aspirador_ws/install:/home/andre/robo_aspirador_ws/src/my_bot_controller/my_bot_controller/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'andre', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '1', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/andre/.local/bin:/opt/ros/humble/opt/ortools_vendor/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/home/andre/robo_aspirador_ws/install/explore_lite:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/andre/robo_aspirador_ws/build/my_bot_controller', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '10.19.11.237 39880 10.19.11.211 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/andre/robo_aspirador_ws/build/my_bot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/local/lib/python3.10/dist-packages:/home/andre/robo_aspirador_ws/build/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/build/my_bot_bringup:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'CPATH': ':/home/andre/robo_aspirador_ws/install/fields2cover/include:/home/andre/robo_aspirador_ws/install/fields2cover/include', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/explore_lite'}, 'shell': False}
+[6.355825] (-) TimerEvent: {}
+[6.457701] (-) TimerEvent: {}
+[6.559605] (-) TimerEvent: {}
+[6.662038] (-) TimerEvent: {}
+[6.763928] (-) TimerEvent: {}
+[6.866100] (-) TimerEvent: {}
+[6.968417] (-) TimerEvent: {}
+[7.070556] (-) TimerEvent: {}
+[7.172878] (-) TimerEvent: {}
+[7.276324] (-) TimerEvent: {}
+[7.378321] (-) TimerEvent: {}
+[7.480380] (-) TimerEvent: {}
+[7.582398] (-) TimerEvent: {}
+[7.684389] (-) TimerEvent: {}
+[7.786153] (-) TimerEvent: {}
+[7.888275] (-) TimerEvent: {}
+[7.990583] (-) TimerEvent: {}
+[8.092909] (-) TimerEvent: {}
+[8.195733] (-) TimerEvent: {}
+[8.298055] (-) TimerEvent: {}
+[8.299893] (my_bot_controller) StdoutLine: {'line': b'running egg_info\n'}
+[8.302089] (my_bot_controller) StdoutLine: {'line': b'writing ../../build/my_bot_controller/my_bot_controller.egg-info/PKG-INFO\n'}
+[8.303595] (my_bot_controller) StdoutLine: {'line': b'writing dependency_links to ../../build/my_bot_controller/my_bot_controller.egg-info/dependency_links.txt\n'}
+[8.305099] (my_bot_controller) StdoutLine: {'line': b'writing entry points to ../../build/my_bot_controller/my_bot_controller.egg-info/entry_points.txt\n'}
+[8.306327] (my_bot_controller) StdoutLine: {'line': b'writing requirements to ../../build/my_bot_controller/my_bot_controller.egg-info/requires.txt\n'}
+[8.307448] (my_bot_controller) StdoutLine: {'line': b'writing top-level names to ../../build/my_bot_controller/my_bot_controller.egg-info/top_level.txt\n'}
+[8.319695] (my_bot_controller) StdoutLine: {'line': b"reading manifest file '../../build/my_bot_controller/my_bot_controller.egg-info/SOURCES.txt'\n"}
+[8.325637] (my_bot_controller) StdoutLine: {'line': b"writing manifest file '../../build/my_bot_controller/my_bot_controller.egg-info/SOURCES.txt'\n"}
+[8.326795] (my_bot_controller) StdoutLine: {'line': b'running build\n'}
+[8.327780] (my_bot_controller) StdoutLine: {'line': b'running build_py\n'}
+[8.331866] (my_bot_controller) StdoutLine: {'line': b'running install\n'}
+[8.333474] (my_bot_controller) StdoutLine: {'line': b'running install_lib\n'}
+[8.343893] (my_bot_controller) StdoutLine: {'line': b'running install_data\n'}
+[8.346147] (my_bot_controller) StdoutLine: {'line': b'running install_egg_info\n'}
+[8.355474] (my_bot_controller) StdoutLine: {'line': b"removing '/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[8.358171] (my_bot_controller) StdoutLine: {'line': b'Copying ../../build/my_bot_controller/my_bot_controller.egg-info to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages/my_bot_controller-0.0.0-py3.10.egg-info\n'}
+[8.367927] (my_bot_controller) StdoutLine: {'line': b'running install_scripts\n'}
+[8.398262] (-) TimerEvent: {}
+[8.479611] (my_bot_controller) StdoutLine: {'line': b'Installing barata script to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/my_bot_controller\n'}
+[8.480958] (my_bot_controller) StdoutLine: {'line': b'Installing battery script to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/my_bot_controller\n'}
+[8.482129] (my_bot_controller) StdoutLine: {'line': b'Installing ir script to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/my_bot_controller\n'}
+[8.483332] (my_bot_controller) StdoutLine: {'line': b'Installing motor_driver script to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/my_bot_controller\n'}
+[8.484512] (my_bot_controller) StdoutLine: {'line': b'Installing vacuum script to /home/andre/robo_aspirador_ws/install/my_bot_controller/lib/my_bot_controller\n'}
+[8.487531] (my_bot_controller) StdoutLine: {'line': b"writing list of installed files to '/home/andre/robo_aspirador_ws/build/my_bot_controller/install.log'\n"}
+[8.498638] (-) TimerEvent: {}
+[8.601775] (-) TimerEvent: {}
+[8.648920] (my_bot_controller) CommandEnded: {'returncode': 0}
+[8.678785] (my_bot_controller) JobEnded: {'identifier': 'my_bot_controller', 'rc': 0}
+[8.701977] (-) TimerEvent: {}
+[8.802832] (-) TimerEvent: {}
+[8.903962] (-) TimerEvent: {}
+[9.005045] (-) TimerEvent: {}
+[9.105847] (-) TimerEvent: {}
+[9.206627] (-) TimerEvent: {}
+[9.307551] (-) TimerEvent: {}
+[9.408403] (-) TimerEvent: {}
+[9.509236] (-) TimerEvent: {}
+[9.610053] (-) TimerEvent: {}
+[9.710833] (-) TimerEvent: {}
+[9.811621] (-) TimerEvent: {}
+[9.913061] (-) TimerEvent: {}
+[10.014410] (-) TimerEvent: {}
+[10.115841] (-) TimerEvent: {}
+[10.217256] (-) TimerEvent: {}
+[10.318633] (-) TimerEvent: {}
+[10.419968] (-) TimerEvent: {}
+[10.521337] (-) TimerEvent: {}
+[10.622682] (-) TimerEvent: {}
+[10.724097] (-) TimerEvent: {}
+[10.825539] (-) TimerEvent: {}
+[10.926994] (-) TimerEvent: {}
+[11.028744] (-) TimerEvent: {}
+[11.130310] (-) TimerEvent: {}
+[11.232005] (-) TimerEvent: {}
+[11.333695] (-) TimerEvent: {}
+[11.435373] (-) TimerEvent: {}
+[11.537046] (-) TimerEvent: {}
+[11.638721] (-) TimerEvent: {}
+[11.740590] (-) TimerEvent: {}
+[11.842408] (-) TimerEvent: {}
+[11.944272] (-) TimerEvent: {}
+[12.046349] (-) TimerEvent: {}
+[12.148253] (-) TimerEvent: {}
+[12.250007] (-) TimerEvent: {}
+[12.351654] (-) TimerEvent: {}
+[12.453332] (-) TimerEvent: {}
+[12.555020] (-) TimerEvent: {}
+[12.656634] (-) TimerEvent: {}
+[12.758289] (-) TimerEvent: {}
+[12.860069] (-) TimerEvent: {}
+[12.961715] (-) TimerEvent: {}
+[13.063388] (-) TimerEvent: {}
+[13.165476] (-) TimerEvent: {}
+[13.267065] (-) TimerEvent: {}
+[13.368744] (-) TimerEvent: {}
+[13.470368] (-) TimerEvent: {}
+[13.572111] (-) TimerEvent: {}
+[13.674132] (-) TimerEvent: {}
+[13.775859] (-) TimerEvent: {}
+[13.877661] (-) TimerEvent: {}
+[13.979258] (-) TimerEvent: {}
+[14.080890] (-) TimerEvent: {}
+[14.182550] (-) TimerEvent: {}
+[14.284226] (-) TimerEvent: {}
+[14.385924] (-) TimerEvent: {}
+[14.487617] (-) TimerEvent: {}
+[14.589339] (-) TimerEvent: {}
+[14.690944] (-) TimerEvent: {}
+[14.792518] (-) TimerEvent: {}
+[14.894310] (-) TimerEvent: {}
+[14.995933] (-) TimerEvent: {}
+[15.097637] (-) TimerEvent: {}
+[15.199293] (-) TimerEvent: {}
+[15.300884] (-) TimerEvent: {}
+[15.402427] (-) TimerEvent: {}
+[15.504023] (-) TimerEvent: {}
+[15.605574] (-) TimerEvent: {}
+[15.707159] (-) TimerEvent: {}
+[15.809026] (-) TimerEvent: {}
+[15.912662] (-) TimerEvent: {}
+[16.014132] (-) TimerEvent: {}
+[16.116093] (-) TimerEvent: {}
+[16.217888] (-) TimerEvent: {}
+[16.319303] (-) TimerEvent: {}
+[16.420843] (-) TimerEvent: {}
+[16.522392] (-) TimerEvent: {}
+[16.623800] (-) TimerEvent: {}
+[16.725482] (-) TimerEvent: {}
+[16.827018] (-) TimerEvent: {}
+[16.928840] (-) TimerEvent: {}
+[17.030791] (-) TimerEvent: {}
+[17.132389] (-) TimerEvent: {}
+[17.234055] (-) TimerEvent: {}
+[17.335713] (-) TimerEvent: {}
+[17.437522] (-) TimerEvent: {}
+[17.539424] (-) TimerEvent: {}
+[17.641349] (-) TimerEvent: {}
+[17.743225] (-) TimerEvent: {}
+[17.845010] (-) TimerEvent: {}
+[17.946975] (-) TimerEvent: {}
+[18.049206] (-) TimerEvent: {}
+[18.151478] (-) TimerEvent: {}
+[18.253842] (-) TimerEvent: {}
+[18.355575] (-) TimerEvent: {}
+[18.457249] (-) TimerEvent: {}
+[18.558901] (-) TimerEvent: {}
+[18.660470] (-) TimerEvent: {}
+[18.762288] (-) TimerEvent: {}
+[18.863930] (-) TimerEvent: {}
+[18.965640] (-) TimerEvent: {}
+[19.067384] (-) TimerEvent: {}
+[19.169036] (-) TimerEvent: {}
+[19.270938] (-) TimerEvent: {}
+[19.373645] (-) TimerEvent: {}
+[19.475325] (-) TimerEvent: {}
+[19.577020] (-) TimerEvent: {}
+[19.678685] (-) TimerEvent: {}
+[19.780972] (-) TimerEvent: {}
+[19.882607] (-) TimerEvent: {}
+[19.984283] (-) TimerEvent: {}
+[20.085965] (-) TimerEvent: {}
+[20.187673] (-) TimerEvent: {}
+[20.289512] (-) TimerEvent: {}
+[20.391600] (-) TimerEvent: {}
+[20.493344] (-) TimerEvent: {}
+[20.595013] (-) TimerEvent: {}
+[20.696786] (-) TimerEvent: {}
+[20.798439] (-) TimerEvent: {}
+[20.900281] (-) TimerEvent: {}
+[21.002343] (-) TimerEvent: {}
+[21.103945] (-) TimerEvent: {}
+[21.205595] (-) TimerEvent: {}
+[21.307333] (-) TimerEvent: {}
+[21.409100] (-) TimerEvent: {}
+[21.510834] (-) TimerEvent: {}
+[21.612573] (-) TimerEvent: {}
+[21.714255] (-) TimerEvent: {}
+[21.815961] (-) TimerEvent: {}
+[21.917656] (-) TimerEvent: {}
+[22.019313] (-) TimerEvent: {}
+[22.120953] (-) TimerEvent: {}
+[22.222632] (-) TimerEvent: {}
+[22.324458] (-) TimerEvent: {}
+[22.426153] (-) TimerEvent: {}
+[22.527784] (-) TimerEvent: {}
+[22.629493] (-) TimerEvent: {}
+[22.731265] (-) TimerEvent: {}
+[22.833112] (-) TimerEvent: {}
+[22.935039] (-) TimerEvent: {}
+[23.036822] (-) TimerEvent: {}
+[23.138477] (-) TimerEvent: {}
+[23.240177] (-) TimerEvent: {}
+[23.341906] (-) TimerEvent: {}
+[23.443568] (-) TimerEvent: {}
+[23.545319] (-) TimerEvent: {}
+[23.646845] (-) TimerEvent: {}
+[23.748644] (-) TimerEvent: {}
+[23.850310] (-) TimerEvent: {}
+[23.951997] (-) TimerEvent: {}
+[24.053698] (-) TimerEvent: {}
+[24.155422] (-) TimerEvent: {}
+[24.257175] (-) TimerEvent: {}
+[24.358820] (-) TimerEvent: {}
+[24.460511] (-) TimerEvent: {}
+[24.562098] (-) TimerEvent: {}
+[24.663791] (-) TimerEvent: {}
+[24.765589] (-) TimerEvent: {}
+[24.867377] (-) TimerEvent: {}
+[24.969404] (-) TimerEvent: {}
+[25.071189] (-) TimerEvent: {}
+[25.172839] (-) TimerEvent: {}
+[25.274501] (-) TimerEvent: {}
+[25.376255] (-) TimerEvent: {}
+[25.478020] (-) TimerEvent: {}
+[25.579810] (-) TimerEvent: {}
+[25.681445] (-) TimerEvent: {}
+[25.783117] (-) TimerEvent: {}
+[25.884887] (-) TimerEvent: {}
+[25.986571] (-) TimerEvent: {}
+[26.088258] (-) TimerEvent: {}
+[26.190100] (-) TimerEvent: {}
+[26.291871] (-) TimerEvent: {}
+[26.393688] (-) TimerEvent: {}
+[26.495469] (-) TimerEvent: {}
+[26.597319] (-) TimerEvent: {}
+[26.699136] (-) TimerEvent: {}
+[26.800833] (-) TimerEvent: {}
+[26.902549] (-) TimerEvent: {}
+[27.004189] (-) TimerEvent: {}
+[27.105886] (-) TimerEvent: {}
+[27.207545] (-) TimerEvent: {}
+[27.309193] (-) TimerEvent: {}
+[27.410943] (-) TimerEvent: {}
+[27.512699] (-) TimerEvent: {}
+[27.614413] (-) TimerEvent: {}
+[27.715973] (-) TimerEvent: {}
+[27.817657] (-) TimerEvent: {}
+[27.919430] (-) TimerEvent: {}
+[28.021111] (-) TimerEvent: {}
+[28.122919] (-) TimerEvent: {}
+[28.224636] (-) TimerEvent: {}
+[28.326398] (-) TimerEvent: {}
+[28.428120] (-) TimerEvent: {}
+[28.529885] (-) TimerEvent: {}
+[28.631694] (-) TimerEvent: {}
+[28.733400] (-) TimerEvent: {}
+[28.835185] (-) TimerEvent: {}
+[28.936995] (-) TimerEvent: {}
+[29.038607] (-) TimerEvent: {}
+[29.140316] (-) TimerEvent: {}
+[29.241941] (-) TimerEvent: {}
+[29.343800] (-) TimerEvent: {}
+[29.445539] (-) TimerEvent: {}
+[29.547260] (-) TimerEvent: {}
+[29.648850] (-) TimerEvent: {}
+[29.750509] (-) TimerEvent: {}
+[29.852316] (-) TimerEvent: {}
+[29.954395] (-) TimerEvent: {}
+[30.056197] (-) TimerEvent: {}
+[30.158130] (-) TimerEvent: {}
+[30.260036] (-) TimerEvent: {}
+[30.361967] (-) TimerEvent: {}
+[30.463853] (-) TimerEvent: {}
+[30.565743] (-) TimerEvent: {}
+[30.667572] (-) TimerEvent: {}
+[30.769421] (-) TimerEvent: {}
+[30.871325] (-) TimerEvent: {}
+[30.973360] (-) TimerEvent: {}
+[31.075420] (-) TimerEvent: {}
+[31.177637] (-) TimerEvent: {}
+[31.279775] (-) TimerEvent: {}
+[31.382048] (-) TimerEvent: {}
+[31.484116] (-) TimerEvent: {}
+[31.585143] (-) TimerEvent: {}
+[31.687416] (-) TimerEvent: {}
+[31.789197] (-) TimerEvent: {}
+[31.890824] (-) TimerEvent: {}
+[31.992553] (-) TimerEvent: {}
+[32.094295] (-) TimerEvent: {}
+[32.195943] (-) TimerEvent: {}
+[32.297650] (-) TimerEvent: {}
+[32.399262] (-) TimerEvent: {}
+[32.500798] (-) TimerEvent: {}
+[32.602784] (-) TimerEvent: {}
+[32.704457] (-) TimerEvent: {}
+[32.806444] (-) TimerEvent: {}
+[32.908160] (-) TimerEvent: {}
+[33.009881] (-) TimerEvent: {}
+[33.112069] (-) TimerEvent: {}
+[33.214909] (-) TimerEvent: {}
+[33.316566] (-) TimerEvent: {}
+[33.418158] (-) TimerEvent: {}
+[33.519854] (-) TimerEvent: {}
+[33.621980] (-) TimerEvent: {}
+[33.724856] (-) TimerEvent: {}
+[33.827272] (-) TimerEvent: {}
+[33.930085] (-) TimerEvent: {}
+[34.031829] (-) TimerEvent: {}
+[34.133416] (-) TimerEvent: {}
+[34.235133] (-) TimerEvent: {}
+[34.336875] (-) TimerEvent: {}
+[34.438614] (-) TimerEvent: {}
+[34.540358] (-) TimerEvent: {}
+[34.642083] (-) TimerEvent: {}
+[34.743809] (-) TimerEvent: {}
+[34.845547] (-) TimerEvent: {}
+[34.947317] (-) TimerEvent: {}
+[35.049024] (-) TimerEvent: {}
+[35.150697] (-) TimerEvent: {}
+[35.252415] (-) TimerEvent: {}
+[35.354090] (-) TimerEvent: {}
+[35.455816] (-) TimerEvent: {}
+[35.557589] (-) TimerEvent: {}
+[35.659251] (-) TimerEvent: {}
+[35.760989] (-) TimerEvent: {}
+[35.862833] (-) TimerEvent: {}
+[35.964531] (-) TimerEvent: {}
+[36.066186] (-) TimerEvent: {}
+[36.167835] (-) TimerEvent: {}
+[36.269611] (-) TimerEvent: {}
+[36.371288] (-) TimerEvent: {}
+[36.472984] (-) TimerEvent: {}
+[36.574621] (-) TimerEvent: {}
+[36.676290] (-) TimerEvent: {}
+[36.778028] (-) TimerEvent: {}
+[36.879649] (-) TimerEvent: {}
+[36.981330] (-) TimerEvent: {}
+[37.082969] (-) TimerEvent: {}
+[37.184584] (-) TimerEvent: {}
+[37.286304] (-) TimerEvent: {}
+[37.388006] (-) TimerEvent: {}
+[37.489848] (-) TimerEvent: {}
+[37.591649] (-) TimerEvent: {}
+[37.693846] (-) TimerEvent: {}
+[37.796899] (-) TimerEvent: {}
+[37.898694] (-) TimerEvent: {}
+[38.000552] (-) TimerEvent: {}
+[38.102458] (-) TimerEvent: {}
+[38.204240] (-) TimerEvent: {}
+[38.305894] (-) TimerEvent: {}
+[38.407557] (-) TimerEvent: {}
+[38.509296] (-) TimerEvent: {}
+[38.610959] (-) TimerEvent: {}
+[38.712596] (-) TimerEvent: {}
+[38.813489] (-) TimerEvent: {}
+[38.914284] (-) TimerEvent: {}
+[39.015141] (-) TimerEvent: {}
+[39.115988] (-) TimerEvent: {}
+[39.216811] (-) TimerEvent: {}
+[39.317630] (-) TimerEvent: {}
+[39.418394] (-) TimerEvent: {}
+[39.519185] (-) TimerEvent: {}
+[39.620017] (-) TimerEvent: {}
+[39.720893] (-) TimerEvent: {}
+[39.821708] (-) TimerEvent: {}
+[39.922550] (-) TimerEvent: {}
+[40.023331] (-) TimerEvent: {}
+[40.124168] (-) TimerEvent: {}
+[40.225076] (-) TimerEvent: {}
+[40.325894] (-) TimerEvent: {}
+[40.426721] (-) TimerEvent: {}
+[40.527511] (-) TimerEvent: {}
+[40.628493] (-) TimerEvent: {}
+[40.729456] (-) TimerEvent: {}
+[40.830337] (-) TimerEvent: {}
+[40.931529] (-) TimerEvent: {}
+[41.032785] (-) TimerEvent: {}
+[41.133762] (-) TimerEvent: {}
+[41.234831] (-) TimerEvent: {}
+[41.335620] (-) TimerEvent: {}
+[41.436446] (-) TimerEvent: {}
+[41.537253] (-) TimerEvent: {}
+[41.638016] (-) TimerEvent: {}
+[41.738786] (-) TimerEvent: {}
+[41.839540] (-) TimerEvent: {}
+[41.940471] (-) TimerEvent: {}
+[42.041280] (-) TimerEvent: {}
+[42.142035] (-) TimerEvent: {}
+[42.243006] (-) TimerEvent: {}
+[42.344965] (-) TimerEvent: {}
+[42.446547] (-) TimerEvent: {}
+[42.547616] (-) TimerEvent: {}
+[42.648613] (-) TimerEvent: {}
+[42.749655] (-) TimerEvent: {}
+[42.768918] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX executable rf2o_laser_odometry_node\x1b[0m\n'}
+[42.769713] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX static library librf2o_laser_odometry.a\x1b[0m\n'}
+[42.849863] (-) TimerEvent: {}
+[42.951507] (-) TimerEvent: {}
+[43.052524] (-) TimerEvent: {}
+[43.153895] (-) TimerEvent: {}
+[43.254715] (-) TimerEvent: {}
+[43.289043] (rf2o_laser_odometry) StdoutLine: {'line': b'[ 80%] Built target rf2o_laser_odometry\n'}
+[43.354981] (-) TimerEvent: {}
+[43.455799] (-) TimerEvent: {}
+[43.556620] (-) TimerEvent: {}
+[43.657685] (-) TimerEvent: {}
+[43.758588] (-) TimerEvent: {}
+[43.859644] (-) TimerEvent: {}
+[43.960586] (-) TimerEvent: {}
+[44.061710] (-) TimerEvent: {}
+[44.162596] (-) TimerEvent: {}
+[44.263789] (-) TimerEvent: {}
+[44.364853] (-) TimerEvent: {}
+[44.465765] (-) TimerEvent: {}
+[44.566702] (-) TimerEvent: {}
+[44.667527] (-) TimerEvent: {}
+[44.768399] (-) TimerEvent: {}
+[44.869264] (-) TimerEvent: {}
+[44.970028] (-) TimerEvent: {}
+[45.070785] (-) TimerEvent: {}
+[45.171450] (-) TimerEvent: {}
+[45.272113] (-) TimerEvent: {}
+[45.372787] (-) TimerEvent: {}
+[45.473513] (-) TimerEvent: {}
+[45.574128] (-) TimerEvent: {}
+[45.674802] (-) TimerEvent: {}
+[45.775705] (-) TimerEvent: {}
+[45.876330] (-) TimerEvent: {}
+[45.977172] (-) TimerEvent: {}
+[46.078490] (-) TimerEvent: {}
+[46.179307] (-) TimerEvent: {}
+[46.280284] (-) TimerEvent: {}
+[46.380942] (-) TimerEvent: {}
+[46.481698] (-) TimerEvent: {}
+[46.582765] (-) TimerEvent: {}
+[46.641032] (rf2o_laser_odometry) StdoutLine: {'line': b'[100%] Built target rf2o_laser_odometry_node\n'}
+[46.682727] (rf2o_laser_odometry) CommandEnded: {'returncode': 0}
+[46.683778] (-) TimerEvent: {}
+[46.685098] (rf2o_laser_odometry) JobProgress: {'identifier': 'rf2o_laser_odometry', 'progress': 'install'}
+[46.688237] (rf2o_laser_odometry) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry'], 'cwd': '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LIBRARY_PATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('USER', 'andre'), ('SSH_CLIENT', '10.19.11.237 39880 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/andre/robo_aspirador_ws/install/multirobot_map_merge/lib:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/opt/ortools_vendor/lib:/opt/ros/humble/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib:/home/andre/robo_aspirador_ws/install/fields2cover/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/andre'), ('OLDPWD', '/home/andre/robo_aspirador_ws'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install:/home/andre/robo_aspirador_ws/src/my_bot_controller/my_bot_controller/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'andre'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/andre/.local/bin:/opt/ros/humble/opt/ortools_vendor/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/home/andre/robo_aspirador_ws/install/explore_lite:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/andre/robo_aspirador_ws/build/rf2o_laser_odometry'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '10.19.11.237 39880 10.19.11.211 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs/local/lib/python3.10/dist-packages:/home/andre/robo_aspirador_ws/build/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_controller/lib/python3.10/site-packages:/home/andre/robo_aspirador_ws/build/my_bot_bringup:/home/andre/robo_aspirador_ws/install/my_bot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CPATH', ':/home/andre/robo_aspirador_ws/install/fields2cover/include:/home/andre/robo_aspirador_ws/install/fields2cover/include'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/andre/robo_aspirador_ws/install/rf2o_laser_odometry:/home/andre/robo_aspirador_ws/install/multirobot_map_merge:/home/andre/robo_aspirador_ws/install/ydlidar_ros2_driver:/home/andre/robo_aspirador_ws/install/opennav_coverage_msgs:/home/andre/robo_aspirador_ws/install/my_bot_description:/home/andre/robo_aspirador_ws/install/explore_lite:/home/andre/robo_aspirador_ws/install/my_bot_controller:/home/andre/robo_aspirador_ws/install/my_bot_bringup:/opt/ros/humble')]), 'shell': False}
+[46.721882] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[46.723524] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[46.725090] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/lib/rf2o_laser_odometry/rf2o_laser_odometry_node\n'}
+[46.726775] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o.launch.py\n'}
+[46.727493] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o_laser_odometry.launch.py\n'}
+[46.729150] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o.launch.py\n'}
+[46.729867] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/launch/rf2o_laser_odometry.launch.py\n'}
+[46.731099] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/package_run_dependencies/rf2o_laser_odometry\n'}
+[46.732249] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/parent_prefix_path/rf2o_laser_odometry\n'}
+[46.733238] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.sh\n'}
+[46.734176] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/ament_prefix_path.dsv\n'}
+[46.735119] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.sh\n'}
+[46.736029] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/environment/path.dsv\n'}
+[46.736942] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.bash\n'}
+[46.737816] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.sh\n'}
+[46.738677] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.zsh\n'}
+[46.739542] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/local_setup.dsv\n'}
+[46.740082] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Symlinking: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.dsv\n'}
+[46.776262] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/ament_index/resource_index/packages/rf2o_laser_odometry\n'}
+[46.777129] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig.cmake\n'}
+[46.777938] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/cmake/rf2o_laser_odometryConfig-version.cmake\n'}
+[46.778791] (rf2o_laser_odometry) StdoutLine: {'line': b'-- Up-to-date symlink: /home/andre/robo_aspirador_ws/install/rf2o_laser_odometry/share/rf2o_laser_odometry/package.xml\n'}
+[46.784147] (-) TimerEvent: {}
+[46.785816] (rf2o_laser_odometry) CommandEnded: {'returncode': 0}
+[46.862422] (rf2o_laser_odometry) JobEnded: {'identifier': 'rf2o_laser_odometry', 'rc': 0}
+[46.865258] (-) EventReactorShutdown: {}
